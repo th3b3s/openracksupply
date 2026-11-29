@@ -1,4 +1,6 @@
-# DCDC Board
+# Open Rack Supply
+
+## DCDC Board
 
 KiCad 10 hardware project derived from the InverterGen5 Chassis2 gate driver (`HW-C2-PCB-GD`).
 
