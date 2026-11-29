@@ -1,0 +1,412 @@
+(footprint "571-01XX-102F"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Dialight 571-01XX-102F 2mm CBI ganged bi-level array (drawing C-17403 for -104F, C-17454 for -100F): 4 discrete LEDs, 2 High x 2 Wide, right-angle - lens axis parallel to PCB, viewing toward -Y (board front edge); 8 leads in 4x2 grid at 2.54mm pitch (units ganged at 2.54mm), drill 1.02mm per drawing; per unit pin 1 cathode (top LED), pin 2 anode (top LED), pin 3 cathode (bottom LED), pin 4 anode (bottom LED), pin 1 nearest the lens face; body 5.08mm wide x 13.72mm deep x 8.61mm tall, lens face 4.83mm in front of pin-1 row (align with board edge / front-panel cutout), lens barrels protrude 1.73-1.80mm further")
+	(tags "LED CBI array indicator right-angle bi-level Dialight 571 2x2 thru-hole")
+	(property "Reference" "LED**"
+		(at -1.24 -9.2 0)
+		(layer "F.SilkS")
+		(uuid "e129dfbf-ee61-4c02-bf94-e1512048c217")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "571-01XX-102F"
+		(at -1.24 3.4 0)
+		(layer "F.Fab")
+		(uuid "97ff5a15-cdcc-4433-aed6-8e11b1e14db0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.com/datasheet/2/109/571-01xx-1224326.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fea0437a-8f87-4993-bdfc-f1cb392e9e1d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Dialight 571-01XX-102F 2mm CBI ganged bi-level array (drawing C-17403 for -104F, C-17454 for -100F): 4 discrete LEDs, 2 High x 2 Wide, right-angle - lens axis parallel to PCB, viewing toward -Y (board front edge); 8 leads in 4x2 grid at 2.54mm pitch (units ganged at 2.54mm), drill 1.02mm per drawing; per unit pin 1 cathode (top LED), pin 2 anode (top LED), pin 3 cathode (bottom LED), pin 4 anode (bottom LED), pin 1 nearest the lens face; body 5.08mm wide x 13.72mm deep x 8.61mm tall, lens face 4.83mm in front of pin-1 row (align with board edge / front-panel cutout), lens barrels protrude 1.73-1.80mm further"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74f2cfc5-a767-4e9e-9e6f-137b9302d59c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.24 -4.83)
+		(end 3.7800000000000002 -4.83)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "49af387e-5b81-48d7-b8c4-f837657a43a8")
+	)
+	(fp_line
+		(start 3.7800000000000002 -4.83)
+		(end 3.7800000000000002 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2625d2da-9bbd-44b3-bb3f-a26c28959d0e")
+	)
+	(fp_line
+		(start 3.7800000000000002 8.89)
+		(end -1.24 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05ba030c-b1fe-4c86-87d3-531600d8c413")
+	)
+	(fp_line
+		(start -1.24 8.89)
+		(end -1.24 -4.83)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14f2d0c6-79a2-4f7d-a257-9cf8a24f0202")
+	)
+	(fp_line
+		(start -1.2 -4.83)
+		(end -1.2 -5.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af90cf27-48b4-4bd2-84da-dcf330d9584e")
+	)
+	(fp_arc
+		(start -1.2 -5.43)
+		(mid 0.0 -6.63)
+		(end 1.2 -5.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "560c5f96-effb-431b-a199-3ac0e8db6a53")
+	)
+	(fp_line
+		(start 1.2 -5.43)
+		(end 1.2 -4.83)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cfde1bdc-0c49-4d5a-916c-d7478dc51d6a")
+	)
+	(fp_line
+		(start 1.34 -4.83)
+		(end 1.34 -5.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb903d1a-a062-40b3-95c4-44f2d57840ae")
+	)
+	(fp_arc
+		(start 1.34 -5.43)
+		(mid 2.54 -6.63)
+		(end 3.74 -5.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a7f4e3b9-0980-4c62-84f6-bcd8f3ed941d")
+	)
+	(fp_line
+		(start 3.74 -5.43)
+		(end 3.74 -4.83)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7a43ec41-5953-46ef-ae18-855c7374c856")
+	)
+	(fp_circle
+		(center -0.85 -1.7)
+		(end -0.7 -1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "eaccd18c-78e9-47d6-8d19-b6e4b7a3352c")
+	)
+	(fp_line
+		(start -1.35 -4.94)
+		(end 3.89 -4.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9959dcee-dcd7-45d5-94ae-739ffd550976")
+	)
+	(fp_line
+		(start 3.89 -4.94)
+		(end 3.89 9.0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e83bac2-0f3a-4344-9109-aa2e894d47b7")
+	)
+	(fp_line
+		(start 3.89 9.0)
+		(end -1.35 9.0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a4df45a-a353-4d4b-9074-79df9d414fc8")
+	)
+	(fp_line
+		(start -1.35 9.0)
+		(end -1.35 -4.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "114a399d-b7e5-45f3-8502-23c8fcdd7181")
+	)
+	(fp_line
+		(start -1.31 -4.94)
+		(end -1.31 -5.430000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb9d8f67-be21-482e-b7fa-baf6ca1980c8")
+	)
+	(fp_arc
+		(start -1.31 -5.430000000000001)
+		(mid 0.0 -6.740000000000001)
+		(end 1.31 -5.430000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a3e9cf00-d188-4621-9fe8-8099912a213a")
+	)
+	(fp_line
+		(start 1.31 -5.430000000000001)
+		(end 1.31 -4.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c78ed735-9f03-40fc-af04-1c63b68922ba")
+	)
+	(fp_line
+		(start 1.23 -4.94)
+		(end 1.23 -5.430000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d78bed2-acb4-4646-8f56-f9944a11e793")
+	)
+	(fp_arc
+		(start 1.23 -5.430000000000001)
+		(mid 2.54 -6.740000000000001)
+		(end 3.85 -5.430000000000001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aceab909-6309-45af-9708-16afffe7dfc1")
+	)
+	(fp_line
+		(start 3.85 -5.430000000000001)
+		(end 3.85 -4.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a488e44-7209-4865-b5a8-79eef71d1cd1")
+	)
+	(fp_text user "K"
+		(at -2.35 -0.35 0)
+		(layer "F.SilkS")
+		(uuid "109c3575-0d34-476d-8a35-e3a0adf6eeeb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LIGHT"
+		(at 1.27 -7.4 0)
+		(layer "F.SilkS")
+		(uuid "a608e956-18be-4ac6-9d4d-462907aa974b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_circle
+		(center -1.95 -1.95)
+		(end -1.8 -1.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "db1fcc7e-4433-4d24-9ab5-1c649707cde1")
+	)
+	(fp_line
+		(start -1.6 -6.99)
+		(end 4.140000000000001 -6.99)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a565b264-aed9-48cd-ba4f-b73e94e96d63")
+	)
+	(fp_line
+		(start 4.140000000000001 -6.99)
+		(end 4.140000000000001 9.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62ea4122-1cbe-4181-9581-abb340ad31ac")
+	)
+	(fp_line
+		(start 4.140000000000001 9.25)
+		(end -1.6 9.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5b0e9273-3692-44f7-af56-d1694088a803")
+	)
+	(fp_line
+		(start -1.6 9.25)
+		(end -1.6 -6.99)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f98104f-a49f-4001-9e06-ca5f823557f4")
+	)
+	(pad "1" thru_hole rect
+		(at 0.00 0.00)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d49cfb9e-5977-40d7-b228-a062b34b74f1")
+	)
+	(pad "2" thru_hole circle
+		(at 0.00 2.54)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1c15b569-b7a9-4824-bd8b-49cc3cabf7fe")
+	)
+	(pad "3" thru_hole circle
+		(at 0.00 5.08)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6a130fa3-56d1-4d2a-a89e-e509989b2fa1")
+	)
+	(pad "4" thru_hole circle
+		(at 0.00 7.62)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a4d10803-15a7-4413-8c07-8cdaa6405973")
+	)
+	(pad "5" thru_hole circle
+		(at 2.54 0.00)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9e2b8c0b-5772-47a4-b070-148f46801d47")
+	)
+	(pad "6" thru_hole circle
+		(at 2.54 2.54)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e11a0c45-83aa-4363-833d-2dbaaf909cc1")
+	)
+	(pad "7" thru_hole circle
+		(at 2.54 5.08)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "de137e1c-2cb7-44d6-9d9e-0555259ed184")
+	)
+	(pad "8" thru_hole circle
+		(at 2.54 7.62)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8d1ec2d7-eebc-459a-b627-fd39f7c3b259")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/571-01XX-102F.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

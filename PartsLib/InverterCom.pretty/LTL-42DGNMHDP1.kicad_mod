@@ -1,0 +1,361 @@
+(footprint "LTL-42DGNMHDP1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Lite-On LTL-42DGNMHDP1 right-angle 3mm CBI, 2 level: 2x yellow-green green-diffused T-1 lamps; LED1 top (pins 2=A 1=K), LED2 bottom (pins 4=A 3=K); lens points toward -Y")
+	(tags "LED CBI indicator right-angle Lite-On LTL-42DGNMHDP1 2-level two-LED")
+	(property "Reference" "LED**"
+		(at 0 -9.6 0)
+		(layer "F.SilkS")
+		(uuid "f13c204f-b8ad-4b0b-8b5e-797e9939db53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LTL-42DGNMHDP1"
+		(at 0 2.3 0)
+		(layer "F.Fab")
+		(uuid "0b6a2736-e866-446d-b98d-06095c4a2dc0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.com/catalog/specsheets/lite-on_lite-s-a0000790044-1.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b58b5419-ec90-4566-a903-0a11e5a8dac2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Lite-On LTL-42DGNMHDP1 right-angle 3mm CBI, 2 level: 2x yellow-green green-diffused T-1 lamps; LED1 top (pins 2=A 1=K), LED2 bottom (pins 4=A 3=K); lens points toward -Y"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e69b2cb-eafd-4bd9-b931-f928adc47c02")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.15 -5.1)
+		(end 2.15 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2f4cfc4-66d6-4781-a93d-727f6ec109ef")
+	)
+	(fp_line
+		(start 2.15 -5.1)
+		(end 2.15 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d2452eb-cd40-4c1a-911a-f0fe0afd90de")
+	)
+	(fp_line
+		(start 2.15 0.7)
+		(end -2.15 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eae75d96-caac-415f-a9b2-751ab04bb819")
+	)
+	(fp_line
+		(start -2.15 0.7)
+		(end -2.15 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7cd518bb-0938-46f2-ab1d-d071ea4042bf")
+	)
+	(fp_line
+		(start -1.45 -5.1)
+		(end -1.45 -6.8500000000000005)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8224aa5c-76dc-49c4-9d42-89270d8a3b42")
+	)
+	(fp_arc
+		(start -1.45 -6.8500000000000005)
+		(mid 0 -8.3)
+		(end 1.45 -6.8500000000000005)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22314caf-dbc8-449b-b4f7-c01c8cb25186")
+	)
+	(fp_line
+		(start 1.45 -6.8500000000000005)
+		(end 1.45 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a5300884-666a-43a0-b818-f1507c0c791e")
+	)
+	(fp_circle
+		(center 2.6 0.3)
+		(end 2.75 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5e54bf90-871c-49bd-89c3-8f6c81b3eaa8")
+	)
+	(fp_text user "LED1"
+		(at -3.2 2.54 0)
+		(layer "F.Fab")
+		(uuid "3c4df568-4e80-4ee0-97b2-d103be6d53dc")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LED2"
+		(at -3.2 0 0)
+		(layer "F.Fab")
+		(uuid "7f6edf2d-236d-41b1-9d84-981c4d2ab50b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_line
+		(start -2.26 -5.21)
+		(end 2.26 -5.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0aa1a1b9-f2ff-4e01-b228-362a7313a1d7")
+	)
+	(fp_line
+		(start 2.26 -5.21)
+		(end 2.26 0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b0371fff-8f2f-4f6e-94cd-bc30d778b6cd")
+	)
+	(fp_line
+		(start 2.26 0.81)
+		(end -2.26 0.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56aee01e-1a80-4063-88a4-d58f11026884")
+	)
+	(fp_line
+		(start -2.26 0.81)
+		(end -2.26 -5.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b93bea5e-f993-4977-a979-c7219a8facb7")
+	)
+	(fp_line
+		(start -1.56 -5.21)
+		(end -1.56 -6.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e4ff244-3627-42ff-be55-e6a548c3fddd")
+	)
+	(fp_arc
+		(start -1.56 -6.85)
+		(mid 0 -8.41)
+		(end 1.56 -6.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f72b6cbd-2ec5-4955-b338-f51e1749840a")
+	)
+	(fp_line
+		(start 1.56 -6.85)
+		(end 1.56 -5.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be3b7188-c391-43c6-a95e-e1ab5fd0d85f")
+	)
+	(fp_line
+		(start 2.26 -0.6)
+		(end 3.15 -0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61059132-fd55-4519-af16-fa72f9c25dd5")
+	)
+	(fp_line
+		(start 3.15 -0.6)
+		(end 3.15 3.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b15eed0a-5c8b-4be8-a915-82ae969a4353")
+	)
+	(fp_line
+		(start 3.15 3.15)
+		(end 2.26 3.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5b68e9b3-784f-437d-a94c-3acec5adb8a7")
+	)
+	(fp_text user "K"
+		(at 3.75 1.27 0)
+		(layer "F.SilkS")
+		(uuid "f209bbae-b956-441a-b495-1d4baf293e89")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LIGHT"
+		(at 0 -9.1 0)
+		(layer "F.SilkS")
+		(uuid "06a30e95-010c-465a-a399-c04446de13db")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_line
+		(start -2.55 -8.65)
+		(end 2.55 -8.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8d6e85dd-384b-40bf-b4fc-45328d36fa10")
+	)
+	(fp_line
+		(start 2.55 -8.65)
+		(end 2.55 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7a63aeee-f8da-41bf-93ae-c7f1bc269017")
+	)
+	(fp_line
+		(start 2.55 1.15)
+		(end -2.55 1.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62f39e4b-1636-4899-af56-1d12971121c0")
+	)
+	(fp_line
+		(start -2.55 1.15)
+		(end -2.55 -8.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a397f7d0-20b9-4cb9-9f25-a2e4c23beaca")
+	)
+	(pad "1" thru_hole circle
+		(at 1.27 2.54)
+		(size 1.7 1.7)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8d3e2947-cf13-45a5-8ce6-25183a1e0dec")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 2.54)
+		(size 1.7 1.7)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "19775a21-98f8-4f10-aefe-37fbe409853b")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 0)
+		(size 1.7 1.7)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b7b5c9a7-2976-499e-8036-7406f5d50d57")
+	)
+	(pad "4" thru_hole circle
+		(at -1.27 0)
+		(size 1.7 1.7)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d602f226-be1c-49e7-a845-4d711610d267")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/LTL-42DGNMHDP1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

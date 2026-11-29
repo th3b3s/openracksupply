@@ -1,0 +1,263 @@
+(footprint "BCT40T24S12"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "XP Power BCT40T series 40W isolated DC/DC converter, 25.4x25.4x10.5mm (1.0x1.0x0.41in) 6-pin brick, 2kVDC isolation. Pin grid taken from the manufacturer mechanical drawing (bottom view, datasheet SF_BCT40T rev 10 Nov 2026): 20.32mm column spacing; left column pins 1-2-3 at 5.08mm then 7.62mm pitch; right column pins 6-5-4 at 10.16mm pitch; pins 3 and 4 on the far row, pin 5 on the case centreline; all pins on a 2.54mm grid. This footprint is drawn in top view (= mirror image of the datasheet bottom view). Manufacturer specifies no PCB land pattern and no pin-1 case marker; land pattern derived here: drill 1.3mm for Oe1+/-0.1mm pins (max lead +0.2mm), pad 2.0mm diameter (0.35mm annular ring), pin pitch tolerance +/-0.25mm per datasheet note 4.")
+	(tags "Power Supply DC-DC converter isolated brick")
+	(property "Reference" "PS**"
+		(at 0 -14.6 0)
+		(layer "F.SilkS")
+		(uuid "7270c693-df6f-4bad-821f-9a2235eaf430")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "BCT40T24S12"
+		(at 0 14.6 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cc2ceba6-7cc2-4225-9cae-1b15b5c7bd4c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.xppower.com/portals/0/pdfs/SF_BCT40T.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a44a6bd-8360-4126-aa08-492beab2db83")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Isolated DC/DC converter 40W 9-36VIN 12V 3.33A"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2613ba1e-f581-4256-9742-df144a70ce52")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(fp_line
+		(start -12.7 -12.7)
+		(end 12.7 -12.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "daa48a57-a316-43a3-a967-b25dcf4c845b")
+	)
+	(fp_line
+		(start 12.7 -12.7)
+		(end 12.7 12.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6f5fb79-13be-4114-a58f-a4f5b053f4fe")
+	)
+	(fp_line
+		(start 12.7 12.7)
+		(end -12.7 12.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5eb14e7a-e12e-4fc3-a454-845cbe6d1514")
+	)
+	(fp_line
+		(start -12.7 12.7)
+		(end -12.7 -12.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5f162c2-23ea-4a13-95bd-010fccdf64f3")
+	)
+	(fp_circle
+		(center -11.9 2.54)
+		(end -11.65 2.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "55fb5e77-e102-40fb-9743-5610b5c0e2e2")
+	)
+	(fp_line
+		(start -12.7 -12.7)
+		(end 12.7 -12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51515a11-8688-4caa-97c4-3b2821283270")
+	)
+	(fp_line
+		(start 12.7 -12.7)
+		(end 12.7 12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf896743-f678-4d98-bca6-fd5257c48a14")
+	)
+	(fp_line
+		(start 12.7 12.7)
+		(end -12.7 12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f890ffa7-495c-406a-8755-e6652e81fe73")
+	)
+	(fp_line
+		(start -12.7 12.7)
+		(end -12.7 -12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "afdd2ba3-432b-4e74-93a2-46f85f2aa99b")
+	)
+	(fp_circle
+		(center -11.75 2.54)
+		(end -11.45 2.54)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Fab")
+		(uuid "14c34bbc-cd2c-475e-bbbb-771e80f011ec")
+	)
+	(fp_line
+		(start -12.95 -12.95)
+		(end 12.95 -12.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "72e833a5-7423-4bee-96c6-ff383509f189")
+	)
+	(fp_line
+		(start 12.95 -12.95)
+		(end 12.95 12.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "beb2aa85-0574-43ca-9da3-e6b814da9bcc")
+	)
+	(fp_line
+		(start 12.95 12.95)
+		(end -12.95 12.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6026f282-b90f-4eb6-933f-bb3e71f29f40")
+	)
+	(fp_line
+		(start -12.95 12.95)
+		(end -12.95 -12.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "49c70777-7cdc-4456-9e39-fbc611bdf0c1")
+	)
+	(pad "1" thru_hole rect
+		(at -10.16 2.54)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "19214db9-51b6-4e71-8424-43c752ae6ec0")
+	)
+	(pad "2" thru_hole circle
+		(at -10.16 -2.54)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "7d48c0ea-878b-4489-b639-4ac6932fca54")
+	)
+	(pad "3" thru_hole circle
+		(at -10.16 -10.16)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "aed0597a-71c0-4314-a208-53702d53bfb9")
+	)
+	(pad "4" thru_hole circle
+		(at 10.16 -10.16)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "aed0a7e2-a693-49e1-b5c5-4cfdf354db16")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 0.0)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "8e16e133-a9c8-4155-9e10-3e3126741deb")
+	)
+	(pad "6" thru_hole circle
+		(at 10.16 10.16)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "646e02ab-2f8c-4676-8976-792c84a95b99")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/BCT40T24S12.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

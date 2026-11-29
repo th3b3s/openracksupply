@@ -1,0 +1,247 @@
+(footprint "TBP02R1W38106BE"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "2~24 Poles, Pluggable, Receptacle, Horizontal, 3.81 Pitch, Terminal Block Connector — 6 poles, 3.81 mm pitch, body 28.05 x 9.20 mm, datasheet: https://www.sameskydevices.com/product/resource/supplyframepdf/tbp02r1w-381.pdf")
+	(tags "terminal block pluggable TBP 3.81mm 6 pos horizontal")
+	(property "Reference" "J**"
+		(at 9.525 2.6 0)
+		(layer "F.SilkS")
+		(uuid "f4a58006-ce33-4ac2-bea8-0c52e554f30a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TBP02R1W38106BE"
+		(at 9.525 -9.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7e172c0e-ad67-4638-99d3-5b3ac16294b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.sameskydevices.com/product/resource/supplyframepdf/tbp02r1w-381.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87a1b957-7634-4a1f-bd82-105d4b5fb21e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2~24 Poles, Pluggable, Receptacle, Horizontal, 3.81 Pitch, Terminal Block Connector"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39436b68-5ecf-42f0-9874-eee20ad34b5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(fp_line
+		(start -4.61 1.31)
+		(end 23.66 1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "48987e2c-e100-43d9-9e5e-cd1fa6b082e0")
+	)
+	(fp_line
+		(start 23.66 1.31)
+		(end 23.66 -8.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df32a3d1-9592-405a-99fc-5f86f5aa7659")
+	)
+	(fp_line
+		(start 23.66 -8.11)
+		(end -4.61 -8.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17e274f3-cbaa-496f-8325-2830f2387b6f")
+	)
+	(fp_line
+		(start -4.61 -8.11)
+		(end -4.61 1.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8164d6fc-f013-4910-990d-469b2ae3c414")
+	)
+	(fp_circle
+		(center 0 1.95)
+		(end 0.3 1.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "24011d48-65e7-4ade-8847-a06165aca650")
+	)
+	(fp_line
+		(start -4.5 1.2)
+		(end 23.55 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c4089e0-45a9-44c1-b14f-65a85a946ffe")
+	)
+	(fp_line
+		(start 23.55 1.2)
+		(end 23.55 -8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00a3912d-cf99-471c-b4ce-f2ef29ffbf05")
+	)
+	(fp_line
+		(start 23.55 -8)
+		(end -4.5 -8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b24922b-e25f-4370-b645-5e57973fcfef")
+	)
+	(fp_line
+		(start -4.5 -8)
+		(end -4.5 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be4279d6-eb83-41eb-a721-707eaac6184a")
+	)
+	(fp_line
+		(start -7.35 2.3)
+		(end 26.4 2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3558bedd-b7b5-404c-a731-f89583a9c81f")
+	)
+	(fp_line
+		(start 26.4 2.3)
+		(end 26.4 -8.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c9ffd0e-101c-49c7-93bf-21c576b8f71a")
+	)
+	(fp_line
+		(start 26.4 -8.25)
+		(end -7.35 -8.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bfd01c91-b423-422f-a35a-92e0cc01d80d")
+	)
+	(fp_line
+		(start -7.35 -8.25)
+		(end -7.35 2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1780e625-6d1c-4c82-8e22-c328d29b5c02")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "31f91290-4653-46ee-9a06-3cc385424e22")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "532ba979-fa5c-4e81-b131-edf411f44228")
+	)
+	(pad "3" thru_hole circle
+		(at 7.62 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f33a0753-142f-409f-8e10-6f65f821122c")
+	)
+	(pad "4" thru_hole circle
+		(at 11.43 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6eec86ce-ef20-487b-8897-49ada7b050f9")
+	)
+	(pad "5" thru_hole circle
+		(at 15.24 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "819bdd46-e2d8-4641-88b7-28d2a6d5f9bc")
+	)
+	(pad "6" thru_hole circle
+		(at 19.05 0)
+		(size 2.1 2.1)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "55018de2-f2bf-4732-88a6-500b6c8967de")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/TBP02R1W-381-06BE.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

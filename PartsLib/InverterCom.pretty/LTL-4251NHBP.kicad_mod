@@ -1,0 +1,325 @@
+(footprint "LTL-4251NHBP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Lite-On LTL-4251NHBP right-angle 3mm CBI (circuit board indicator), 1 level: black plastic holder + LTL-4251N yellow diffused T-1 lamp; anode pad 2, cathode pad 1 (K); lens points toward -Y; drill per datasheet recommended PCB layout")
+	(tags "LED CBI indicator right-angle Lite-On LTL-4251NHBP LTL-4251N")
+	(property "Reference" "LED**"
+		(at 0 -8.4 0)
+		(layer "F.SilkS")
+		(uuid "0de98c68-803a-4e1f-aeae-23435d02cfe9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LTL-4251NHBP"
+		(at 0 3.4 0)
+		(layer "F.Fab")
+		(uuid "320c7c9b-f4e5-4548-9512-aea8ba28154c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS-20-97-0040/LTL-4251NHBP.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be3df6eb-5434-46a9-9729-35c409c001e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Lite-On LTL-4251NHBP right-angle 3mm CBI (circuit board indicator), 1 level: black plastic holder + LTL-4251N yellow diffused T-1 lamp; anode pad 2, cathode pad 1 (K); lens points toward -Y; drill per datasheet recommended PCB layout"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d9bb66b-6b81-40a3-8725-034012a85d79")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.3 -4.4)
+		(end 2.3 -4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd1c1082-1d0c-485a-a286-a652d6edb7bc")
+	)
+	(fp_line
+		(start 2.3 -4.4)
+		(end 2.3 1.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6124377-9a4e-4e30-84cb-c9ee5b08c47a")
+	)
+	(fp_line
+		(start 2.3 1.95)
+		(end -2.3 1.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c3fe86b-42ac-450d-84af-0adcdf21c007")
+	)
+	(fp_line
+		(start -2.3 1.95)
+		(end -2.3 -4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e14d8c6c-888c-419c-ba41-e0199e295eda")
+	)
+	(fp_line
+		(start -1.45 -4.4)
+		(end -1.45 -5.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e442e755-0e53-4482-8a7a-64ddbfd86e5d")
+	)
+	(fp_arc
+		(start -1.45 -5.35)
+		(mid 0 -6.8)
+		(end 1.45 -5.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6c76dd6-6bbe-401d-a69d-3b0ae8657b9f")
+	)
+	(fp_line
+		(start 1.45 -5.35)
+		(end 1.45 -4.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e2da10e9-1279-405c-81d6-00a0621e5199")
+	)
+	(fp_circle
+		(center 2.75 1.55)
+		(end 2.9 1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "46ef3413-5af6-44ce-8fb6-9d7f3424e08b")
+	)
+	(fp_line
+		(start -2.41 -4.51)
+		(end 2.41 -4.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "861739f3-2519-464d-8a37-2584578b84c1")
+	)
+	(fp_line
+		(start 2.41 -4.51)
+		(end 2.41 2.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "15054e73-397d-4cf8-adce-63f6083e8a73")
+	)
+	(fp_line
+		(start 2.41 2.06)
+		(end -2.41 2.06)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a224d789-8af4-40c2-9273-ffac3a325b83")
+	)
+	(fp_line
+		(start -2.41 2.06)
+		(end -2.41 -4.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "227c7632-f5cf-4032-862d-33d8f7d1fca5")
+	)
+	(fp_line
+		(start -1.56 -4.51)
+		(end -1.56 -5.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae4008a0-cfc3-47de-b729-8a768dea822b")
+	)
+	(fp_arc
+		(start -1.56 -5.35)
+		(mid 0 -6.91)
+		(end 1.56 -5.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "db365e71-fd08-4cdf-a889-4e6fbeaf86ee")
+	)
+	(fp_line
+		(start 1.56 -5.35)
+		(end 1.56 -4.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e4d849e-7c8d-444b-abb7-faa64b0d6da3")
+	)
+	(fp_line
+		(start 2.41 -0.75)
+		(end 3.3 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ef51678-d036-4f78-9cb0-faf9db0ff4f7")
+	)
+	(fp_line
+		(start 3.3 -0.75)
+		(end 3.3 0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "79cf60bf-ec0a-48d7-b5fd-6e65f06985fc")
+	)
+	(fp_line
+		(start 3.3 0.75)
+		(end 2.41 0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ade017a-5158-4baf-97d4-6cce3513ad64")
+	)
+	(fp_text user "K"
+		(at 3.9 0 0)
+		(layer "F.SilkS")
+		(uuid "53307dc8-be77-471d-b5b7-bd0735c2d9c8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "LIGHT"
+		(at 0 -7.6 0)
+		(layer "F.SilkS")
+		(uuid "92828334-dcf5-41c7-9fec-f2a4c94455be")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_line
+		(start -2.7 -7.15)
+		(end 2.7 -7.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1cd574d1-aa78-4f58-8ba9-3c6ae93bb0fc")
+	)
+	(fp_line
+		(start 2.7 -7.15)
+		(end 2.7 2.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "58557a0a-d2e7-4016-8b40-55378e9bd093")
+	)
+	(fp_line
+		(start 2.7 2.35)
+		(end -2.7 2.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e75feee-146d-4a1e-9c74-9d9d9dcb84f1")
+	)
+	(fp_line
+		(start -2.7 2.35)
+		(end -2.7 -7.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3ae14c21-da92-4d95-9bc4-a7373f8cc7f3")
+	)
+	(pad "1" thru_hole circle
+		(at 1.27 0)
+		(size 1.8 1.8)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6190b93e-27d4-44c7-8afb-7bdb515d0470")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 1.8 1.8)
+		(drill 1.0)
+		(layers "*.Cu" "*.Mask")
+		(uuid "90768100-8698-43ba-bdc3-3c15e61353ff")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/LTL-4251NHBP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
