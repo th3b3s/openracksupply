@@ -1,0 +1,272 @@
+	(footprint "IPF009N10NM8"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Infineon IPF009N10NM8, N-Channel MOSFET, 100 V, RDS(on) max 0.94 mΩ, ID 408 A, OptiMOS™ 8, D²PAK 7pin (PG-TO263-7)")
+		(tags "MOSFET N-Channel D2PAK PG-TO263-7 TO-263")
+		(property "Reference" "Q**"
+			(at 0 -9.5 0)
+			(layer "F.SilkS")
+			(uuid "93e53b12-ffe1-4dbb-b6d7-4ee5e8b35172")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "IPF009N10NM8"
+			(at 0 9.5 0)
+			(layer "F.Fab")
+			(uuid "13e3ef6e-526f-40ab-85da-55f92948c9ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipf009n10nm8-datasheet-en.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64f62dca-ea52-4459-b578-7fb0c8ea6d3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Infineon IPF009N10NM8, N-Channel MOSFET, 100 V, RDS(on) max 0.94 mΩ, ID 408 A, OptiMOS™ 8, D²PAK 7pin (PG-TO263-7)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71b24dff-403c-4bfd-a8cf-17ff7deb3091")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd534fe0-a748-463f-9821-737f23b97f8c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IPF009N10NM8"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7469dc7d-977c-4a3b-902a-2c3084bc2f49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.6 -5.5)
+		(end -5.6 3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5fbbb4d9-3fd7-421a-8207-6ea271a1c8fd")
+	)
+	(fp_line
+		(start 5.6 -5.5)
+		(end 5.6 3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b10785c-5528-4dba-9826-668d808abd79")
+	)
+	(fp_line
+		(start -5.6 3.5)
+		(end -4.4 3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dcffd573-8478-4ee6-b215-6ac1416dd361")
+	)
+	(fp_line
+		(start 4.4 3.5)
+		(end 5.6 3.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "618d2b41-151a-447b-ba57-56df9e72efe2")
+	)
+	(fp_circle
+		(center -5.0 5.775)
+		(end -4.85 5.775)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "55bd8625-2392-4ebe-a502-f2d2b1d8cbcf")
+	)
+	(fp_line
+		(start -5.03 -5.4)
+		(end 5.03 -5.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "42e523cd-34bb-4700-b639-e79a9c5ac9ff")
+	)
+	(fp_line
+		(start 5.03 -5.4)
+		(end 5.03 3.59)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51d7b93b-d8a7-4984-ab71-1594bb601925")
+	)
+	(fp_line
+		(start 5.03 3.59)
+		(end -5.03 3.59)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05e5ee5e-ea75-4ab6-9d42-16109c49cc62")
+	)
+	(fp_line
+		(start -5.03 3.59)
+		(end -5.03 -5.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85e1e54e-5c99-4882-80bc-2b1b0c2c0812")
+	)
+	(fp_line
+		(start -5.65 -8.325)
+		(end 5.65 -8.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8792f88f-b01b-41e7-9cab-22451a31694c")
+	)
+	(fp_line
+		(start 5.65 -8.325)
+		(end 5.65 8.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8df81b37-2b20-4944-ab77-9bcced6e76c9")
+	)
+	(fp_line
+		(start 5.65 8.325)
+		(end -5.65 8.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "23ee78aa-5793-4dbe-ab7d-a7e1fb1f0317")
+	)
+	(fp_line
+		(start -5.65 8.325)
+		(end -5.65 -8.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "989904c7-53a6-46cb-b48a-d11ace8cc868")
+	)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.9 0)
+			(layer "F.Fab")
+			(uuid "e6cf0b18-920e-42c3-b386-175c09dbb357")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	(pad "1" smd rect
+		(at -3.81 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cd0bd827-a21a-4340-9202-1a3e685d9d32")
+	)
+	(pad "2" smd rect
+		(at -2.54 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "22c610bb-0176-4c46-a3c6-1f8cd01104c0")
+	)
+	(pad "3" smd rect
+		(at -1.27 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4ffb184c-df63-478b-ad07-a36039f330b8")
+	)
+	(pad "5" smd rect
+		(at 1.27 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9d36813c-2df7-4cb7-8a5c-fd29b1a61bb3")
+	)
+	(pad "6" smd rect
+		(at 2.54 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "556734f4-0ad8-4a40-8fed-90dd645e92ab")
+	)
+	(pad "7" smd rect
+		(at 3.81 5.775)
+		(size 0.8 4.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0c64777b-1aa5-4ab1-bc10-1f3998d3620a")
+	)
+	(pad "4" smd rect
+		(at 0 -3.375)
+		(size 10.8 9.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f43ad345-374e-4272-872b-f1d416dffc1c")
+	)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/IPF009N10NM8.step"
+			(offset
+				(xyz 0 -1.01 0.127)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

@@ -739,7 +739,7 @@
         "uuid": "d09017b7-9bb2-4a32-a451-ba266d3392f7"
       }
     ],
-    "used_designators": "FL1,PS7,Y1,R27-29,R31,R38,R70,LED3-4,IC7-8,C74-82,C95,C134-139,C182-194,U1-2",
+    "used_designators": "FL1,PS1-15,Y1,TP1-3,TP5-32,R1-62,R70,LED1-4,IC1-15,D1-42,C1-225,Q1-14,U1-4",
     "variants": []
   },
   "sheets": [
@@ -748,28 +748,28 @@
       "DCDCBoard"
     ],
     [
-      "dbef6812-99e9-4f62-822d-9763d0e0e88d",
-      "SingleChannelDriver1"
+      "68f721a2-1917-4f08-986b-24bc512affdb",
+      "HalfBridge1"
     ],
     [
-      "ade383cf-2513-479b-96a9-394ecead4dfe",
-      "SingleChannelDriver2"
-    ],
-    [
-      "a9bf3c2d-337f-4e70-8d51-1183281d0079",
+      "4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651",
       "SingleChannelDriver"
     ],
     [
-      "be6d0f26-34a0-47d5-982b-9ce0ed32fd9b",
-      "SingleChannelDriver3"
+      "8799d432-6dd1-41f5-bc83-f33c9196764b",
+      "SingleChannelDriver1"
     ],
     [
-      "d5cdde47-d83d-4dd5-8057-deac97f24381",
-      "SingleChannelDriver4"
+      "219a5319-6e63-42a2-8e2a-37797eb72337",
+      "HalfBridge2"
     ],
     [
-      "9687f118-a669-4254-9887-c421ef3337cc",
-      "SingleChannelDriver5"
+      "4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651",
+      "SingleChannelDriver"
+    ],
+    [
+      "8799d432-6dd1-41f5-bc83-f33c9196764b",
+      "SingleChannelDriver1"
     ],
     [
       "68c7d4d3-cf51-44fd-9902-3f1827161419",
@@ -778,6 +778,22 @@
     [
       "55fa7973-7ef7-49df-a4da-311d7dde8199",
       "CAN"
+    ],
+    [
+      "32162d60-2cf0-4871-a031-0a30745cc02e",
+      "PowerStage"
+    ],
+    [
+      "f585d2ac-f31f-4be9-b63c-ac9971e3fd23",
+      "HalfBridge"
+    ],
+    [
+      "4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651",
+      "SingleChannelDriver"
+    ],
+    [
+      "8799d432-6dd1-41f5-bc83-f33c9196764b",
+      "SingleChannelDriver1"
     ]
   ],
   "text_variables": {},
