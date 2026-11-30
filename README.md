@@ -1,11 +1,13 @@
 # Open Rack Supply
 
+An attempt at a comprehensive project aimed at designing and building an open source, hot swappable, regulated lab power supply with four output channels managed by a relay matrix. Current development is focused on the dc/dc board, which is heavily derived from the OpenVVVF inverter project.
+
 ## DCDC Board
 
-KiCad 10 hardware project derived from the InverterGen5 Chassis2 gate driver (`HW-C2-PCB-GD`).
+The general goal is to have an isolated, three phase dc/dc syncronous buck board with (hopefully) high efficiency, a stable output, and that is generally overbuilt for its rated current and usecase.
 
 - Open `Hardware/DCDCBoard/DCDCBoard.kicad_pro` for the single PCB design.
-- The self-contained InverterGen5 component library is in `PartsLib/`; project library tables use a relative `PartsLib` link.
-- `STM32CubeMX/DCDCBoard/DCDCBoard.ioc` is an STM32H743ZIT6 (LQFP144) STM32CubeMX 6.17 project configured for CMake. Pinout and peripheral assignments are intentionally left for the board design.
+- The self-contained component library is in `PartsLib/`; project library tables use a relative `PartsLib` link.
+- `STM32CubeMX/DCDCBoard/DCDCBoard.ioc` is an STM32H743ZIT6 (LQFP144) STM32CubeMX 6.17 project configured for CMake. Pinout and peripheral assignments were intentionally left for the board design.
 
-The original Chassis2 design remains licensed under CERN-OHL-W; see `LICENSE` and `NOTICE`. Third-party and derived component-library assets retain their original terms, as described in `PartsLib/README.md`.
+This project remains licensed under CERN-OHL-W; see `LICENSE` and `NOTICE`. Third-party and derived component-library assets retain their original terms, as described in `PartsLib/README.md`.
