@@ -6183,6 +6183,17 @@
 		)
 		(uuid "0ea84796-ba9d-49a7-80d9-a55d350c172c")
 	)
+	(hierarchical_label "USB_OTG_HS_DM"
+		(shape input)
+		(at 115.57 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "129c035e-6a17-42d8-b28b-2913787fdc7c")
+	)
 	(hierarchical_label "DEBUG_SWDIO_A"
 		(shape input)
 		(at 69.85 58.42 90)
@@ -6194,6 +6205,17 @@
 		)
 		(uuid "12fd2c22-d5a4-466b-9a8f-e4264e7662e1")
 	)
+	(hierarchical_label "DFSDM1_DATAIN6"
+		(shape input)
+		(at 209.55 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1373a24a-410a-4f9f-9f65-958602815d21")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 52.07 160.02 270)
@@ -6204,6 +6226,17 @@
 			(justify right)
 		)
 		(uuid "14f48b3b-c83e-42f7-96df-29c83a4fc99a")
+	)
+	(hierarchical_label "PHASE_B_FAULT"
+		(shape input)
+		(at 151.13 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19f5b96e-eba5-4bc1-8a78-dba421a0d514")
 	)
 	(hierarchical_label "BOOT_SEL"
 		(shape input)
@@ -6248,6 +6281,17 @@
 			(justify right)
 		)
 		(uuid "2e3b6781-8265-4a96-925d-f4b65f7e7b51")
+	)
+	(hierarchical_label "PH_B_LOW_A"
+		(shape input)
+		(at 57.15 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2eaca211-cda4-4ff1-bc4b-e41c05c053c4")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -6304,6 +6348,17 @@
 		)
 		(uuid "6333aafc-544c-4a4e-b957-907e3635b43c")
 	)
+	(hierarchical_label "GD_RESET"
+		(shape input)
+		(at 209.55 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f466ff4-fe9f-4ee2-87e6-579519c4efd2")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 39.37 162.56 270)
@@ -6325,6 +6380,17 @@
 			(justify right)
 		)
 		(uuid "80f54048-92ba-4b9b-b9f4-8b2aea76ca18")
+	)
+	(hierarchical_label "DFSDM1_DATAIN0"
+		(shape input)
+		(at 125.73 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81e6d28d-61a9-48c0-907c-3de2daf4812e")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6425,6 +6491,61 @@
 		)
 		(uuid "abe66741-36ae-41d4-8133-225f6cb79cc0")
 	)
+	(hierarchical_label "DFSDM1_DATAIN5"
+		(shape input)
+		(at 240.03 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad9a6274-fa20-4172-aaa0-1aff2c3d98da")
+	)
+	(hierarchical_label "GD_READY"
+		(shape input)
+		(at 212.09 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c031989d-a4c1-4a53-be9c-44517ec7d88e")
+	)
+	(hierarchical_label "DFSDM1_DATAIN2"
+		(shape input)
+		(at 135.89 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c234d58d-50bf-484e-bced-9439c27abaed")
+	)
+	(hierarchical_label "DFSDM1_CKOUT"
+		(shape input)
+		(at 128.27 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c65e0931-432a-482f-8500-9afc00301799")
+	)
+	(hierarchical_label "PH_B_HIGH_A"
+		(shape input)
+		(at 143.51 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c79459d3-35b9-4322-9b49-29c4e449e9d5")
+	)
 	(hierarchical_label "NRST"
 		(shape input)
 		(at 36.83 130.81 180)
@@ -6436,6 +6557,17 @@
 		)
 		(uuid "c96d13db-cad9-4a92-b2ac-4ea25e30045a")
 	)
+	(hierarchical_label "DFSDM1_DATAIN3"
+		(shape input)
+		(at 219.71 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d038ddbf-26a5-4490-aff4-08f300d27035")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 24.13 133.35 180)
@@ -6446,6 +6578,83 @@
 			(justify right)
 		)
 		(uuid "d20e21f8-83f1-460b-9f31-4d74a9dbecff")
+	)
+	(hierarchical_label "DFSDM1_DATAIN1"
+		(shape input)
+		(at 130.81 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd11185a-be55-46c7-9219-fc7eb47c6275")
+	)
+	(hierarchical_label "USB_OTG_HS_DP"
+		(shape input)
+		(at 118.11 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e605e95e-e40f-408e-924d-574a77520999")
+	)
+	(hierarchical_label "DFSDM1_DATAIN4"
+		(shape input)
+		(at 123.19 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "edf583ea-8aad-45e5-b3d7-b00bc7345ed5")
+	)
+	(hierarchical_label "PHASE_A_FAULT"
+		(shape input)
+		(at 74.93 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee7f0ab5-de0c-4667-90e9-7a239e845429")
+	)
+	(hierarchical_label "PHASE_C_FAULT"
+		(shape input)
+		(at 176.53 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3c05ab5-e34d-4f3b-ac1b-55aca8281fd5")
+	)
+	(hierarchical_label "PH_A_HIGH_A"
+		(shape input)
+		(at 138.43 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f43e528b-3687-4e21-be39-2ecf039f96ee")
+	)
+	(hierarchical_label "PH_A_LOW_A"
+		(shape input)
+		(at 140.97 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f99a427e-89a9-4c39-ad90-2b7f3f41225a")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
