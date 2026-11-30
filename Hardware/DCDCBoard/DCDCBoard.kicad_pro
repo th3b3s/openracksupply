@@ -553,8 +553,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -739,7 +739,7 @@
         "uuid": "d09017b7-9bb2-4a32-a451-ba266d3392f7"
       }
     ],
-    "used_designators": "",
+    "used_designators": "FL1,PS7,Y1,R27-29,R31,R38,R70,LED3-4,IC7-8,C74-82,C95,C134-139,C182-194,U1-2",
     "variants": []
   },
   "sheets": [
@@ -770,6 +770,14 @@
     [
       "9687f118-a669-4254-9887-c421ef3337cc",
       "SingleChannelDriver5"
+    ],
+    [
+      "68c7d4d3-cf51-44fd-9902-3f1827161419",
+      "Control"
+    ],
+    [
+      "55fa7973-7ef7-49df-a4da-311d7dde8199",
+      "CAN"
     ]
   ],
   "text_variables": {},

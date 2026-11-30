@@ -6,11 +6,10 @@
 	(paper "USLetter")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-07-07")
+		(date "2026-11-29")
 		(rev "A")
 		(company "Corzine Lab, University of California, Santa Cruz")
-		(comment 1 "Prepared by Thomas Liao")
-		(comment 2 "Based on InverterGen5 HW-C2-PCB-GD")
+		(comment 1 "Prepared by Kon")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"

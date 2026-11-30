@@ -6,11 +6,10 @@
 	(paper "USLetter")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-07-07")
+		(date "2026-11-29")
 		(rev "A")
 		(company "Corzine Lab, University of California, Santa Cruz")
-		(comment 1 "Prepared by Thomas Liao")
-		(comment 2 "Based on InverterGen5 HW-C2-PCB-GD")
+		(comment 1 "Prepared by Kon")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -3370,6 +3369,98 @@
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
 					(reference "R1")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 25.4)
+		(size 20.32 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55fa7973-7ef7-49df-a4da-311d7dde8199")
+		(property "Sheetname" "CAN"
+			(at 71.12 24.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CAN.kicad_sch"
+			(at 71.12 38.6846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 46.99)
+		(size 27.94 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "68c7d4d3-cf51-44fd-9902-3f1827161419")
+		(property "Sheetname" "Control"
+			(at 30.48 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Control.kicad_sch"
+			(at 30.48 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(page "8")
 				)
 			)
 		)
