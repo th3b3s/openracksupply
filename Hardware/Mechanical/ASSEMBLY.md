@@ -31,9 +31,9 @@ The DCDC board is downstream of the supplies on the tray top, not underneath the
 
 Each supply has four 3.5 mm mounting holes on approximately 115.57 × 64.77 mm centers. The tray contains eight matching PartDesign through-holes and eight 90-degree subtractive countersinks.
 
-Eight M3 × 12 flat-head screws insert from the underside, with an oversized washer and M3 nut above each supply PCB. The countersinks are limited to 0.6 mm depth to respect SendCutSend's 60%-of-thickness guideline. The screw heads extend 1.1 mm below the tray, so the sliding bay must provide at least 1.2 mm underside clearance.
+Eight M3 × 14 flat-head screws insert from the underside, with an oversized washer at Z = 7.6…8.6 mm and an M3 nut at Z = 8.6…11.0 mm above each supply PCB. Screw tips reach Z = 12.9 mm, leaving 1.9 mm protrusion beyond the nuts. The true 90-degree countersinks are limited to 0.6 mm depth to respect SendCutSend's 60%-of-thickness guideline. The screw heads extend 1.1 mm below the tray, so the sliding bay must provide at least 1.2 mm underside clearance.
 
-- Screw: McMaster `92125A132`
+- Screw: McMaster `92125A133`
 - Nut: McMaster `91828A211`
 - Washer: McMaster `91116A120`
 - Countersinking reference: https://sendcutsend.com/services/countersinking/
@@ -69,7 +69,7 @@ LEDs are electronics, not McMaster mechanical hardware. KiCad and FreeCAD identi
 - D1, D2, D4: `WP7104SGC`, green, Mouser `604-WP7104SGC`
 - D3: `WP7104SYD`, yellow, Mouser `604-WP7104SYD`
 - D5: `WP7104SRD`, red, Mouser `604-WP7104SRD`
-- J1: Samtec `SSW-110-01-F-D`, 2×5, 2.54 mm socket, Mouser `200-SSW11001FD`
+- J1: Samtec `SSW-105-01-F-D`, 2×5, 2.54 mm socket, Mouser `200-SSW10501FD`
 
 J1's origin is local `(13.19, 21)`. All pads, holes, and courtyards remain inside the 16 × 42 mm outline without courtyard overlaps. The indicator project is mechanical only; circuitry and routing are left for later.
 
@@ -105,7 +105,8 @@ Rack references:
 3. `4064167`: fabrication and fastener-stack corrections.
 4. `94533cc`: collision and rack-layout corrections.
 5. `4092b49`: reviewed single-solid prints, carrier fit, and indicator PCB.
-6. Current correction: downstream DCDC placement, visible/color-restored Mean Wells, underside PSU mounting, and Mouser electronics metadata.
+6. `45a7778`: downstream DCDC placement, visible/color-restored Mean Wells, underside PSU mounting, and Mouser electronics metadata.
+7. Final review follow-up: true 90-degree PSU countersinks, PCB-clear washer/nut stack, M3 × 14 screws, and Samtec SSW-105-01-F-D metadata matching the 2×5 footprint.
 
 Nested PSU shapes must be evaluated in world coordinates with their 32 mm parent transform. The original local-coordinate PSU collision report was corrected by this transform audit.
 

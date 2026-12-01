@@ -167,7 +167,7 @@ doc.recompute()
 for index, (x, y) in enumerate(psu_mounts, 1):
     countersink = body.newObject('PartDesign::SubtractiveCone', 'PSU_Countersink_%02d' % index)
     countersink.Label = 'PSU Underside 90-degree Partial Countersink %02d' % index
-    countersink.Radius1 = 3.05
+    countersink.Radius1 = 2.35
     countersink.Radius2 = 1.75
     countersink.Height = 0.6
     countersink.Placement = App.Placement(App.Vector(x, y, 0), App.Rotation())
@@ -323,12 +323,13 @@ for i, y in enumerate([-7.5, 125.5]):
     feature('Thumbscrew_Retainer_%d' % (i + 1), 'McMaster 91065A850 M4 Retainer %d' % (i + 1), clip, hardware, (0.7, 0.7, 0.72))
 
 for i, (x, y) in enumerate(psu_mounts, 1):
-    shaft = cyl_z(x, y, 0.6, 1.5, 10.3)
-    head = Part.makeCone(3.0, 1.7, 1.7, App.Vector(x, y, -1.1), App.Vector(0, 0, 1))
-    feature('PSU_M3x12_Flat_Screw_%02d' % i, 'M3 x 12 Flat Head PSU Screw %02d' % i, shaft.fuse(head), hardware, (0.65, 0.67, 0.7))
-    washer = cyl_z(x, y, 7.0, 4.5, 1.0).cut(cyl_z(x, y, 6.5, 1.6, 2.0))
+    shaft = cyl_z(x, y, 0.6, 1.5, 12.3)
+    head = Part.makeCone(3.0, 1.5, 1.5, App.Vector(x, y, -1.1), App.Vector(0, 0, 1))
+    head = head.fuse(cyl_z(x, y, 0.4, 1.5, 0.2))
+    feature('PSU_M3x14_Flat_Screw_%02d' % i, 'M3 x 14 Flat Head PSU Screw %02d' % i, shaft.fuse(head), hardware, (0.65, 0.67, 0.7))
+    washer = cyl_z(x, y, 7.6, 4.5, 1.0).cut(cyl_z(x, y, 7.1, 1.6, 2.0))
     feature('PSU_M3_Washer_%02d' % i, 'M3 PSU PCB Washer %02d' % i, washer, hardware, (0.7, 0.7, 0.72))
-    feature('PSU_M3_Nut_%02d' % i, 'M3 PSU PCB Nut %02d' % i, hex_z(x, y, 8.0, 5.5, 2.4, 1.5), hardware, (0.65, 0.67, 0.7))
+    feature('PSU_M3_Nut_%02d' % i, 'M3 PSU PCB Nut %02d' % i, hex_z(x, y, 8.6, 5.5, 2.4, 1.5), hardware, (0.65, 0.67, 0.7))
 
 for i, (x, y, radius) in enumerate(mount_positions):
     if x == 300.0:
@@ -365,7 +366,7 @@ part_numbers = {
     'Bracket_M3_Insert': '94459A140',
     'Indicator_M2x6_Screw': '91200A102',
     'Indicator_M2_Insert': '94459A722',
-    'PSU_M3x12_Flat_Screw': '92125A132',
+    'PSU_M3x14_Flat_Screw': '92125A133',
     'PSU_M3_Washer': '91116A120',
     'PSU_M3_Nut': '91828A211',
     'DCDC_M3_Mount_Screw': '92095A168',
