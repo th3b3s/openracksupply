@@ -12,7 +12,7 @@ The general goal is to have an isolated, three phase dc/dc syncronous buck board
 
 ## Mechanical Assembly
 
-- `Unnamed_HexGrille.FCStd` contains the fan-cooled module tray, printable PSU air shroud, indicator-board bracket, hardware envelopes, and future underside DCDC board space.
+- `Unnamed_HexGrille.FCStd` contains the fan-cooled module tray, translucent printable PSU air shroud, indicator-board bracket, hardware envelopes, and future downstream DCDC board space.
 - `Rack3UFrontEnd.FCStd` contains the two-bay 19-inch 3U front-end concept and printable module carriers.
 - `Hardware/FrontPanelIndicator/` contains the mechanical five-LED indicator PCB project.
 - See `Hardware/Mechanical/ASSEMBLY.md` for dimensions, fabrication notes, design alternatives, and verification limits, and `Hardware/Mechanical/BOM.csv` for sourced hardware.

@@ -20,7 +20,7 @@ def remove_tree(obj):
     doc.removeObject(obj.Name)
 
 
-for name in ['PrintedParts', 'ModuleHardware', 'DCDC_Underside']:
+for name in ['PrintedParts', 'ModuleHardware', 'DCDC_Underside', 'DCDC_Downstream', 'IndicatorElectronics']:
     obj = doc.getObject(name)
     if obj:
         remove_tree(obj)
@@ -40,6 +40,17 @@ def feature(name, label, shape, group, color=(0.75, 0.75, 0.75), transparency=0)
 
 def box(x, y, z, dx, dy, dz):
     return Part.makeBox(dx, dy, dz, App.Vector(x, y, z))
+
+
+def chamfered_plate(x, y, z, dx, dy, dz, chamfer):
+    points = [
+        App.Vector(x + chamfer, y, z), App.Vector(x + dx - chamfer, y, z),
+        App.Vector(x + dx, y + chamfer, z), App.Vector(x + dx, y + dy - chamfer, z),
+        App.Vector(x + dx - chamfer, y + dy, z), App.Vector(x + chamfer, y + dy, z),
+        App.Vector(x, y + dy - chamfer, z), App.Vector(x, y + chamfer, z),
+    ]
+    points.append(points[0])
+    return Part.Face(Part.makePolygon(points)).extrude(App.Vector(0, 0, dz))
 
 
 def cyl_x(x, y, z, radius, length):
@@ -113,8 +124,13 @@ sketch.addGeometry(geometry, False)
 sketch.Label = 'FrontPanel_FanMounts_HexGrille_5LED'
 doc.recompute()
 
-mount_positions = [(40.0, 12.0, 1.75), (40.0, 106.0, 1.75), (300.0, 12.0, 2.25), (300.0, 106.0, 2.25), (435.0, 12.0, 1.75), (435.0, 106.0, 1.75)]
+mount_positions = [(320.0, 12.0, 1.75), (320.0, 106.0, 1.75), (300.0, 12.0, 2.25), (300.0, 106.0, 2.25), (440.0, 12.0, 1.75), (440.0, 106.0, 1.75)]
 body = doc.getObject('Body')
+for existing in reversed(list(body.Group)):
+    if existing.Name.startswith('PSU_Countersink_') or existing.Name in ['PSU_Mount_Pocket', 'PSU_Mount_Sketch']:
+        if body.Tip == existing:
+            body.Tip = existing.BaseFeature
+        doc.removeObject(existing.Name)
 old_sketch = doc.getObject('UndersideMountSketch')
 old_pocket = doc.getObject('UndersideMountPocket')
 if old_pocket:
@@ -123,7 +139,7 @@ if old_pocket:
 if old_sketch:
     doc.removeObject(old_sketch.Name)
 mount_sketch = body.newObject('Sketcher::SketchObject', 'UndersideMountSketch')
-mount_sketch.Label = 'Underside DCDC and Shroud Mounting Pattern'
+mount_sketch.Label = 'Downstream DCDC and Shroud Mounting Pattern'
 mount_sketch.Placement = App.Placement(App.Vector(0, 0, 1), App.Rotation())
 mount_sketch.addGeometry([Part.Circle(App.Vector(x, y, 0), App.Vector(0, 0, 1), r) for x, y, r in mount_positions], False)
 mount_pocket = body.newObject('PartDesign::Pocket', 'UndersideMountPocket')
@@ -136,12 +152,39 @@ doc.recompute()
 if not mount_pocket.Shape.isValid() or len(mount_pocket.Shape.Solids) != 1:
     raise RuntimeError('Tray mounting pocket failed')
 
+psu_mounts = [(x, y) for x in [50.2, 165.77, 185.2, 300.77] for y in [26.65, 91.42]]
+psu_sketch = body.newObject('Sketcher::SketchObject', 'PSU_Mount_Sketch')
+psu_sketch.Label = 'Mean Well EPP-500 Mounting Pattern'
+psu_sketch.Placement = App.Placement(App.Vector(0, 0, 1), App.Rotation())
+psu_sketch.addGeometry([Part.Circle(App.Vector(x, y, 0), App.Vector(0, 0, 1), 1.75) for x, y in psu_mounts], False)
+psu_pocket = body.newObject('PartDesign::Pocket', 'PSU_Mount_Pocket')
+psu_pocket.Label = 'Eight PSU Through Holes'
+psu_pocket.Profile = psu_sketch
+psu_pocket.Length = 3.0
+psu_pocket.Refine = True
+body.Tip = psu_pocket
+doc.recompute()
+for index, (x, y) in enumerate(psu_mounts, 1):
+    countersink = body.newObject('PartDesign::SubtractiveCone', 'PSU_Countersink_%02d' % index)
+    countersink.Label = 'PSU Underside 90-degree Partial Countersink %02d' % index
+    countersink.Radius1 = 3.05
+    countersink.Radius2 = 1.75
+    countersink.Height = 0.6
+    countersink.Placement = App.Placement(App.Vector(x, y, 0), App.Rotation())
+    countersink.Refine = True
+    body.Tip = countersink
+doc.recompute()
+if not body.Shape.isValid() or len(body.Shape.Solids) != 1:
+    raise RuntimeError('PSU mounting/countersink features failed')
+
 printed = doc.addObject('App::Part', 'PrintedParts')
 printed.Label = '3D Printed Parts - PETG or ABS'
 hardware = doc.addObject('App::Part', 'ModuleHardware')
 hardware.Label = 'McMaster-Carr Hardware - see BOM'
-underside = doc.addObject('App::Part', 'DCDC_Underside')
-underside.Label = 'DCDC Underside Envelope - Future Board'
+downstream = doc.addObject('App::Part', 'DCDC_Downstream')
+downstream.Label = 'DCDC Downstream Envelope - Future Board'
+electronics = doc.addObject('App::Part', 'IndicatorElectronics')
+electronics.Label = 'Indicator Electronics - Mouser / Kingbright / Samtec'
 
 ring_shapes = []
 for yc, zc in fan_centers:
@@ -201,7 +244,7 @@ bracket_mounts = [(y, z) for y in [55.0, 63.0] for z in [4.3, 42.5]]
 board_shape = box(6.0, 51.0, 2.0, 1.6, 16.0, 42.0)
 for y, z in board_mounts:
     board_shape = board_shape.cut(cyl_x(5.5, y, z, 1.1, 3.0))
-indicator_board = feature('Indicator_PCB', 'Front Panel Indicator PCB - 16 x 42 mm', board_shape, underside, (0.05, 0.45, 0.12))
+indicator_board = feature('Indicator_PCB', 'Front Panel Indicator PCB - 16 x 42 mm', board_shape, electronics, (0.05, 0.45, 0.12))
 indicator_board.addProperty('App::PropertyString', 'KiCadProject', 'Design')
 indicator_board.KiCadProject = 'Hardware/FrontPanelIndicator/FrontPanelIndicator.kicad_pcb'
 
@@ -226,9 +269,14 @@ bracket.addProperty('App::PropertyString', 'PCBMount', 'Design')
 bracket.PCBMount = 'Four M2 x 6 PCB screws and M2 inserts; four independent M3 x 6 front-panel screws stopping before the PCB'
 
 led_colors = [(0.1, 0.9, 0.2), (0.1, 0.9, 0.2), (0.95, 0.8, 0.1), (0.1, 0.9, 0.2), (0.95, 0.15, 0.1)]
+led_mpns = ['WP7104SGC', 'WP7104SGC', 'WP7104SYD', 'WP7104SGC', 'WP7104SRD']
 for i, z in enumerate([9.0, 16.0, 23.0, 30.0, 37.0]):
     led = cyl_x(0.0, 54.0, z, 1.5, 6.0)
-    feature('Status_LED_%d' % (i + 1), '3 mm Status LED %d' % (i + 1), led, hardware, led_colors[i])
+    led_obj = feature('Status_LED_%d' % (i + 1), 'Kingbright %s 3 mm Status LED' % led_mpns[i], led, electronics, led_colors[i])
+    led_obj.addProperty('App::PropertyString', 'ManufacturerPart', 'BOM')
+    led_obj.ManufacturerPart = 'Kingbright ' + led_mpns[i]
+    led_obj.addProperty('App::PropertyString', 'Distributor', 'BOM')
+    led_obj.Distributor = 'Mouser 604-' + led_mpns[i]
 
 for i, (y, z) in enumerate(fan_mounts):
     screw = cyl_x(-1.0, y, z, 1.5, 45.0).fuse(cyl_x(-5.0, y, z, 2.75, 3.0))
@@ -274,20 +322,30 @@ for i, y in enumerate([-7.5, 125.5]):
     clip = cyl_x(1.0, y, z, 4.0, 0.32).cut(cyl_x(0.5, y, z, 1.9, 1.0))
     feature('Thumbscrew_Retainer_%d' % (i + 1), 'McMaster 91065A850 M4 Retainer %d' % (i + 1), clip, hardware, (0.7, 0.7, 0.72))
 
+for i, (x, y) in enumerate(psu_mounts, 1):
+    shaft = cyl_z(x, y, 0.6, 1.5, 10.3)
+    head = Part.makeCone(3.0, 1.7, 1.7, App.Vector(x, y, -1.1), App.Vector(0, 0, 1))
+    feature('PSU_M3x12_Flat_Screw_%02d' % i, 'M3 x 12 Flat Head PSU Screw %02d' % i, shaft.fuse(head), hardware, (0.65, 0.67, 0.7))
+    washer = cyl_z(x, y, 7.0, 4.5, 1.0).cut(cyl_z(x, y, 6.5, 1.6, 2.0))
+    feature('PSU_M3_Washer_%02d' % i, 'M3 PSU PCB Washer %02d' % i, washer, hardware, (0.7, 0.7, 0.72))
+    feature('PSU_M3_Nut_%02d' % i, 'M3 PSU PCB Nut %02d' % i, hex_z(x, y, 8.0, 5.5, 2.4, 1.5), hardware, (0.65, 0.67, 0.7))
+
 for i, (x, y, radius) in enumerate(mount_positions):
     if x == 300.0:
         continue
-    standoff = hex_z(x, y, -12.0, 5.5, 12.0, 1.5)
-    feature('DCDC_M3_Standoff_%d' % (i + 1), 'M3 x 12 Standoff %d' % (i + 1), standoff, underside, (0.8, 0.65, 0.2))
-    screw = cyl_z(x, y, -13.5, 1.5, 16.0).fuse(cyl_z(x, y, 1.0, 2.75, 1.5))
-    feature('DCDC_M3_Mount_Screw_%d' % (i + 1), 'M3 DCDC Mount Screw %d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
+    standoff = hex_z(x, y, 1.0, 5.5, 12.0, 1.5)
+    feature('DCDC_M3_Standoff_%d' % (i + 1), 'M3 x 12 Standoff %d' % (i + 1), standoff, downstream, (0.8, 0.65, 0.2))
+    screw = cyl_z(x, y, 1.0, 1.5, 14.0).fuse(cyl_z(x, y, 14.6, 2.75, 1.5))
+    feature('DCDC_M3_Mount_Screw_%d' % (i + 1), 'M3 x 14 DCDC Mount Screw %d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
 
-board_envelope = box(5.0, 4.0, -13.6, 440.0, 110.0, 1.6)
-board_obj = feature('DCDC_Max_PCB_Envelope', 'Future DCDC PCB - Maximum 440 x 110 mm', board_envelope, underside, (0.05, 0.35, 0.12), 35)
+board_envelope = chamfered_plate(312.0, 4.0, 13.0, 133.0, 110.0, 1.6, 2.5)
+board_obj = feature('DCDC_Max_PCB_Envelope', 'Future DCDC PCB - Downstream Maximum 133 x 110 mm', board_envelope, downstream, (0.05, 0.35, 0.12), 35)
 board_obj.addProperty('App::PropertyString', 'OutlineMapping', 'Design')
-board_obj.OutlineMapping = 'KiCad (0,0) maps to tray (5,4); board top Z=-12; 1.6 mm thickness'
-heatsink_keepout = box(10.0, 9.0, -38.6, 430.0, 100.0, 25.0)
-keepout = feature('DCDC_Heatsink_Keepout', 'Reserved Underside Heatsink/Cable Space - 25 mm', heatsink_keepout, underside, (0.2, 0.5, 0.9), 85)
+board_obj.OutlineMapping = 'KiCad (0,0) maps to tray (312,4); board bottom Z=13; 1.6 mm thickness'
+heatsink_keepout = box(317.0, 9.0, 14.6, 123.0, 100.0, 25.0)
+for x, y in [(320.0, 12.0), (320.0, 106.0), (440.0, 12.0), (440.0, 106.0)]:
+    heatsink_keepout = heatsink_keepout.cut(cyl_z(x, y, 14.0, 6.0, 26.0))
+keepout = feature('DCDC_Heatsink_Keepout', 'Reserved Downstream Heatsink/Cable Space Above PCB - 25 mm', heatsink_keepout, downstream, (0.2, 0.5, 0.9), 85)
 keepout.addProperty('App::PropertyString', 'Purpose', 'Design')
 keepout.Purpose = 'Reserved volume only; no DCDC components are designed in this pass'
 
@@ -307,6 +365,10 @@ part_numbers = {
     'Bracket_M3_Insert': '94459A140',
     'Indicator_M2x6_Screw': '91200A102',
     'Indicator_M2_Insert': '94459A722',
+    'PSU_M3x12_Flat_Screw': '92125A132',
+    'PSU_M3_Washer': '91116A120',
+    'PSU_M3_Nut': '91828A211',
+    'DCDC_M3_Mount_Screw': '92095A168',
 }
 for obj in hardware.Group:
     for prefix, part_number in part_numbers.items():
@@ -314,7 +376,7 @@ for obj in hardware.Group:
             obj.addProperty('App::PropertyString', 'ManufacturerPart', 'BOM')
             obj.ManufacturerPart = 'McMaster-Carr ' + part_number
             break
-for obj in underside.Group:
+for obj in downstream.Group:
     if obj.Name.startswith('DCDC_M3_Standoff'):
         obj.addProperty('App::PropertyString', 'ManufacturerPart', 'BOM')
         obj.ManufacturerPart = 'McMaster-Carr 95947A039'
@@ -329,7 +391,7 @@ for obj in doc.Objects:
         obj.Visibility = False
     if obj.TypeId == 'Part::Feature':
         obj.Visibility = True
-for obj in [printed, hardware, underside]:
+for obj in [printed, hardware, downstream, electronics]:
     obj.Visibility = True
 for obj in doc.Objects:
     if obj.Name.startswith('DCDC_Heatsink_Keepout'):
@@ -342,11 +404,28 @@ for name, filename in [('PSU_Air_Shroud', 'PSU_Air_Shroud.stl'), ('LED_PCB_Brack
         raise RuntimeError('%s is not one valid printable solid' % name)
     Mesh.export([obj], os.path.join(OUT_DIR, filename))
 
+if App.GuiUp and 'Unnamed' in App.listDocuments():
+    original = App.getDocument('Unnamed')
+    for i in range(40):
+        original_name = 'Part__Feature%03d' % i if i else 'Part__Feature'
+        source = original.getObject(original_name)
+        if not source:
+            continue
+        for target_name in [original_name, 'Part__Feature%03d' % (i + 40)]:
+            target = doc.getObject(target_name)
+            if target and target.ViewObject:
+                target.ViewObject.ShapeColor = source.ViewObject.ShapeColor
+                target.ViewObject.DiffuseColor = source.ViewObject.DiffuseColor
+                target.ViewObject.Transparency = source.ViewObject.Transparency
+                target.Visibility = True
+if shroud.ViewObject:
+    shroud.ViewObject.Transparency = 65
+
 doc.save()
 print('Saved', DOC_PATH)
 print('Fan mounting holes', len(fan_mounts), 'hex openings', len(hex_centers))
 for name in ['PSU_Air_Shroud', 'LED_PCB_Bracket', 'DCDC_Max_PCB_Envelope']:
     obj = doc.getObject(name)
     print(name, 'valid', obj.Shape.isValid(), 'solids', len(obj.Shape.Solids), 'BB', obj.Shape.BoundBox, 'volume', obj.Shape.Volume)
-print('Tray valid', mount_pocket.Shape.isValid(), 'solids', len(mount_pocket.Shape.Solids))
+print('Tray valid', body.Shape.isValid(), 'solids', len(body.Shape.Solids), 'PSU mounts', len(psu_mounts))
 App.closeDocument(doc.Name)
