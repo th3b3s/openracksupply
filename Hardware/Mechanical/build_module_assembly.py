@@ -1,0 +1,278 @@
+import FreeCAD as App
+import Part
+import Mesh
+import Sketcher
+import math
+import os
+
+ROOT = '/home/tliao/Desktop/DCDC'
+DOC_PATH = os.path.join(ROOT, 'Unnamed_HexGrille.FCStd')
+OUT_DIR = os.path.join(ROOT, 'Hardware', 'Mechanical')
+os.makedirs(OUT_DIR, exist_ok=True)
+
+doc = App.openDocument(DOC_PATH)
+
+
+def remove_tree(obj):
+    if hasattr(obj, 'Group'):
+        for child in list(obj.Group):
+            remove_tree(child)
+    doc.removeObject(obj.Name)
+
+
+for name in ['PrintedParts', 'ModuleHardware', 'DCDC_Underside']:
+    obj = doc.getObject(name)
+    if obj:
+        remove_tree(obj)
+
+
+def feature(name, label, shape, group, color=(0.75, 0.75, 0.75), transparency=0):
+    obj = doc.addObject('Part::Feature', name)
+    obj.Label = label
+    obj.Shape = shape
+    group.addObject(obj)
+    obj.Visibility = True
+    if obj.ViewObject:
+        obj.ViewObject.ShapeColor = color
+        obj.ViewObject.Transparency = transparency
+    return obj
+
+
+def box(x, y, z, dx, dy, dz):
+    return Part.makeBox(dx, dy, dz, App.Vector(x, y, z))
+
+
+def cyl_x(x, y, z, radius, length):
+    return Part.makeCylinder(radius, length, App.Vector(x, y, z), App.Vector(1, 0, 0))
+
+
+def cyl_z(x, y, z, radius, length):
+    return Part.makeCylinder(radius, length, App.Vector(x, y, z), App.Vector(0, 0, 1))
+
+
+def hex_x(x, y, z, across_flats, length, bore=0):
+    radius = across_flats / math.sqrt(3.0)
+    points = [App.Vector(x, y + radius * math.cos(math.radians(60 * i)), z + radius * math.sin(math.radians(60 * i))) for i in range(6)]
+    points.append(points[0])
+    face = Part.Face(Part.makePolygon(points))
+    shape = face.extrude(App.Vector(length, 0, 0))
+    if bore:
+        shape = shape.cut(cyl_x(x - 0.5, y, z, bore, length + 1.0))
+    return shape
+
+
+def hex_z(x, y, z, across_flats, length, bore=0):
+    radius = across_flats / math.sqrt(3.0)
+    points = [App.Vector(x + radius * math.cos(math.radians(60 * i)), y + radius * math.sin(math.radians(60 * i)), z) for i in range(6)]
+    points.append(points[0])
+    face = Part.Face(Part.makePolygon(points))
+    shape = face.extrude(App.Vector(0, 0, length))
+    if bore:
+        shape = shape.cut(cyl_z(x, y, z - 0.5, bore, length + 1.0))
+    return shape
+
+
+fan_centers = [(29.0, 23.251625), (89.0, 23.251625)]
+fan_mounts = []
+for yc, zc in fan_centers:
+    for dy in [-16.0, 16.0]:
+        for dz in [-16.0, 16.0]:
+            fan_mounts.append((yc + dy, zc + dz))
+
+sketch = doc.getObject('Sketch002')
+for index in range(sketch.GeometryCount - 1, 9, -1):
+    sketch.delGeometry(index)
+geometry = [Part.Circle(App.Vector(y, z, 0), App.Vector(0, 0, 1), 1.75) for y, z in fan_mounts]
+across_flats = 4.5
+web = 1.0
+radius = across_flats / math.sqrt(3.0)
+column_pitch = 1.5 * radius * ((across_flats + web) / across_flats)
+row_pitch = across_flats + web
+hex_centers = []
+for y_min, y_max, y_center in [(10.0, 48.0, 29.0), (70.0, 108.0, 89.0)]:
+    for column in range(-12, 13):
+        y = y_center + column * column_pitch
+        z_offset = (abs(column) % 2) * row_pitch / 2.0
+        for row in range(-10, 11):
+            z = 23.5 + row * row_pitch + z_offset
+            points = [App.Vector(y + radius * math.cos(math.radians(60 * n)), z + radius * math.sin(math.radians(60 * n)), 0) for n in range(6)]
+            inside = all(y_min - 1e-7 <= p.x <= y_max + 1e-7 and 7.0 - 1e-7 <= p.y <= 40.0 + 1e-7 for p in points)
+            clear_of_mounts = all(math.hypot(y - my, z - mz) >= radius + 1.75 + web for my, mz in fan_mounts)
+            if inside and clear_of_mounts:
+                for n in range(6):
+                    geometry.append(Part.LineSegment(points[n], points[(n + 1) % 6]))
+                hex_centers.append((y, z))
+for z in [9.0, 16.0, 23.0, 30.0, 37.0]:
+    geometry.append(Part.Circle(App.Vector(54.0, z, 0), App.Vector(0, 0, 1), 1.6))
+sketch.addGeometry(geometry, False)
+sketch.Label = 'FrontPanel_FanMounts_HexGrille_5LED'
+doc.recompute()
+
+mount_positions = [(40.0, 10.0, 1.75), (40.0, 108.0, 1.75), (268.0, 10.0, 2.25), (268.0, 108.0, 2.25), (435.0, 10.0, 1.75), (435.0, 108.0, 1.75)]
+body = doc.getObject('Body')
+old_sketch = doc.getObject('UndersideMountSketch')
+old_pocket = doc.getObject('UndersideMountPocket')
+if old_pocket:
+    body.Tip = doc.getObject('Pocket')
+    doc.removeObject(old_pocket.Name)
+if old_sketch:
+    doc.removeObject(old_sketch.Name)
+mount_sketch = body.newObject('Sketcher::SketchObject', 'UndersideMountSketch')
+mount_sketch.Label = 'Underside DCDC and Shroud Mounting Pattern'
+mount_sketch.Placement = App.Placement(App.Vector(0, 0, 1), App.Rotation())
+mount_sketch.addGeometry([Part.Circle(App.Vector(x, y, 0), App.Vector(0, 0, 1), r) for x, y, r in mount_positions], False)
+mount_pocket = body.newObject('PartDesign::Pocket', 'UndersideMountPocket')
+mount_pocket.Label = 'Tray Mounting Holes'
+mount_pocket.Profile = mount_sketch
+mount_pocket.Length = 3.0
+mount_pocket.Refine = True
+body.Tip = mount_pocket
+doc.recompute()
+if not mount_pocket.Shape.isValid() or len(mount_pocket.Shape.Solids) != 1:
+    raise RuntimeError('Tray mounting pocket failed')
+
+printed = doc.addObject('App::Part', 'PrintedParts')
+printed.Label = '3D Printed Parts - PETG or ABS'
+hardware = doc.addObject('App::Part', 'ModuleHardware')
+hardware.Label = 'McMaster-Carr Hardware - see BOM'
+underside = doc.addObject('App::Part', 'DCDC_Underside')
+underside.Label = 'DCDC Underside Envelope - Future Board'
+
+ring_shapes = []
+for yc, zc in fan_centers:
+    ring = box(33.0, yc - 21.25, zc - 21.25, 3.0, 42.5, 42.5)
+    ring = ring.cut(cyl_x(32.5, yc, zc, 19.0, 4.0))
+    for my, mz in fan_mounts:
+        if abs(my - yc) < 20 and abs(mz - zc) < 20:
+            ring = ring.cut(cyl_x(32.5, my, mz, 1.75, 4.0))
+    ring_shapes.append(ring)
+
+walls = [
+    box(36.0, 5.0, 1.0, 244.0, 3.0, 43.5),
+    box(36.0, 110.0, 1.0, 244.0, 3.0, 43.5),
+    box(36.0, 18.0, 1.0, 244.0, 2.0, 43.5),
+    box(36.0, 100.0, 1.0, 244.0, 2.0, 43.5),
+    box(36.0, 5.0, 44.5, 244.0, 108.0, 3.0),
+    box(258.0, 0.0, 1.0, 22.0, 20.0, 4.0),
+    box(258.0, 98.0, 1.0, 22.0, 20.0, 4.0),
+]
+shroud_shape = ring_shapes[0].fuse(ring_shapes[1])
+for wall in walls:
+    shroud_shape = shroud_shape.fuse(wall)
+for x in [80.0, 150.0, 220.0]:
+    shroud_shape = shroud_shape.cut(box(x, 9.0, 43.5, 25.0, 8.0, 5.0))
+    shroud_shape = shroud_shape.cut(box(x, 102.0, 43.5, 25.0, 8.0, 5.0))
+for y in [10.0, 108.0]:
+    shroud_shape = shroud_shape.cut(cyl_z(268.0, y, 0.0, 2.25, 7.0))
+    cone = Part.makeCone(2.25, 4.2, 2.0, App.Vector(268.0, y, 3.0), App.Vector(0, 0, 1))
+    shroud_shape = shroud_shape.cut(cone)
+shroud_shape = shroud_shape.removeSplitter()
+shroud = feature('PSU_Air_Shroud', 'PSU Air Shroud - Dual Fan to Dual EPP-500', shroud_shape, printed, (0.95, 0.55, 0.15))
+shroud.addProperty('App::PropertyString', 'Airflow', 'Design')
+shroud.Airflow = '+X; two 40 mm fans to both Mean Well EPP-500-48 supplies'
+shroud.addProperty('App::PropertyString', 'PrintOrientation', 'Design')
+shroud.PrintOrientation = 'Roof on build plate with duct opening upward; support fan-flange overhangs as needed'
+shroud.addProperty('App::PropertyLength', 'NominalWall', 'Design')
+shroud.NominalWall = 3.0
+
+board_shape = box(6.0, 46.0, 2.0, 1.6, 24.0, 42.0)
+for y in [49.0, 67.0]:
+    for z in [5.0, 41.0]:
+        board_shape = board_shape.cut(cyl_x(5.5, y, z, 1.1, 3.0))
+indicator_board = feature('Indicator_PCB', 'Front Panel Indicator PCB - 24 x 42 mm', board_shape, underside, (0.05, 0.45, 0.12))
+indicator_board.addProperty('App::PropertyString', 'KiCadProject', 'Design')
+indicator_board.KiCadProject = 'Hardware/FrontPanelIndicator/FrontPanelIndicator.kicad_pcb'
+
+frame = box(12.0, 46.0, 2.0, 3.0, 24.0, 42.0)
+frame = frame.cut(box(11.5, 51.0, 8.0, 4.0, 14.0, 30.0))
+for y in [49.0, 67.0]:
+    for z in [5.0, 41.0]:
+        standoff = cyl_x(7.6, y, z, 3.5, 7.4)
+        standoff = standoff.cut(cyl_x(7.0, y, z, 1.6, 8.5))
+        frame = frame.fuse(standoff)
+for z in [7.251625, 39.251625]:
+    arm = box(12.0, 42.0, z - 3.0, 24.0, 34.0, 6.0)
+    frame = frame.fuse(arm)
+for y in [45.0, 73.0]:
+    for z in [7.251625, 39.251625]:
+        frame = frame.cut(cyl_x(11.0, y, z, 1.75, 26.0))
+frame = frame.removeSplitter()
+bracket = feature('LED_PCB_Bracket', 'LED PCB Bracket - Inner Four Fan Screws', frame, printed, (0.95, 0.55, 0.15))
+bracket.addProperty('App::PropertyString', 'PCBMount', 'Design')
+bracket.PCBMount = 'Four M2 x 6 screws into M2 heat-set inserts; board front at X=6 mm'
+
+led_colors = [(0.1, 0.9, 0.2), (0.1, 0.9, 0.2), (0.95, 0.8, 0.1), (0.1, 0.9, 0.2), (0.95, 0.15, 0.1)]
+for i, z in enumerate([9.0, 16.0, 23.0, 30.0, 37.0]):
+    led = cyl_x(0.0, 54.0, z, 1.5, 6.0)
+    feature('Status_LED_%d' % (i + 1), '3 mm Status LED %d' % (i + 1), led, hardware, led_colors[i])
+
+for i, (y, z) in enumerate(fan_mounts):
+    screw = cyl_x(-1.0, y, z, 1.5, 40.0).fuse(cyl_x(-4.0, y, z, 2.75, 3.0))
+    feature('Fan_M3x40_Screw_%02d' % (i + 1), 'M3 x 40 Fan/Shroud Screw %02d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
+    nut = hex_x(36.0, y, z, 5.5, 4.0, 1.5)
+    feature('Fan_M3_Nut_%02d' % (i + 1), 'M3 Nylon-Insert Locknut %02d' % (i + 1), nut, hardware, (0.65, 0.67, 0.7))
+
+for i, y in enumerate([10.0, 108.0]):
+    screw = cyl_z(268.0, y, -7.0, 2.0, 10.0)
+    head = Part.makeCone(2.0, 4.0, 2.0, App.Vector(268.0, y, 3.0), App.Vector(0, 0, 1))
+    screw = screw.fuse(head)
+    feature('Shroud_M4_Countersunk_%d' % (i + 1), 'M4 x 12 Flat Head Shroud Screw %d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
+    feature('Shroud_M4_Nut_%d' % (i + 1), 'M4 Nut %d' % (i + 1), hex_z(268.0, y, -3.2, 7.0, 3.2, 2.0), hardware, (0.65, 0.67, 0.7))
+
+for i, y in enumerate([-7.5, 125.5]):
+    z = 22.5
+    screw = cyl_x(-2.0, y, z, 2.0, 22.0)
+    screw = screw.fuse(cyl_x(-10.0, y, z, 4.0, 8.0))
+    thumb = feature('Captive_M4_Thumbscrew_%d' % (i + 1), 'McMaster 95536A357 Captive M4 Thumbscrew %d' % (i + 1), screw, hardware, (0.35, 0.38, 0.42))
+    thumb.addProperty('App::PropertyString', 'Retention', 'Design')
+    thumb.Retention = 'Two 12 mm washers bridge the 9 mm hole; 91065A850 retainer behind panel; receiver front at X=14.5 mm'
+    front_washer = cyl_x(-2.0, y, z, 6.0, 1.0).cut(cyl_x(-2.5, y, z, 2.15, 2.0))
+    rear_washer = cyl_x(0.0, y, z, 6.0, 1.0).cut(cyl_x(-0.5, y, z, 2.15, 2.0))
+    feature('Thumbscrew_Front_Washer_%d' % (i + 1), 'M4 12 mm Front Washer %d' % (i + 1), front_washer, hardware, (0.7, 0.7, 0.72))
+    feature('Thumbscrew_Rear_Washer_%d' % (i + 1), 'M4 12 mm Rear Washer %d' % (i + 1), rear_washer, hardware, (0.7, 0.7, 0.72))
+    clip = cyl_x(1.0, y, z, 4.0, 0.32).cut(cyl_x(0.5, y, z, 1.9, 1.0))
+    feature('Thumbscrew_Retainer_%d' % (i + 1), 'McMaster 91065A850 M4 Retainer %d' % (i + 1), clip, hardware, (0.7, 0.7, 0.72))
+
+for i, (x, y, radius) in enumerate(mount_positions):
+    if x == 268.0:
+        continue
+    standoff = hex_z(x, y, -12.0, 5.5, 12.0, 1.5)
+    feature('DCDC_M3_Standoff_%d' % (i + 1), 'M3 x 12 Standoff %d' % (i + 1), standoff, underside, (0.8, 0.65, 0.2))
+    screw = cyl_z(x, y, -14.0, 1.5, 16.5).fuse(cyl_z(x, y, 1.0, 2.75, 1.5))
+    feature('DCDC_M3_Mount_Screw_%d' % (i + 1), 'M3 DCDC Mount Screw %d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
+
+board_envelope = box(5.0, 4.0, -13.6, 440.0, 110.0, 1.6)
+board_obj = feature('DCDC_Max_PCB_Envelope', 'Future DCDC PCB - Maximum 440 x 110 mm', board_envelope, underside, (0.05, 0.35, 0.12), 35)
+board_obj.addProperty('App::PropertyString', 'OutlineMapping', 'Design')
+board_obj.OutlineMapping = 'KiCad (0,0) maps to tray (5,4); board top Z=-12; 1.6 mm thickness'
+heatsink_keepout = box(10.0, 9.0, -38.6, 430.0, 100.0, 25.0)
+keepout = feature('DCDC_Heatsink_Keepout', 'Reserved Underside Heatsink/Cable Space - 25 mm', heatsink_keepout, underside, (0.2, 0.5, 0.9), 85)
+keepout.addProperty('App::PropertyString', 'Purpose', 'Design')
+keepout.Purpose = 'Reserved volume only; no DCDC components are designed in this pass'
+
+for obj in doc.Objects:
+    if obj.TypeId in ['App::Line', 'App::Plane', 'App::Point']:
+        obj.Visibility = False
+    if obj.TypeId == 'Part::Feature':
+        obj.Visibility = True
+for obj in [printed, hardware, underside]:
+    obj.Visibility = True
+for obj in doc.Objects:
+    if obj.Name.startswith('DCDC_Heatsink_Keepout'):
+        obj.Visibility = False
+
+doc.recompute()
+for name in ['PSU_Air_Shroud', 'LED_PCB_Bracket']:
+    obj = doc.getObject(name)
+    if not obj.Shape.isValid() or len(obj.Shape.Solids) != 1:
+        raise RuntimeError('%s is not one valid printable solid' % name)
+    Mesh.export([obj], os.path.join(OUT_DIR, name + '.stl'))
+
+doc.save()
+print('Saved', DOC_PATH)
+print('Fan mounting holes', len(fan_mounts), 'hex openings', len(hex_centers))
+for name in ['PSU_Air_Shroud', 'LED_PCB_Bracket', 'DCDC_Max_PCB_Envelope']:
+    obj = doc.getObject(name)
+    print(name, 'valid', obj.Shape.isValid(), 'solids', len(obj.Shape.Solids), 'BB', obj.Shape.BoundBox, 'volume', obj.Shape.Volume)
+print('Tray valid', mount_pocket.Shape.isValid(), 'solids', len(mount_pocket.Shape.Solids))
+App.closeDocument(doc.Name)

@@ -10,4 +10,11 @@ The general goal is to have an isolated, three phase dc/dc syncronous buck board
 - The self-contained component library is in `PartsLib/`; project library tables use a relative `PartsLib` link.
 - `STM32CubeMX/DCDCBoard/DCDCBoard.ioc` is an STM32H743ZIT6 (LQFP144) STM32CubeMX 6.17 project configured for CMake. Pinout and peripheral assignments were intentionally left for the board design.
 
+## Mechanical Assembly
+
+- `Unnamed_HexGrille.FCStd` contains the fan-cooled module tray, printable PSU air shroud, indicator-board bracket, hardware envelopes, and future underside DCDC board space.
+- `Rack3UFrontEnd.FCStd` contains the four-bay 19-inch 3U front-end concept and printable module carriers.
+- `Hardware/FrontPanelIndicator/` contains the mechanical five-LED indicator PCB project.
+- See `Hardware/Mechanical/ASSEMBLY.md` for dimensions, fabrication notes, design alternatives, and verification limits, and `Hardware/Mechanical/BOM.csv` for sourced hardware.
+
 This project remains licensed under CERN-OHL-W; see `LICENSE` and `NOTICE`. Third-party and derived component-library assets retain their original terms, as described in `PartsLib/README.md`.
