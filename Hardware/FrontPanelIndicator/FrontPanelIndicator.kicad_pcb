@@ -124,7 +124,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000201")
-		(at 3 3)
+		(at 13 8)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H1" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000202") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -138,7 +138,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000211")
-		(at 13 3)
+		(at 13 34)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H2" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000212") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -152,7 +152,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000221")
-		(at 3 39)
+		(at 9 14)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H3" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000222") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -166,7 +166,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000231")
-		(at 13 39)
+		(at 9 28)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H4" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000232") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -181,7 +181,7 @@
 	(footprint "PinHeader_2x05_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000301")
-		(at 12 21)
+		(at 13.19 21)
 		(descr "Unrouted 2x5 vertical through-hole header, 2.54 mm pitch")
 		(tags "connector 2x5 2.54mm THT mechanical")
 		(property "Reference" "J1" (at 0 -7.1) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000302") (effects (font (size 0.8 0.8) (thickness 0.15))))

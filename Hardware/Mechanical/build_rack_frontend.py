@@ -95,8 +95,8 @@ def carrier_shape(side):
     shape = shape.cut(cyl_z(0, 0, -0.5, 2.25, 21.0))
     shape = shape.cut(hex_z(0, 0, 14.5, 7.3, 3.5, 2.0))
     for y in [-8.0, 8.0]:
-        shape = shape.cut(cyl_z(mount_x, y, 2.0, 1.7, 9.5))
-        shape = shape.cut(cyl_z(mount_x, y, 2.0, 2.0, 5.7))
+        shape = shape.cut(cyl_z(mount_x, y, 2.05, 1.7, 9.5))
+        shape = shape.cut(cyl_z(mount_x, y, 2.05, 2.0, 5.8))
     return shape.removeSplitter()
 
 
@@ -121,6 +121,8 @@ for bay_index, (x, y) in enumerate([(x, y) for x in bay_x for y in bay_y], 1):
             screw = cyl_z(screw_x, screw_y, 0.0, 1.5, 10.0)
             screw = screw.fuse(cyl_z(screw_x, screw_y, -1.5, 2.75, 1.5))
             feature('Bay%d_%s_M3_%s' % (bay_index, side, 'A' if dy < 0 else 'B'), 'M3 x 10 Button Head Carrier Screw', screw, hardware, (0.65, 0.67, 0.7))
+            insert = cyl_z(screw_x, screw_y, 2.05, 2.0, 5.7).cut(cyl_z(screw_x, screw_y, 1.5, 1.5, 6.7))
+            feature('Bay%d_%s_M3_Insert_%s' % (bay_index, side, 'A' if dy < 0 else 'B'), 'M3 Heat-Set Rack Carrier Insert', insert, hardware, (0.8, 0.65, 0.2))
 
     panel = box(x + 1.0, y + 2.0, 1.0, 148.0, 46.0, 1.0)
     for fan_x in [44.0, 104.0]:
@@ -131,6 +133,8 @@ for bay_index, (x, y) in enumerate([(x, y) for x in bay_x for y in bay_y], 1):
         panel = panel.cut(cyl_z(thumb_x, center_y, 0.5, 4.5, 2.0))
         head = cyl_z(thumb_x, center_y, -8.0, 4.0, 8.0)
         feature('Bay%d_Thumb_%d' % (bay_index, 1 if thumb_x < x + 75 else 2), 'Captive M4 Thumbscrew Head', head, hardware, (0.35, 0.38, 0.42))
+        nut = hex_z(thumb_x, center_y, 14.5, 7.0, 3.2, 2.0)
+        feature('Bay%d_M4_Nut_%d' % (bay_index, 1 if thumb_x < x + 75 else 2), 'M4 Thumbscrew Receiving Nut', nut, hardware, (0.65, 0.67, 0.7))
     feature('Bay%d_ModuleFront' % bay_index, 'Bay %d Module Front Placeholder' % bay_index, panel, modules, (0.65, 0.68, 0.72))
 
 front = front.removeSplitter()
@@ -147,7 +151,14 @@ space_obj.addProperty('App::PropertyString', 'DepthCaveat', 'Design')
 space_obj.DepthCaveat = 'Rack depth is not standardized; 450 mm module requires a measured cabinet with rear cable clearance'
 
 for obj in hardware.Group:
-    part_number = '92095A182' if '_M3_' in obj.Name else '95536A357'
+    if '_M3_Insert_' in obj.Name:
+        part_number = '94459A140'
+    elif '_M4_Nut_' in obj.Name:
+        part_number = '91828A231'
+    elif '_M3_' in obj.Name:
+        part_number = '92095A182'
+    else:
+        part_number = '95536A357'
     obj.addProperty('App::PropertyString', 'ManufacturerPart', 'BOM')
     obj.ManufacturerPart = 'McMaster-Carr ' + part_number
 for obj in [left_export, right_export]:

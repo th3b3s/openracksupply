@@ -29,7 +29,7 @@ The module uses X for front-to-rear airflow, Y across the front panel, and Z ver
 
 The fan grilles remain simple through-cuts in the 1 mm sheet. Eight 3.5 mm fan mounting holes were added on the two 32 mm square patterns, along with four independent 3.4 mm indicator-bracket holes and two 4 mm fan-wiring reliefs. Hexagons within one millimeter of these cutouts were removed, leaving 70 complete hex openings. The two 9 mm wing holes are retained for captive thumbscrews.
 
-Two 4.822 mm rigid printed spacer rings seal the original axial gap between the panel and fan frames. They carry the same fan-hole pattern, rotor opening, and wiring relief. This gives the through-bolts a clamped stack instead of leaving the fans unsupported.
+Two 4.822 mm rigid printed spacer rings seal the original axial gap between the panel and fan frames. They carry the same fan-hole pattern, rotor opening, and wiring relief. This gives the through-bolts a clamped stack instead of leaving the fans unsupported. A 0.178 mm allowance between each fan rear and inlet ring is reserved for a thin compressible gasket; dress the fan leads so they do not bear on the front washers.
 
 Eight M3 × 45 screws clamp the front panel, fans, inlet rings, and indicator bracket. Each screw has a 9 mm-OD washer at both ends and a nylon-insert locknut. The modeled stack leaves approximately 3 mm of screw projection beyond the locknut. Same Sky specifies M3 pan-head screws and approximately 0.74 N·m maximum fan mounting torque; the socket-head catalog substitute should not be over-tightened.
 
@@ -49,9 +49,9 @@ Each fan has a 3.67 A catalog maximum at 12 V. Use a separate 12 V supply sized 
 
 ## Indicator PCB
 
-The indicator bracket uses four independent M3 × 12 button-head screws through the front panel into M3 heat-set inserts; it does not share fan screws or enter either fan housing. Four M2 × 6 screws and M2 heat-set inserts support the 16 × 42 mm board. Provide at least 5 mm total M2 screw/insert depth and a small bottom relief. The five LED centers line up with the 3.2 mm front-panel holes at 7 mm vertical pitch. The central bracket opening and shroud raceways provide a wiring path.
+The indicator bracket uses four independent M3 × 6 button-head screws through the front panel into M3 heat-set inserts; the shafts stop before the PCB, and the bracket does not share fan screws or enter either fan housing. Four M2 × 6 screws and M2 heat-set inserts support the 16 × 42 mm board on a separate mounting pattern. Provide at least 5 mm total M2 screw/insert depth and a small bottom relief. The five LED centers line up with the 3.2 mm front-panel holes at 7 mm vertical pitch. The central bracket opening and shroud raceways provide a wiring path.
 
-The indicator KiCad project is mechanical only: footprints are placed, but circuitry and routing are intentionally left for later.
+The indicator KiCad project is mechanical only: footprints are placed, but circuitry and routing are intentionally left for later. The 2×5 connector origin is local `(13.19, 21)`; all footprint courtyards are disjoint and inside the board.
 
 ## Captive thumbscrews
 
@@ -93,6 +93,6 @@ Choices kept reversible:
 
 ## Verification limits
 
-The FCStd solids are checked programmatically and the STL files are regenerated from the single-solid printable masters. All five exported STLs are also reopened as watertight meshes with no non-manifold edges or detected self-intersections. The KiCad outlines are checked as parsed geometry. Independent static review confirmed that the main board retains all 190 footprints, 746 tracks, 322 vias, 27 zones, and all placements, with no unexpected diff beyond the outline. Its cached zone fills still represent the old outline: open the board in KiCad 10, run **Fill All Zones**, save, and run complete DRC before fabrication. Refilling does not enlarge zone-definition polygons into the newly added board area; that is a separate circuit-design decision.
+The FCStd solids are checked programmatically and the STL files are regenerated from the single-solid printable masters. All five exported STLs are also reopened as watertight meshes with no non-manifold edges or detected self-intersections. Final targeted checks show zero bracket/PCB/tray, bracket-screw/PCB, rear fan washer/nut-shroud, carrier/sheet, carrier/module, and adjacent-carrier intersections. The minimum M3/M2 indicator mounting-center spacing is 5.787 mm, and the bracket starts at Z = 1.0 mm. The KiCad outlines are checked as parsed geometry. Independent static review confirmed that the main board retains all 190 footprints, 746 tracks, 322 vias, 27 zones, and all placements, with no unexpected diff beyond the outline. Its cached zone fills still represent the old outline: open the board in KiCad 10, run **Fill All Zones**, save, and run complete DRC before fabrication. Refilling does not enlarge zone-definition polygons into the newly added board area; that is a separate circuit-design decision.
 
 Native KiCad 10 open, zone refill, and DRC remain necessary because `kicad-cli` is unavailable in this environment. Existing DCDC footprints and routing are preserved; enlarging the mechanical outline does not constitute electrical validation or a completed thermal/mechanical board integration.

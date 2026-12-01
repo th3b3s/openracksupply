@@ -86,7 +86,7 @@ for index in range(sketch.GeometryCount - 1, 9, -1):
     sketch.delGeometry(index)
 panel_keepouts = [(y, z, 1.75) for y, z in fan_mounts]
 panel_keepouts += [(39.67, 41.5, 2.0), (99.67, 41.5, 2.0)]
-panel_keepouts += [(y, z, 1.7) for y in [55.0, 63.0] for z in [3.5, 42.5]]
+panel_keepouts += [(y, z, 1.7) for y in [55.0, 63.0] for z in [4.3, 42.5]]
 geometry = [Part.Circle(App.Vector(y, z, 0), App.Vector(0, 0, 1), r) for y, z, r in panel_keepouts]
 across_flats = 4.5
 web = 1.0
@@ -158,8 +158,8 @@ walls = [
     box(36.0, 16.25, 1.0, 276.0, 2.0, 43.5),
     box(36.0, 100.25, 1.0, 276.0, 2.0, 43.5),
     box(36.0, 5.0, 44.5, 276.0, 108.0, 3.0),
-    box(290.0, 0.0, 1.0, 22.0, 20.0, 4.0),
-    box(290.0, 98.0, 1.0, 22.0, 20.0, 4.0),
+    box(290.0, 0.0, 1.0, 22.0, 18.25, 4.0),
+    box(290.0, 100.25, 1.0, 22.0, 17.75, 4.0),
 ]
 shroud_shape = ring_shapes[0].fuse(ring_shapes[1])
 for wall in walls:
@@ -168,7 +168,8 @@ for x in [80.0, 160.0, 240.0]:
     shroud_shape = shroud_shape.cut(box(x, 9.0, 43.5, 25.0, 7.0, 5.0))
     shroud_shape = shroud_shape.cut(box(x, 103.0, 43.5, 25.0, 7.0, 5.0))
 for y, z in fan_mounts:
-    shroud_shape = shroud_shape.cut(cyl_x(36.0, y, z, 3.1, 5.5))
+    shroud_shape = shroud_shape.cut(cyl_x(36.0, y, z, 4.6, 1.2))
+    shroud_shape = shroud_shape.cut(cyl_x(37.0, y, z, 3.3, 5.0))
 for y in [12.0, 106.0]:
     shroud_shape = shroud_shape.cut(cyl_z(300.0, y, 0.0, 2.25, 7.0))
     cone = Part.makeCone(2.25, 4.2, 2.0, App.Vector(300.0, y, 3.0), App.Vector(0, 0, 1))
@@ -181,6 +182,8 @@ shroud.addProperty('App::PropertyString', 'PrintOrientation', 'Design')
 shroud.PrintOrientation = 'Roof on build plate with duct opening upward; 279 mm length requires a 300 mm class bed'
 shroud.addProperty('App::PropertyLength', 'NominalWall', 'Design')
 shroud.NominalWall = 3.0
+shroud.addProperty('App::PropertyLength', 'InletGasketAllowance', 'Design')
+shroud.InletGasketAllowance = 0.178438
 
 spacer_thickness = 4.822
 for index, (yc, zc) in enumerate(fan_centers, 1):
@@ -193,31 +196,34 @@ for index, (yc, zc) in enumerate(fan_centers, 1):
     spacer = spacer.cut(cyl_x(-0.5, cable_y, 41.5, 2.5, spacer_thickness + 1.0))
     feature('Fan_Spacer_%d' % index, 'Rigid Fan Sealing Spacer %d - 4.822 mm' % index, spacer, printed, (0.95, 0.55, 0.15))
 
+board_mounts = [(64.0, 10.0), (64.0, 36.0), (60.0, 16.0), (60.0, 30.0)]
+bracket_mounts = [(y, z) for y in [55.0, 63.0] for z in [4.3, 42.5]]
 board_shape = box(6.0, 51.0, 2.0, 1.6, 16.0, 42.0)
-for y in [54.0, 64.0]:
-    for z in [5.0, 41.0]:
-        board_shape = board_shape.cut(cyl_x(5.5, y, z, 1.1, 3.0))
+for y, z in board_mounts:
+    board_shape = board_shape.cut(cyl_x(5.5, y, z, 1.1, 3.0))
 indicator_board = feature('Indicator_PCB', 'Front Panel Indicator PCB - 16 x 42 mm', board_shape, underside, (0.05, 0.45, 0.12))
 indicator_board.addProperty('App::PropertyString', 'KiCadProject', 'Design')
 indicator_board.KiCadProject = 'Hardware/FrontPanelIndicator/FrontPanelIndicator.kicad_pcb'
 
 frame = box(12.0, 51.0, 2.0, 3.0, 16.0, 42.0)
 frame = frame.cut(box(11.5, 55.0, 8.0, 4.0, 8.0, 30.0))
-for y in [54.0, 64.0]:
-    for z in [5.0, 41.0]:
-        standoff = cyl_x(7.6, y, z, 3.5, 7.4)
-        standoff = standoff.cut(cyl_x(7.0, y, z, 1.6, 8.5))
-        frame = frame.fuse(standoff)
-for y in [55.0, 63.0]:
-    for z in [3.5, 42.5]:
-        boss = cyl_x(0.0, y, z, 3.2, 12.0)
-        boss = boss.cut(cyl_x(-0.5, y, z, 2.0, 6.2))
-        boss = boss.cut(cyl_x(5.7, y, z, 1.6, 6.8))
-        frame = frame.fuse(boss)
+for z in [16.0, 30.0]:
+    frame = frame.fuse(box(12.0, 55.0, z - 2.0, 3.0, 8.0, 4.0))
+for y, z in board_mounts:
+    standoff = cyl_x(7.6, y, z, 3.5, 7.4)
+    standoff = standoff.cut(cyl_x(7.0, y, z, 1.6, 8.5))
+    frame = frame.fuse(standoff)
+for y, z in bracket_mounts:
+    boss = cyl_x(0.0, y, z, 3.2, 6.0)
+    boss = boss.cut(cyl_x(-0.5, y, z, 2.0, 6.2))
+    boss = boss.cut(cyl_x(5.7, y, z, 1.6, 0.8))
+    frame = frame.fuse(boss)
+frame = frame.fuse(box(5.9, 51.0, 1.0, 6.2, 16.0, 1.0))
+frame = frame.fuse(box(5.9, 51.0, 44.0, 6.2, 16.0, 1.0))
 frame = frame.removeSplitter()
 bracket = feature('LED_PCB_Bracket', 'LED PCB Bracket - Independent Four-Point Panel Mount', frame, printed, (0.95, 0.55, 0.15))
 bracket.addProperty('App::PropertyString', 'PCBMount', 'Design')
-bracket.PCBMount = 'Four M2 x 6 PCB screws and M2 inserts; four independent M3 x 12 front-panel screws and M3 inserts'
+bracket.PCBMount = 'Four M2 x 6 PCB screws and M2 inserts; four independent M3 x 6 front-panel screws stopping before the PCB'
 
 led_colors = [(0.1, 0.9, 0.2), (0.1, 0.9, 0.2), (0.95, 0.8, 0.1), (0.1, 0.9, 0.2), (0.95, 0.15, 0.1)]
 for i, z in enumerate([9.0, 16.0, 23.0, 30.0, 37.0]):
@@ -234,9 +240,16 @@ for i, (y, z) in enumerate(fan_mounts):
     nut = hex_x(37.0, y, z, 5.5, 4.0, 1.5)
     feature('Fan_M3_Nut_%02d' % (i + 1), 'M3 Nylon-Insert Locknut %02d' % (i + 1), nut, hardware, (0.65, 0.67, 0.7))
 
-for i, (y, z) in enumerate([(y, z) for y in [55.0, 63.0] for z in [3.5, 42.5]], 1):
-    screw = cyl_x(-1.0, y, z, 1.5, 12.0).fuse(cyl_x(-2.5, y, z, 2.75, 1.5))
-    feature('Bracket_M3x12_Screw_%d' % i, 'M3 x 12 Button Head Indicator Bracket Screw %d' % i, screw, hardware, (0.65, 0.67, 0.7))
+for i, (y, z) in enumerate(bracket_mounts, 1):
+    screw = cyl_x(-1.0, y, z, 1.5, 6.0).fuse(cyl_x(-2.5, y, z, 2.75, 1.5))
+    feature('Bracket_M3x6_Screw_%d' % i, 'M3 x 6 Button Head Indicator Bracket Screw %d' % i, screw, hardware, (0.65, 0.67, 0.7))
+    insert = cyl_x(0.0, y, z, 2.0, 5.7).cut(cyl_x(-0.5, y, z, 1.5, 6.7))
+    feature('Bracket_M3_Insert_%d' % i, 'M3 Heat-Set Indicator Bracket Insert %d' % i, insert, hardware, (0.8, 0.65, 0.2))
+for i, (y, z) in enumerate(board_mounts, 1):
+    screw = cyl_x(6.0, y, z, 1.0, 6.0).fuse(cyl_x(4.8, y, z, 2.0, 1.2))
+    feature('Indicator_M2x6_Screw_%d' % i, 'M2 x 6 Indicator PCB Screw %d' % i, screw, hardware, (0.65, 0.67, 0.7))
+    insert = cyl_x(7.6, y, z, 1.6, 4.0).cut(cyl_x(7.0, y, z, 1.0, 5.0))
+    feature('Indicator_M2_Insert_%d' % i, 'M2 Heat-Set Indicator PCB Insert %d' % i, insert, hardware, (0.8, 0.65, 0.2))
 
 for i, y in enumerate([12.0, 106.0]):
     screw = cyl_z(300.0, y, -7.0, 2.0, 10.0)
@@ -290,7 +303,10 @@ part_numbers = {
     'Thumbscrew_Front_Washer': '91116A130',
     'Thumbscrew_Rear_Washer': '91116A130',
     'Thumbscrew_Retainer': '91065A850',
-    'Bracket_M3x12_Screw': '92095A183',
+    'Bracket_M3x6_Screw': '92095A179',
+    'Bracket_M3_Insert': '94459A140',
+    'Indicator_M2x6_Screw': '91200A102',
+    'Indicator_M2_Insert': '94459A722',
 }
 for obj in hardware.Group:
     for prefix, part_number in part_numbers.items():
