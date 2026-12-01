@@ -207,9 +207,13 @@ for i, z in enumerate([9.0, 16.0, 23.0, 30.0, 37.0]):
     feature('Status_LED_%d' % (i + 1), '3 mm Status LED %d' % (i + 1), led, hardware, led_colors[i])
 
 for i, (y, z) in enumerate(fan_mounts):
-    screw = cyl_x(-1.0, y, z, 1.5, 40.0).fuse(cyl_x(-4.0, y, z, 2.75, 3.0))
-    feature('Fan_M3x40_Screw_%02d' % (i + 1), 'M3 x 40 Fan/Shroud Screw %02d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
-    nut = hex_x(36.0, y, z, 5.5, 4.0, 1.5)
+    screw = cyl_x(-1.0, y, z, 1.5, 45.0).fuse(cyl_x(-5.0, y, z, 2.75, 3.0))
+    feature('Fan_M3x45_Screw_%02d' % (i + 1), 'M3 x 45 Fan/Shroud Screw %02d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
+    front_washer = cyl_x(-2.0, y, z, 4.5, 1.0).cut(cyl_x(-2.5, y, z, 1.6, 2.0))
+    rear_washer = cyl_x(36.0, y, z, 4.5, 1.0).cut(cyl_x(35.5, y, z, 1.6, 2.0))
+    feature('Fan_Front_Washer_%02d' % (i + 1), 'M3 Front Washer %02d' % (i + 1), front_washer, hardware, (0.7, 0.7, 0.72))
+    feature('Fan_Rear_Washer_%02d' % (i + 1), 'M3 Rear Washer %02d' % (i + 1), rear_washer, hardware, (0.7, 0.7, 0.72))
+    nut = hex_x(37.0, y, z, 5.5, 4.0, 1.5)
     feature('Fan_M3_Nut_%02d' % (i + 1), 'M3 Nylon-Insert Locknut %02d' % (i + 1), nut, hardware, (0.65, 0.67, 0.7))
 
 for i, y in enumerate([10.0, 108.0]):
@@ -218,6 +222,8 @@ for i, y in enumerate([10.0, 108.0]):
     screw = screw.fuse(head)
     feature('Shroud_M4_Countersunk_%d' % (i + 1), 'M4 x 12 Flat Head Shroud Screw %d' % (i + 1), screw, hardware, (0.65, 0.67, 0.7))
     feature('Shroud_M4_Nut_%d' % (i + 1), 'M4 Nut %d' % (i + 1), hex_z(268.0, y, -3.2, 7.0, 3.2, 2.0), hardware, (0.65, 0.67, 0.7))
+    washer = cyl_z(268.0, y, -4.2, 6.0, 1.0).cut(cyl_z(268.0, y, -4.7, 2.15, 2.0))
+    feature('Shroud_M4_Washer_%d' % (i + 1), 'M4 Oversized Rear Washer %d' % (i + 1), washer, hardware, (0.7, 0.7, 0.72))
 
 for i, y in enumerate([-7.5, 125.5]):
     z = 22.5

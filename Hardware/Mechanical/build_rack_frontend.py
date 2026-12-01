@@ -87,7 +87,7 @@ def carrier_shape(side):
     shape = shape.cut(cyl_z(0, 0, -0.5, 2.25, 21.0))
     shape = shape.cut(hex_z(0, 0, 14.5, 7.0, 5.5, 2.0))
     for y in [-10.0, 10.0]:
-        shape = shape.cut(cyl_z(mount_x, y, 1.9, 1.7, 6.5))
+        shape = shape.cut(cyl_z(mount_x, y, 1.9, 1.7, 9.5))
         shape = shape.cut(cyl_z(mount_x, y, 1.9, 2.1, 4.2))
     return shape.removeSplitter()
 
@@ -110,11 +110,9 @@ for bay_index, (x, y) in enumerate([(x, y) for x in bay_x for y in bay_y], 1):
             screw_x = thumb_x + direction * 16.0
             screw_y = center_y + dy
             front = front.cut(cyl_z(screw_x, screw_y, -0.5, 1.7, 3.0))
-            cone = Part.makeCone(3.0, 1.7, 1.3, App.Vector(screw_x, screw_y, 0), App.Vector(0, 0, 1))
-            front = front.cut(cone)
-            screw = cyl_z(screw_x, screw_y, 0.0, 1.5, 8.0)
-            screw = screw.fuse(Part.makeCone(3.0, 1.7, 1.3, App.Vector(screw_x, screw_y, 0), App.Vector(0, 0, 1)))
-            feature('Bay%d_%s_M3_%s' % (bay_index, side, 'A' if dy < 0 else 'B'), 'M3 x 10 Flat Head Carrier Screw', screw, hardware, (0.65, 0.67, 0.7))
+            screw = cyl_z(screw_x, screw_y, 0.0, 1.5, 10.0)
+            screw = screw.fuse(cyl_z(screw_x, screw_y, -1.5, 2.75, 1.5))
+            feature('Bay%d_%s_M3_%s' % (bay_index, side, 'A' if dy < 0 else 'B'), 'M3 x 10 Button Head Carrier Screw', screw, hardware, (0.65, 0.67, 0.7))
 
     panel = box(x + 1.0, y + 2.0, 1.0, 148.0, 46.0, 1.0)
     for fan_x in [44.0, 104.0]:
@@ -130,7 +128,7 @@ for bay_index, (x, y) in enumerate([(x, y) for x in bay_x for y in bay_y], 1):
 front = front.removeSplitter()
 front_obj = feature('Rack_3U_Front_Panel', '19 inch 3U Front - 482.6 x 132.55 x 2 mm', front, sheet, (0.72, 0.75, 0.78))
 front_obj.addProperty('App::PropertyString', 'Fabrication', 'Design')
-front_obj.Fabrication = '2 mm 5052 aluminum; flat laser-cut plate; no countersunk sheet bends'
+front_obj.Fabrication = '2 mm 5052 aluminum; flat laser-cut plate with simple through-holes; no countersinking required'
 front_obj.addProperty('App::PropertyString', 'EarPattern', 'Design')
 front_obj.EarPattern = '465.1 mm horizontal centers; slots 14.7 x 6.8 mm; vertical centers 37.70 and 94.85 mm'
 

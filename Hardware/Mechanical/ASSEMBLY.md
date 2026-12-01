@@ -28,7 +28,7 @@ The module uses X for front-to-rear airflow, Y across the front panel, and Z ver
 
 The fan grilles remain simple through-cuts in the 1 mm sheet. Eight 3.5 mm fan mounting holes were added on the two 32 mm square patterns. Hexagons within one millimeter of a fan mounting hole were removed, leaving 70 complete hex openings. The two 9 mm wing holes are retained for captive thumbscrews.
 
-Eight M3 screws clamp the front panel, fans, inlet rings, and indicator bracket. Nylon-insert locknuts resist fan vibration. Same Sky specifies M3 pan-head screws and approximately 0.74 N·m maximum fan mounting torque; the socket-head catalog substitute should not be over-tightened.
+Eight M3 × 45 screws clamp the front panel, fans, inlet rings, and indicator bracket. Each screw has a 9 mm-OD washer at both ends and a nylon-insert locknut. The modeled stack leaves approximately 3 mm of screw projection beyond the locknut. Same Sky specifies M3 pan-head screws and approximately 0.74 N·m maximum fan mounting torque; the socket-head catalog substitute should not be over-tightened.
 
 Fan datasheet: https://www.farnell.com/datasheets/4632152.pdf
 
@@ -62,7 +62,7 @@ A cleaner production alternative is PEM PF7M-M3-0CN. It requires reducing each p
 
 ## Rack front end
 
-The rack front is a flat 2 mm aluminum plate, 482.6 × 132.55 mm, with 14.7 × 6.8 mm ear slots on 465.1 mm horizontal centers. Four 150 × 50 mm bays accept the 148 × 46 mm module fronts. Each module uses a left/right printed carrier pair with a 1.4 mm blade slot, M4 thumbscrew nut traps, and two M3 carrier-to-rack joints per carrier.
+The rack front is a flat 2 mm aluminum plate, 482.6 × 132.55 mm, with 14.7 × 6.8 mm ear slots on 465.1 mm horizontal centers. Four 150 × 50 mm bays accept the 148 × 46 mm module fronts. Each module uses a left/right printed carrier pair with a 1.4 mm blade slot, M4 thumbscrew nut traps, and two M3 button-head carrier-to-rack joints per carrier. Rack-sheet joints use simple 3.4 mm through-holes and 9.5 mm-deep printed screw reliefs; no sheet countersinking is required. This avoids exceeding SendCutSend's guideline that countersink depth not exceed 60% of material thickness: https://sendcutsend.com/services/countersinking/
 
 The two-by-two layout leaves real carrier and service space. Three 148 mm modules across the approximately 450 mm clear rack opening is only a theoretical width fit and was rejected for this iteration.
 
@@ -89,4 +89,6 @@ Choices kept reversible:
 
 ## Verification limits
 
-The FCStd solids are checked programmatically and the STL files are regenerated from the single-solid printable masters. The KiCad outlines are checked as parsed geometry. Native KiCad 10 open, zone refill, and DRC remain necessary because `kicad-cli` is unavailable in this environment. Existing DCDC footprints and routing are preserved; enlarging the mechanical outline does not constitute electrical validation or a completed thermal/mechanical board integration.
+The FCStd solids are checked programmatically and the STL files are regenerated from the single-solid printable masters. All four exported STLs are also reopened as watertight meshes with no non-manifold edges or detected self-intersections. The KiCad outlines are checked as parsed geometry. Independent static review confirmed that the main board retains all 190 footprints, 746 tracks, 322 vias, 27 zones, and all placements, with no unexpected diff beyond the outline. Its cached zone fills still represent the old outline: open the board in KiCad 10, run **Fill All Zones**, save, and run complete DRC before fabrication. Refilling does not enlarge zone-definition polygons into the newly added board area; that is a separate circuit-design decision.
+
+Native KiCad 10 open, zone refill, and DRC remain necessary because `kicad-cli` is unavailable in this environment. Existing DCDC footprints and routing are preserved; enlarging the mechanical outline does not constitute electrical validation or a completed thermal/mechanical board integration.
