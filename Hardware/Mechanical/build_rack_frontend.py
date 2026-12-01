@@ -58,37 +58,45 @@ sheet.Label = '2 mm 5052 Aluminum - SendCutSend Front'
 carriers = doc.addObject('App::Part', 'RackPrintedCarriers')
 carriers.Label = 'Printed Module Carriers - PETG or ABS'
 modules = doc.addObject('App::Part', 'RackModulePlaceholders')
-modules.Label = 'Four Module Front Envelopes'
+modules.Label = 'Two Module Front Envelopes with Underside Heatsink Clearance'
 hardware = doc.addObject('App::Part', 'RackHardware')
 hardware.Label = 'Rack Carrier Screws and Thumbscrew Heads'
 envelopes = doc.addObject('App::Part', 'RackEnvelope')
 envelopes.Label = 'Rack Space Reference'
 
 front = box(0, 0, 0, 482.6, 132.55, 2.0)
-bay_x = [79.3, 253.3]
-bay_y = [12.275, 70.275]
+bay_x = [78.3, 254.3]
+bay_y = [41.275]
 for x in bay_x:
     for y in bay_y:
         front = front.cut(box(x, y, -0.5, 150.0, 50.0, 3.0))
 for x in [8.75, 473.85]:
     for y in [37.7, 94.85]:
         front = front.cut(capsule_z(x, y, -0.5, 14.7, 6.8, 3.0))
+        if x < 100:
+            front = front.cut(box(0, y - 3.4, -0.5, 1.4, 6.8, 3.0))
+        else:
+            front = front.cut(box(481.2, y - 3.4, -0.5, 1.4, 6.8, 3.0))
 
 
 def carrier_shape(side):
-    shape = box(-9, -12, 0, 18, 24, 20)
     if side == 'Left':
-        shape = shape.fuse(box(-21, -12, 2.4, 12, 24, 17.6))
+        main_x = -8.2
+        ear_x = -21.0
         mount_x = -16.0
     else:
-        shape = shape.fuse(box(9, -12, 2.4, 12, 24, 17.6))
+        main_x = -9.0
+        ear_x = 8.2
         mount_x = 16.0
-    shape = shape.cut(box(-9, -8, 1.0, 18, 16, 1.4))
+    shape = box(main_x, -12, 2.05, 17.2, 24, 17.95)
+    shape = shape.fuse(box(ear_x, -12, 2.05, 12.8, 24, 17.95))
+    shape = shape.fuse(box(main_x, -25, 2.05, 17.2, 13.0, 3.0))
+    shape = shape.fuse(box(main_x, -25, 0, 17.2, 2.0, 2.05))
     shape = shape.cut(cyl_z(0, 0, -0.5, 2.25, 21.0))
-    shape = shape.cut(hex_z(0, 0, 14.5, 7.0, 5.5, 2.0))
-    for y in [-10.0, 10.0]:
-        shape = shape.cut(cyl_z(mount_x, y, 1.9, 1.7, 9.5))
-        shape = shape.cut(cyl_z(mount_x, y, 1.9, 2.1, 4.2))
+    shape = shape.cut(hex_z(0, 0, 14.5, 7.3, 3.5, 2.0))
+    for y in [-8.0, 8.0]:
+        shape = shape.cut(cyl_z(mount_x, y, 2.0, 1.7, 9.5))
+        shape = shape.cut(cyl_z(mount_x, y, 2.0, 2.0, 5.7))
     return shape.removeSplitter()
 
 
@@ -106,7 +114,7 @@ for bay_index, (x, y) in enumerate([(x, y) for x in bay_x for y in bay_y], 1):
         shape.translate(App.Vector(thumb_x, center_y, 0))
         feature('Bay%d_%s_Carrier' % (bay_index, side), 'Bay %d %s Captive Blade Carrier' % (bay_index, side), shape, carriers, (0.95, 0.55, 0.15))
         direction = -1.0 if side == 'Left' else 1.0
-        for dy in [-10.0, 10.0]:
+        for dy in [-8.0, 8.0]:
             screw_x = thumb_x + direction * 16.0
             screw_y = center_y + dy
             front = front.cut(cyl_z(screw_x, screw_y, -0.5, 1.7, 3.0))
@@ -137,6 +145,14 @@ space_obj = feature('Rack_Interior_Envelope', 'Reference Only - 447.675 W x 128 
 space_obj.Visibility = False
 space_obj.addProperty('App::PropertyString', 'DepthCaveat', 'Design')
 space_obj.DepthCaveat = 'Rack depth is not standardized; 450 mm module requires a measured cabinet with rear cable clearance'
+
+for obj in hardware.Group:
+    part_number = '92095A182' if '_M3_' in obj.Name else '95536A357'
+    obj.addProperty('App::PropertyString', 'ManufacturerPart', 'BOM')
+    obj.ManufacturerPart = 'McMaster-Carr ' + part_number
+for obj in [left_export, right_export]:
+    obj.addProperty('App::PropertyString', 'Material', 'Manufacturing')
+    obj.Material = 'PETG or ABS; four perimeters; approximately 30 percent infill'
 
 for obj in [sheet, carriers, modules, hardware, envelopes]:
     obj.Visibility = True

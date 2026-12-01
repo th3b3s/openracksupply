@@ -9,7 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Front Panel Indicator Mechanical Board")
-		(comment 1 "24 x 42 mm; five 3 mm LEDs; unrouted mechanical footprints")
+		(comment 1 "16 x 42 mm; five 3 mm LEDs; unrouted mechanical footprints")
+		(comment 2 "FreeCAD: local (0,0) -> global Y=51 mm, Z=2 mm; board plane X=6..7.6 mm")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -42,7 +43,7 @@
 	(footprint "LED_D3.0mm_THT"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000101")
-		(at 8 7)
+		(at 3 7)
 		(descr "3 mm through-hole LED, 2.54 mm pitch; origin at lens center")
 		(tags "LED 3mm THT mechanical")
 		(property "Reference" "D1" (at 0 -2.2) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000102") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -58,7 +59,7 @@
 	(footprint "LED_D3.0mm_THT"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000111")
-		(at 8 14)
+		(at 3 14)
 		(descr "3 mm through-hole LED, 2.54 mm pitch; origin at lens center")
 		(tags "LED 3mm THT mechanical")
 		(property "Reference" "D2" (at 0 -2.2) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000112") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -74,7 +75,7 @@
 	(footprint "LED_D3.0mm_THT"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000121")
-		(at 8 21)
+		(at 3 21)
 		(descr "3 mm through-hole LED, 2.54 mm pitch; origin at lens center")
 		(tags "LED 3mm THT mechanical")
 		(property "Reference" "D3" (at 0 -2.2) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000122") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -90,7 +91,7 @@
 	(footprint "LED_D3.0mm_THT"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000131")
-		(at 8 28)
+		(at 3 28)
 		(descr "3 mm through-hole LED, 2.54 mm pitch; origin at lens center")
 		(tags "LED 3mm THT mechanical")
 		(property "Reference" "D4" (at 0 -2.2) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000132") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -106,7 +107,7 @@
 	(footprint "LED_D3.0mm_THT"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000141")
-		(at 8 35)
+		(at 3 35)
 		(descr "3 mm through-hole LED, 2.54 mm pitch; origin at lens center")
 		(tags "LED 3mm THT mechanical")
 		(property "Reference" "D5" (at 0 -2.2) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000142") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -137,7 +138,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000211")
-		(at 21 3)
+		(at 13 3)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H2" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000212") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -165,7 +166,7 @@
 	(footprint "MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000231")
-		(at 21 39)
+		(at 13 39)
 		(descr "M2 mounting hole, 2.2 mm finished non-plated drill")
 		(tags "mounting hole M2 2.2mm NPTH")
 		(property "Reference" "H4" (at 0 -1.8) (layer "F.Fab") (hide yes) (uuid "00000000-0000-4000-8000-000000000232") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -180,7 +181,7 @@
 	(footprint "PinHeader_2x05_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-4000-8000-000000000301")
-		(at 18 21)
+		(at 12 21)
 		(descr "Unrouted 2x5 vertical through-hole header, 2.54 mm pitch")
 		(tags "connector 2x5 2.54mm THT mechanical")
 		(property "Reference" "J1" (at 0 -7.1) (layer "F.SilkS") (uuid "00000000-0000-4000-8000-000000000302") (effects (font (size 0.8 0.8) (thickness 0.15))))
@@ -203,11 +204,11 @@
 		(embedded_fonts no)
 	)
 
-	(gr_line (start 2 0) (end 22 0) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000401"))
-	(gr_line (start 22 0) (end 24 2) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000402"))
-	(gr_line (start 24 2) (end 24 40) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000403"))
-	(gr_line (start 24 40) (end 22 42) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000404"))
-	(gr_line (start 22 42) (end 2 42) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000405"))
+	(gr_line (start 2 0) (end 14 0) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000401"))
+	(gr_line (start 14 0) (end 16 2) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000402"))
+	(gr_line (start 16 2) (end 16 40) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000403"))
+	(gr_line (start 16 40) (end 14 42) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000404"))
+	(gr_line (start 14 42) (end 2 42) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000405"))
 	(gr_line (start 2 42) (end 0 40) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000406"))
 	(gr_line (start 0 40) (end 0 2) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000407"))
 	(gr_line (start 0 2) (end 2 0) (stroke (width 0.05) (type solid)) (layer "Edge.Cuts") (uuid "00000000-0000-4000-8000-000000000408"))
