@@ -1,0 +1,153 @@
+(footprint "UCS2D330MPD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Nichicon UCS 33uF 200V radial aluminum electrolytic, case 10x20mm, P=5mm, lead dia 0.6mm")
+	(tags "Capacitor Electrolytic Radial Nichicon UCS")
+	(property "Reference" "C**"
+		(at 2.5 -6.6 0)
+		(layer "F.SilkS")
+		(uuid "75e799b9-04bf-4524-a595-78ebcab8962a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "UCS2D330MPD"
+		(at 2.5 -8.2 0)
+		(layer "F.Fab")
+		(uuid "cf729ca1-c82a-49fc-a58a-6efff975aa7b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80b1f26d-f41d-4415-a787-a78e6bd17c3f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Nichicon UCS 33uF 200V radial aluminum electrolytic, case 10x20mm, P=5mm, lead dia 0.6mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ee813c4b-5980-4ac3-a0c2-75c670e3e3ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 2.5 0)
+		(end 7.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4ce72cd0-a699-4d4e-a154-f7b0e32af6e4")
+	)
+	(fp_circle
+		(center 2.5 0)
+		(end 7.65 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d2031190-e02e-4743-b6f2-d5f256c4acad")
+	)
+	(fp_circle
+		(center 2.5 0)
+		(end 7.75 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "936695d8-7396-4a74-8f89-a4b552e68eda")
+	)
+	(fp_text user "+"
+		(at -2.1 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "470dc133-d5c9-479c-a635-a8db95a64fc2")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.22)
+				(bold yes)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at 7.1 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5b59b7e4-2686-414d-bcb7-73fc0be0b340")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.22)
+				(bold yes)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 0 0)
+		(layer "F.Fab")
+		(uuid "529ffc81-6f81-4667-a563-d388910c40c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f088b165-8bd9-4d2c-a5f1-80cff443fb28")
+	)
+	(pad "2" thru_hole circle
+		(at 5 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f14965f6-cf6d-4158-8e89-f04ce800f07f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PartsLib/3D/UCS2D330MPD.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

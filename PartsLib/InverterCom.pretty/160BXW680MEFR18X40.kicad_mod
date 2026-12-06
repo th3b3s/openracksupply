@@ -1,0 +1,175 @@
+(footprint "160BXW680MEFR18X40"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Rubycon BXW radial aluminum electrolytic capacitor, 680 uF 160 VDC, +/-20%, case 18x40 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
+	(tags "capacitor electrolytic radial THT Rubycon BXW")
+	(property "Reference" "C**"
+		(at 3.75 -10.2 0)
+		(layer "F.SilkS")
+		(uuid "3aa3f3bf-3048-5f9f-98b2-52b474594778")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "160BXW680MEFR18X40"
+		(at 3.75 10.2 0)
+		(layer "F.Fab")
+		(uuid "5794508e-e094-598b-ad3f-8238acec88ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "50215eca-015d-571a-b247-b1f85564fa54")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f098cc78-f6a8-57e6-aa12-0bfd93cbeb14")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 3.75 0)
+		(end 12.85 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "384af1c2-b3d0-5225-9955-68b26ad65f17")
+	)
+	(fp_circle
+		(center 3.75 0)
+		(end 13 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b4b23553-7493-544d-8d3d-e192ba0351fa")
+	)
+	(fp_circle
+		(center 3.75 0)
+		(end 12.75 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f61c83e9-5e70-58e8-84bd-9c78dca9926c")
+	)
+	(fp_text user "+"
+		(at -4.7 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "792c0c90-6de9-512c-85b2-25f82bd7a4af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at 12.2 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2b161de6-e33c-5bcb-b1e0-3a1c9d998fa0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at -4.7 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ca38d4da-6133-5ea0-bb5c-44e4bc3120ec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at 12.2 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8240f607-a02b-50a9-98d9-5d42a8ab1543")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 -10.2 0)
+		(layer "F.Fab")
+		(uuid "15dbec0e-cf23-5783-93ae-ae4ec78bad85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "56410891-b408-53c1-99f2-eef7e25a6a4e")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "063951d1-e2f9-567c-bed5-09018fa9565e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PartsLib/3D/160BXW680MEFR18X40.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
