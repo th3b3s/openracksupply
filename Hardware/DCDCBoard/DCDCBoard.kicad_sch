@@ -908,16 +908,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "maybe status led connectors/onboard leds for panel blinky light stuff?S?S?\n\nalso maybe fan +12v and pwm in case we need it later? idk"
-		(exclude_from_sim no)
-		(at -12.192 247.904 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0d2c7ed7-a701-4dd9-9a39-535ed82fe4b9")
-	)
 	(text ":3"
 		(exclude_from_sim no)
 		(at 222.758 122.936 0)
@@ -947,16 +937,6 @@
 			)
 		)
 		(uuid "906b106d-6bbc-4077-9370-2e4ef6faa412")
-	)
-	(text "onboard regulators for +3.3v for microcontroller and gate drivers pls, and onboard +12v from whatever vin is given."
-		(exclude_from_sim no)
-		(at -0.762 225.044 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "ceaeb275-e317-44e8-a9e9-3cfdf460a817")
 	)
 	(text "it hungy"
 		(exclude_from_sim no)
