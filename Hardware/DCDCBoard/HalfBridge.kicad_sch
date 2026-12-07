@@ -2135,7 +2135,7 @@
 	)
 	(text "Current Sense Shunts"
 		(exclude_from_sim no)
-		(at 143.51 54.61 0)
+		(at 142.748 49.276 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2232,6 +2232,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "553c4368-88ee-49e3-9aed-22d0b5f22551")
+	)
+	(junction
+		(at 157.48 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "576cb3d4-0b30-4212-98a0-38197d8df20d")
 	)
 	(junction
 		(at 149.86 167.64)
@@ -2352,6 +2358,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1532143-eae4-4ac8-801d-4d62dfb33313")
+	)
+	(junction
+		(at 127 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db67b7ea-ada0-46a6-a49e-6cd92df6bee5")
 	)
 	(junction
 		(at 33.02 33.02)
@@ -2845,6 +2857,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 54.61) (xy 137.16 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5188cc76-4e54-4064-b8bb-71987aee3672")
+	)
+	(wire
+		(pts
 			(xy 182.88 43.18) (xy 165.1 43.18)
 		)
 		(stroke
@@ -3225,6 +3247,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 54.61) (xy 127 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f4fe9f-59d2-4a63-9a10-2f7e60a4c6fa")
+	)
+	(wire
+		(pts
 			(xy 39.37 50.8) (xy 25.4 50.8)
 		)
 		(stroke
@@ -3375,6 +3407,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 54.61) (xy 157.48 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7640d88-5ada-46b8-a0da-554393db3773")
+	)
+	(wire
+		(pts
 			(xy 81.28 69.85) (xy 127 69.85)
 		)
 		(stroke
@@ -3412,6 +3454,16 @@
 			(type default)
 		)
 		(uuid "bfb7b1cc-a633-4597-b514-f58d54fad819")
+	)
+	(wire
+		(pts
+			(xy 129.54 54.61) (xy 127 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43d27a0-184c-418e-8bd6-bebaf31f4ff3")
 	)
 	(wire
 		(pts
@@ -7893,6 +7945,192 @@
 				)
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23"
 					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:MSMA2512R0080FEN")
+		(at 133.35 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6494e40-003a-4855-80a9-fab4a9b3ed5a")
+		(property "Reference" "R12"
+			(at 133.35 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MSMA2512R0080FEN"
+			(at 146.05 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:MSMA2512R0080FEN"
+			(at 133.35 56.388 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-msma-automotive-smd-current-sense-resistor-metal-strip-data-sheet-elx1179.pdf"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Eaton MSMA 8 mOhm 2 W +/-1% NiCu metal-strip current-sense resistor, 2512 (6432), AEC-Q200"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Eaton"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MSMA2512R0080FEN"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "0.008 ohm"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "MSMA"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Rating" "2 W"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±50 ppm/°C"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Range" "-55 °C to +170 °C"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "2512 (6432 Metric)"
+			(at 133.35 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ac2b927f-9f92-4b4d-afc8-4a46d1844b9d")
+		)
+		(pin "1"
+			(uuid "25be0f1a-58b3-4f32-ba59-c74f23ae0971")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23"
+					(reference "R14")
 					(unit 1)
 				)
 			)

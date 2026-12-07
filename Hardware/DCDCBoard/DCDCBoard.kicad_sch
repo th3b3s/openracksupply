@@ -260,6 +260,52 @@
 			)
 		)
 	)
+	(sheet
+		(at 171.45 63.5)
+		(size 24.13 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cfacc9f8-dc37-4d50-9709-96e5402f50e2")
+		(property "Sheetname" "Voltage Sense"
+			(at 171.45 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VoltageSense.kicad_sch"
+			(at 171.45 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(page "15")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
