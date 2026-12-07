@@ -6172,6 +6172,17 @@
 		)
 		(uuid "fffb7650-1842-4a80-b778-23489204beb4")
 	)
+	(hierarchical_label "ADDR_4"
+		(shape input)
+		(at 146.05 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "052d20db-eb58-428b-85ea-912596cf0398")
+	)
 	(hierarchical_label "I2C1_SDA"
 		(shape input)
 		(at 97.79 58.42 90)
@@ -6237,6 +6248,17 @@
 			(justify right)
 		)
 		(uuid "14f48b3b-c83e-42f7-96df-29c83a4fc99a")
+	)
+	(hierarchical_label "ADDR_2"
+		(shape input)
+		(at 140.97 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "16f01998-fc89-41ef-8216-5ed57db7f4e0")
 	)
 	(hierarchical_label "PHASE_B_FAULT"
 		(shape input)
@@ -6326,6 +6348,17 @@
 		)
 		(uuid "39ca5ce4-2c3b-44eb-a9c4-0bb698c91295")
 	)
+	(hierarchical_label "ADDR_5"
+		(shape input)
+		(at 148.59 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3bc2ab2a-45a0-456d-a735-77373009fa09")
+	)
 	(hierarchical_label "LED_BOARD_4"
 		(shape input)
 		(at 194.31 58.42 90)
@@ -6369,6 +6402,17 @@
 			(justify left)
 		)
 		(uuid "5a8f4e44-5507-44f6-a257-6b72d2382c50")
+	)
+	(hierarchical_label "ADDR_7"
+		(shape input)
+		(at 153.67 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "630aa0b7-459c-45a8-9848-930e7965a96a")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -6502,6 +6546,28 @@
 		)
 		(uuid "987fb892-4a8a-456d-8973-22defbf67e27")
 	)
+	(hierarchical_label "ADDR_1"
+		(shape input)
+		(at 138.43 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99eb39b0-c2bc-4783-af06-312fdd6a4ca2")
+	)
+	(hierarchical_label "ADDR_3"
+		(shape input)
+		(at 143.51 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a6171fe-d230-4443-bf28-a355171c8dd9")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 25.4 143.51 180)
@@ -6600,6 +6666,17 @@
 			(justify left)
 		)
 		(uuid "c234d58d-50bf-484e-bced-9439c27abaed")
+	)
+	(hierarchical_label "ADDR_6"
+		(shape input)
+		(at 151.13 129.54 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c2bd3609-0bb3-45ba-905a-9d75570a9225")
 	)
 	(hierarchical_label "DFSDM1_CKOUT"
 		(shape input)

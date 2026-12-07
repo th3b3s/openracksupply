@@ -784,6 +784,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "maybe status led connectors/onboard leds for panel blinky light stuff?S?S?\n\nalso maybe fan +12v and pwm in case we need it later? idk"
 		(exclude_from_sim no)
@@ -797,13 +920,23 @@
 	)
 	(text ":3"
 		(exclude_from_sim no)
-		(at 175.26 115.57 0)
+		(at 222.758 122.936 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "309ebef6-555e-4fd8-bdca-84e067d1fc12")
+	)
+	(text "it hungy"
+		(exclude_from_sim no)
+		(at 190.246 140.716 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7c7adc14-8960-4a29-bf57-a4cd6a5b5535")
 	)
 	(text "it hungy"
 		(exclude_from_sim no)
@@ -841,6 +974,36 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 147.32) (xy 241.3 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09cb48c1-eab8-4346-8630-caf7e869c054")
+	)
+	(wire
+		(pts
+			(xy 166.37 153.67) (xy 180.34 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a5f5c6f-21a2-4711-bd7f-86abb5530480")
+	)
+	(wire
+		(pts
+			(xy 213.36 57.15) (xy 224.79 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0caa45e7-3db8-477b-9e7f-7dd0d6753416")
+	)
+	(wire
+		(pts
 			(xy 96.52 91.44) (xy 110.49 91.44)
 		)
 		(stroke
@@ -851,6 +1014,26 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 59.69) (xy 222.25 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f77f954-da41-4f91-b380-c297baa8d273")
+	)
+	(wire
+		(pts
+			(xy 213.36 142.24) (xy 241.3 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1363ef98-036c-4c24-a3cd-9e8891d9f982")
+	)
+	(wire
+		(pts
 			(xy 96.52 21.59) (xy 110.49 21.59)
 		)
 		(stroke
@@ -858,6 +1041,16 @@
 			(type default)
 		)
 		(uuid "1a166fb8-92fc-4900-b021-f038932e43ac")
+	)
+	(wire
+		(pts
+			(xy 222.25 111.76) (xy 222.25 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c98a2f3-9f98-41aa-b80a-30d0637f893f")
 	)
 	(wire
 		(pts
@@ -891,6 +1084,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 114.3) (xy 224.79 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c7a735-d18a-4287-b79b-b230464bf635")
+	)
+	(wire
+		(pts
 			(xy 166.37 95.25) (xy 180.34 95.25)
 		)
 		(stroke
@@ -898,6 +1101,36 @@
 			(type default)
 		)
 		(uuid "3a54219d-2103-4ece-a2ed-c0e8df6abc90")
+	)
+	(wire
+		(pts
+			(xy 166.37 114.3) (xy 180.34 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cdb83e7-e9de-4c77-8095-293b2be5345a")
+	)
+	(wire
+		(pts
+			(xy 224.79 57.15) (xy 224.79 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7b32ab-98e2-4d1d-b453-3783af650cf4")
+	)
+	(wire
+		(pts
+			(xy 213.36 104.14) (xy 214.63 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd0a6a0-e2e5-470b-afd8-b29e15d508f0")
 	)
 	(wire
 		(pts
@@ -918,6 +1151,16 @@
 			(type default)
 		)
 		(uuid "501f4c45-10b6-495f-b211-8b32f771738e")
+	)
+	(wire
+		(pts
+			(xy 219.71 62.23) (xy 219.71 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5577922d-c275-4383-8565-9501e8b4adb9")
 	)
 	(wire
 		(pts
@@ -968,6 +1211,16 @@
 			(type default)
 		)
 		(uuid "72d070dd-4988-4538-856b-e861ae399bcf")
+	)
+	(wire
+		(pts
+			(xy 219.71 109.22) (xy 213.36 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76df0dfb-b85f-4746-8b69-6876a0b0d897")
 	)
 	(wire
 		(pts
@@ -1031,6 +1284,66 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 116.84) (xy 227.33 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d922035-460b-4102-b38b-f5f299ca8563")
+	)
+	(wire
+		(pts
+			(xy 213.36 62.23) (xy 219.71 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "939fd23b-a025-40b0-a6d0-6237bb6166ca")
+	)
+	(wire
+		(pts
+			(xy 213.36 152.4) (xy 241.3 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c7f6709-72d0-4077-b45c-ba78d3cd2a3d")
+	)
+	(wire
+		(pts
+			(xy 213.36 67.31) (xy 214.63 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac0abdfe-ff46-472f-9129-c47ac75b9bac")
+	)
+	(wire
+		(pts
+			(xy 213.36 111.76) (xy 222.25 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae9fc070-0f2f-4819-b614-e0c786eca58a")
+	)
+	(wire
+		(pts
+			(xy 213.36 54.61) (xy 227.33 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af0cc48f-a6f2-4428-93da-3faaa4cd127f")
+	)
+	(wire
+		(pts
 			(xy 166.37 45.72) (xy 180.34 45.72)
 		)
 		(stroke
@@ -1038,6 +1351,16 @@
 			(type default)
 		)
 		(uuid "af3558c2-8cf0-4aac-a6f4-ddde5ac66124")
+	)
+	(wire
+		(pts
+			(xy 166.37 104.14) (xy 180.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f580df-e1c4-4352-ba15-c93b11526f4b")
 	)
 	(wire
 		(pts
@@ -1051,6 +1374,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 157.48) (xy 241.3 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b595a0fd-4c47-4901-8028-5f5c96274013")
+	)
+	(wire
+		(pts
 			(xy 96.52 53.34) (xy 110.49 53.34)
 		)
 		(stroke
@@ -1058,6 +1391,16 @@
 			(type default)
 		)
 		(uuid "b704dff7-0d32-4f24-841b-ca604f0cb08a")
+	)
+	(wire
+		(pts
+			(xy 214.63 104.14) (xy 214.63 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b71ef7a3-f92f-4f4c-b300-462604a1ce72")
 	)
 	(wire
 		(pts
@@ -1091,6 +1434,46 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 116.84) (xy 180.34 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cffc0d35-6922-4a2b-970d-a4b7faf84748")
+	)
+	(wire
+		(pts
+			(xy 166.37 106.68) (xy 180.34 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1dcfe84-1964-4dbd-a571-8e2cf4cce5ca")
+	)
+	(wire
+		(pts
+			(xy 166.37 109.22) (xy 180.34 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6c62fd9-eb4f-41bf-bca2-9889654d4281")
+	)
+	(wire
+		(pts
+			(xy 213.36 116.84) (xy 227.33 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d756d8fb-2021-4c68-9a0c-72be70eae079")
+	)
+	(wire
+		(pts
 			(xy 166.37 85.09) (xy 180.34 85.09)
 		)
 		(stroke
@@ -1121,6 +1504,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 64.77) (xy 217.17 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35d1f3b-44bd-4309-81e9-ebdff723a08f")
+	)
+	(wire
+		(pts
 			(xy 96.52 43.18) (xy 110.49 43.18)
 		)
 		(stroke
@@ -1128,6 +1521,36 @@
 			(type default)
 		)
 		(uuid "e843e127-e2a1-4e30-966c-5db8123d315c")
+	)
+	(wire
+		(pts
+			(xy 213.36 64.77) (xy 217.17 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e98a2e2f-167a-438f-aa7b-d660686b2198")
+	)
+	(wire
+		(pts
+			(xy 166.37 111.76) (xy 180.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f09ecd1c-7206-495b-b25c-751340c5382c")
+	)
+	(wire
+		(pts
+			(xy 166.37 119.38) (xy 180.34 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f59af612-9909-40cf-a09d-f6ec2c6c8599")
 	)
 	(wire
 		(pts
@@ -1141,6 +1564,26 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 156.21) (xy 180.34 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdb5c9fa-9f30-4445-a4c8-c3a7110b01f7")
+	)
+	(wire
+		(pts
+			(xy 217.17 106.68) (xy 213.36 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe4191b2-6d34-4773-99d5-0220dd06e3a4")
+	)
+	(wire
+		(pts
 			(xy 166.37 48.26) (xy 180.34 48.26)
 		)
 		(stroke
@@ -1148,6 +1591,76 @@
 			(type default)
 		)
 		(uuid "ffdec165-5bd7-484f-b3c1-ea72bb8751c6")
+	)
+	(label "DC_LINK-_Z"
+		(at 241.3 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "114f9ee1-2795-44fc-9232-10141ea973e3")
+	)
+	(label "DC_LINK-_Z"
+		(at 63.5 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "28632306-a9d0-4252-8bb2-09aab87245cc")
+	)
+	(label "VOUT+_Z"
+		(at 63.5 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ef0c234-a90a-40e3-abd9-07ba6d9f1569")
+	)
+	(label "DC_LINK+_Z"
+		(at 241.3 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "550d191b-6f16-4a2b-b8ae-98b4a878470d")
+	)
+	(label "DC_LINK+_Z"
+		(at 63.5 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "662d2b59-c769-45b5-964a-fde2bc38103a")
+	)
+	(label "VOUT+_Z"
+		(at 213.36 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae27ca99-f24a-4780-bf48-3662bd66357e")
+	)
+	(label "DC_LINK-_Z"
+		(at 213.36 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd8b6748-1079-462e-886f-c8999ca73996")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -1237,6 +1750,17 @@
 		)
 		(uuid "428be50c-fdbd-45d4-8c4d-ab85d6be9e13")
 	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 180.34 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "52d25c0a-77b7-44fc-b74a-fdfa1a057443")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 213.36 45.72 0)
@@ -1247,6 +1771,17 @@
 			(justify left)
 		)
 		(uuid "86b31de9-1d5d-48d3-93ad-09afab1f30b8")
+	)
+	(hierarchical_label "+3.3V_A"
+		(shape input)
+		(at 180.34 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90bcb797-88ae-4aa3-9779-4bf0a022d1d8")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -1325,6 +1860,17 @@
 		)
 		(uuid "e781bb94-7290-49e0-9a6b-e32f13b917f9")
 	)
+	(hierarchical_label "+12V_A"
+		(shape input)
+		(at 180.34 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eb326f92-3474-4d9f-a8e5-4a53eda96cf9")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 63.5 33.02 180)
@@ -1357,6 +1903,322 @@
 			(justify right)
 		)
 		(uuid "f9166444-d549-45ef-be39-20e155ca0875")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 152.4 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03ad5c2a-daa9-4400-82ce-36665e717805")
+		(property "Reference" "H2"
+			(at 247.65 151.1299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 153.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e1a8fb2-bc78-4f75-84a4-c3bdd6d86f5c")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0557a466-d720-4568-9183-e37a336ea7de")
+		(property "Reference" "H1"
+			(at 247.65 156.2099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 158.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0dcb65a-3e38-4fea-bb83-7e089da86458")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d243309-84db-4337-9cba-0711d972858f")
+		(property "Reference" "H5"
+			(at 247.65 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de4b69ac-91ff-4648-9b1b-93a53cd6fe89")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0eee8e2c-ced5-4f76-bc13-40f408d4e4ca")
+		(property "Reference" "H6"
+			(at 247.65 130.8099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6d94f78-4b8f-4e26-a33f-4cb618932705")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x08_Pin")
@@ -1550,6 +2412,168 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 142.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c9855bf-aca5-48b5-9a72-d5b83d8e79f7")
+		(property "Reference" "H4"
+			(at 247.65 140.9699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bb7500c-a40c-42dd-a0e6-6d3d7d988a77")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 243.84 147.32 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e14f1d01-c385-4258-93d2-2d297b7da15e")
+		(property "Reference" "H3"
+			(at 247.65 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 247.65 148.5899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 243.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40510f3e-68c5-4949-a425-890bca93bc60")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(group ""
+		(uuid "469495ca-7aae-4cb5-ac22-e45993f9d069")
+		(members "7c7adc14-8960-4a29-bf57-a4cd6a5b5535" "b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3")
 	)
 	(group ""
 		(uuid "580271a7-adea-4fd1-9aca-c06a20be6e88")
@@ -2312,7 +3336,7 @@
 			)
 		)
 		(pin "USB_OTG_HS_DM" input
-			(at 166.37 125.73 0)
+			(at 166.37 156.21 0)
 			(uuid "fda49157-44a6-45ec-9d0f-cc01a79a3834")
 			(effects
 				(font
@@ -2322,7 +3346,7 @@
 			)
 		)
 		(pin "USB_OTG_HS_DP" input
-			(at 166.37 123.19 0)
+			(at 166.37 153.67 0)
 			(uuid "499da1a8-666e-4877-857d-f22f45e2d9be")
 			(effects
 				(font
@@ -2411,10 +3435,366 @@
 				(justify right)
 			)
 		)
+		(pin "ADDR_1" input
+			(at 166.37 104.14 0)
+			(uuid "aed54db6-4a71-45a6-bc20-ff9798c2ba89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_2" input
+			(at 166.37 106.68 0)
+			(uuid "42f4100e-0645-4c54-8560-1fb7f7d1309a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_3" input
+			(at 166.37 109.22 0)
+			(uuid "c1ea6abf-3889-41af-9f5d-13e7895c5a5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_4" input
+			(at 166.37 111.76 0)
+			(uuid "312ac242-bfeb-4eec-a161-e5d93d99e4a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_5" input
+			(at 166.37 114.3 0)
+			(uuid "bd975e34-2a27-4f77-a5f3-c156c5401bd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_6" input
+			(at 166.37 116.84 0)
+			(uuid "6c8d6b6b-fe14-4bee-886c-de3db9051166")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADDR_7" input
+			(at 166.37 119.38 0)
+			(uuid "6ffae4c4-678d-436c-a164-b326a27b1330")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
 					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 180.34 101.6)
+		(size 33.02 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3")
+		(property "Sheetname" "Backplane Connector"
+			(at 180.34 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BackplaneConnector.kicad_sch"
+			(at 180.34 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADDR_1" input
+			(at 180.34 104.14 180)
+			(uuid "d6b150eb-075c-48e7-b422-ef8439e60a66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_2" input
+			(at 180.34 106.68 180)
+			(uuid "5d907da7-f2ff-45fb-b147-3f6768118b62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_3" input
+			(at 180.34 109.22 180)
+			(uuid "4c1b8018-c1df-4407-94b9-18b19e38c38f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_4" input
+			(at 180.34 111.76 180)
+			(uuid "1c76aa31-3243-4d0b-b6e7-98342e8f155f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_5" input
+			(at 180.34 114.3 180)
+			(uuid "2ed679a7-8f59-4b8e-bef2-e9783c92c93a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_6" input
+			(at 180.34 116.84 180)
+			(uuid "0baf8149-baa1-4154-a05b-7544b1fb0ebd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADDR_7" input
+			(at 180.34 119.38 180)
+			(uuid "568b636e-e716-4d7c-8375-27f03a8ca30b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHASSIS_GND" input
+			(at 213.36 142.24 0)
+			(uuid "f3ead7ef-60c7-45c7-90b7-47224290c9ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_U_AC" input
+			(at 213.36 147.32 0)
+			(uuid "bb5e6353-63dd-42a5-9df1-a4d710c14827")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_V_AC" input
+			(at 213.36 152.4 0)
+			(uuid "152bba26-cad9-42cc-9b39-040f19afa723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_W_AC" input
+			(at 213.36 157.48 0)
+			(uuid "873ff7d9-fc05-4de9-b162-6171a08df3bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3.3V_A" input
+			(at 180.34 121.92 180)
+			(uuid "6d60f2e4-ac66-4272-a7ca-838b5ead1dc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND_A" input
+			(at 180.34 124.46 180)
+			(uuid "ceecbcf1-df53-4485-bf5f-8eb793095509")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_A" input
+			(at 180.34 127 180)
+			(uuid "b1740e56-1fdd-4ce6-9ee0-4e35fb565afd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_OTG_HS_DM" input
+			(at 180.34 156.21 180)
+			(uuid "442ec457-367e-4495-964b-3d3ecddc6107")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_OTG_HS_DP" input
+			(at 180.34 153.67 180)
+			(uuid "5693bcae-705d-4f0a-bd30-18a02d22b244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAN_5V" input
+			(at 213.36 106.68 0)
+			(uuid "a9a1ced6-8833-4da9-bbdb-30d6a1759149")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_GND" input
+			(at 213.36 104.14 0)
+			(uuid "53b77c82-c5ae-434d-9939-de15733c31ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_H_B" input
+			(at 213.36 114.3 0)
+			(uuid "262655bb-ed89-4eaf-a00b-c641cc042cbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_JUMPER_A" input
+			(at 213.36 109.22 0)
+			(uuid "059391cf-f9c9-46c0-9721-8bb4874afa82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_JUMPER_B" input
+			(at 213.36 111.76 0)
+			(uuid "917bce4c-4e44-4d98-9f30-7105b6a928ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CAN_L_B" input
+			(at 213.36 116.84 0)
+			(uuid "54c23983-d8c5-4cc3-94ec-5581f6ddcb41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUT+_Z" input
+			(at 213.36 137.16 0)
+			(uuid "8b4b08db-76d8-48eb-b2a9-c55b45acb5c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOUT-_Z" input
+			(at 213.36 134.62 0)
+			(uuid "0c766533-95e0-4c4d-8976-208e55b43770")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7"
+					(page "17")
 				)
 			)
 		)

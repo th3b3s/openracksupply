@@ -742,7 +742,7 @@
         "uuid": "d09017b7-9bb2-4a32-a451-ba266d3392f7"
       }
     ],
-    "used_designators": "AT1-2,C1-225,D1-42,FL1,IC1-15,J1-2,LED1-4,PS1-15,Q1-14,R1-82,TP1-32,U1-7,Y1",
+    "used_designators": "AT1-2,C1-225,D1-42,FL1,H1-8,IC1-15,J1-4,LED1-4,PS1-15,Q1-14,R1-82,TP1-32,U1-7,Y1",
     "variants": []
   },
   "sheets": [
@@ -809,6 +809,10 @@
     [
       "cec7aba6-e775-4e16-b780-872e8398d4a9",
       "Power"
+    ],
+    [
+      "b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3",
+      "Backplane Connector"
     ]
   ],
   "text_variables": {},
