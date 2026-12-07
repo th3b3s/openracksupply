@@ -1606,7 +1606,7 @@
 		)
 		(uuid "4dc14f90-ae73-4af7-b35b-59702bea55ff")
 	)
-	(text "With CM600DY-13T (recommended) OR CM600DY-24T MODULES\nTHIS SHOULD GIVE US ~4uS (Module switches in ~1.2uS)"
+	(text "should give us roughly 400ns \n"
 		(exclude_from_sim no)
 		(at 210.312 149.352 0)
 		(effects
@@ -3527,7 +3527,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220pF"
+		(property "Value" "22pF"
 			(at 200.66 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,7 +4940,7 @@
 				)
 			)
 		)
-		(property "Value" "2.7"
+		(property "Value" "4.7"
 			(at 154.178 105.664 90)
 			(show_name no)
 			(do_not_autoplace no)

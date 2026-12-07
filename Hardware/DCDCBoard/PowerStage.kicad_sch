@@ -12,6 +12,129 @@
 		(comment 1 "Prepared by Kon")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -961,6 +1084,12 @@
 		(uuid "39664979-9164-4e78-aec9-e00d17e21338")
 	)
 	(junction
+		(at 133.35 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b467940-1409-42d8-98a2-243e50f44cce")
+	)
+	(junction
 		(at 128.27 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1104,7 +1233,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 67.31) (xy 80.01 67.31)
+			(xy 63.5 67.31) (xy 72.39 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1194,6 +1323,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 113.03) (xy 133.35 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd54f94-1bc2-4774-a74c-4c053bcca2d7")
+	)
+	(wire
+		(pts
 			(xy 142.24 142.24) (xy 144.78 142.24)
 		)
 		(stroke
@@ -1274,7 +1413,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 67.31) (xy 80.01 106.68)
+			(xy 72.39 67.31) (xy 72.39 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1414,7 +1553,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 106.68) (xy 133.35 106.68)
+			(xy 72.39 106.68) (xy 133.35 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1644,7 +1783,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 106.68) (xy 133.35 116.84)
+			(xy 133.35 106.68) (xy 133.35 113.03)
 		)
 		(stroke
 			(width 0)
@@ -1784,6 +1923,17 @@
 		)
 		(uuid "0c83b78f-7bd1-467a-8cb3-083e9638e299")
 	)
+	(hierarchical_label "SD_VSENSE_IN_A"
+		(shape input)
+		(at 39.37 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d27e178-8cdd-4441-9f3c-c2baeb0cf55f")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 237.49 151.13 180)
@@ -1830,6 +1980,28 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
+		(at 39.37 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2bd24185-5149-4565-853c-c4cbae153ca4")
+	)
+	(hierarchical_label "SD_ISENSE_PH_B_A"
+		(shape input)
+		(at 114.3 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "309b33bf-7a29-4ec9-9e18-9f9f2d15681b")
+	)
+	(hierarchical_label "+3.3V_A"
+		(shape input)
 		(at 237.49 160.02 180)
 		(effects
 			(font
@@ -1838,6 +2010,17 @@
 			(justify right)
 		)
 		(uuid "3287226b-b9be-4e74-8d59-bc98babc67ee")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 190.5 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "353cdae0-03f7-464f-a12a-2f2a0c6bc553")
 	)
 	(hierarchical_label "PH_A_HIGH"
 		(shape input)
@@ -1850,6 +2033,17 @@
 		)
 		(uuid "35f0d537-af4e-419b-b88f-04bd33c89bab")
 	)
+	(hierarchical_label "DC_LINK-_Z"
+		(shape input)
+		(at 77.47 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "392ce3e7-325f-4025-8332-7644cd14f505")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 190.5 59.69 180)
@@ -1860,6 +2054,17 @@
 			(justify right)
 		)
 		(uuid "40a097c5-0598-4692-8fb4-72061e4f281f")
+	)
+	(hierarchical_label "V+_OUT_Z"
+		(shape input)
+		(at 77.47 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a0c0873-4f70-4dbc-8a63-456428b1a7ea")
 	)
 	(hierarchical_label "PH_B_FAULT"
 		(shape input)
@@ -1916,6 +2121,17 @@
 		)
 		(uuid "64aa1c3e-33cc-4fbf-a848-6252b6a02ce4")
 	)
+	(hierarchical_label "DC_LINK+_Z"
+		(shape input)
+		(at 100.33 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6de13125-cfa4-45ca-8504-23fbc2cc0235")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 190.5 57.15 180)
@@ -1927,6 +2143,17 @@
 		)
 		(uuid "70de7521-06b0-47c7-9757-68730eac124a")
 	)
+	(hierarchical_label "DC_LINK+_Z"
+		(shape input)
+		(at 77.47 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70eb3820-897d-4160-acf7-457b8d9768fe")
+	)
 	(hierarchical_label "GATE_DRIVE_RESET"
 		(shape input)
 		(at 38.1 77.47 180)
@@ -1937,6 +2164,17 @@
 			(justify right)
 		)
 		(uuid "72c431ec-3f99-42af-95ab-ff77539edc85")
+	)
+	(hierarchical_label "V+_OUT_Z"
+		(shape input)
+		(at 100.33 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "73659c70-f5fa-4a71-b82d-38f1abc6a9d5")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -1960,7 +2198,7 @@
 		)
 		(uuid "77fb1d80-cbc5-429a-9dd7-71f37121e688")
 	)
-	(hierarchical_label "DC_LINK+_PH_B_Z"
+	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
 		(at 128.27 50.8 90)
 		(effects
@@ -1970,6 +2208,17 @@
 			(justify left)
 		)
 		(uuid "7c5e1901-8fd3-48c5-abe6-c0fbde82f0cf")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 39.37 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8338d824-5ac0-4a86-ac74-78e8282e1397")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -1993,6 +2242,17 @@
 		)
 		(uuid "8cce6fe9-fbd2-4470-b516-bd5ed890e010")
 	)
+	(hierarchical_label "DC_LINK-_Z"
+		(shape input)
+		(at 100.33 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ebeedff-b2b5-4738-94fd-aeefe109822a")
+	)
 	(hierarchical_label "PH_B_HIGH"
 		(shape input)
 		(at 114.3 66.04 180)
@@ -2003,6 +2263,17 @@
 			(justify right)
 		)
 		(uuid "902d1d63-2260-4b33-995b-3703cdd45583")
+	)
+	(hierarchical_label "SD_VSENSE_OUT_A"
+		(shape input)
+		(at 39.37 163.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9ad75b03-0974-44f1-b196-9a0cdeb45ad5")
 	)
 	(hierarchical_label "PH_C_FAULT"
 		(shape input)
@@ -2037,7 +2308,7 @@
 		)
 		(uuid "a057f159-d864-4801-b8d5-a72862a1532d")
 	)
-	(hierarchical_label "DC_LINK+_PH_C_Z"
+	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
 		(at 204.47 50.8 90)
 		(effects
@@ -2048,7 +2319,18 @@
 		)
 		(uuid "a353d108-2a14-4eee-84fa-2d19d53f1843")
 	)
-	(hierarchical_label "DC_LINK+_PH_A_Z"
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 39.37 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab278078-8e1c-413e-ba44-a15e71913725")
+	)
+	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
 		(at 52.07 50.8 90)
 		(effects
@@ -2081,6 +2363,17 @@
 		)
 		(uuid "b1565763-78ec-485a-890b-269e78c9aea2")
 	)
+	(hierarchical_label "SD_ISENSE_PH_A_A"
+		(shape input)
+		(at 38.1 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b1b3a7b4-933f-4b3e-b09f-9c7ef6df9e47")
+	)
 	(hierarchical_label "PH_A_FAULT"
 		(shape input)
 		(at 38.1 80.01 180)
@@ -2091,6 +2384,17 @@
 			(justify right)
 		)
 		(uuid "b5eae235-b5fc-49a7-b52f-dfceea37bbe3")
+	)
+	(hierarchical_label "DC_LINK-_Z"
+		(shape input)
+		(at 77.47 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba38183e-dc18-4834-9c30-c86bf39d3b84")
 	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
@@ -2114,6 +2418,17 @@
 		)
 		(uuid "bcb3959e-6d98-4eae-a3b2-5a71428b562d")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 114.3 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c26cf597-317a-42ae-bdd9-a8a22b19294e")
+	)
 	(hierarchical_label "V+_OUT_Z"
 		(shape input)
 		(at 133.35 154.94 270)
@@ -2124,6 +2439,17 @@
 			(justify right)
 		)
 		(uuid "c8994e1f-d856-4d86-968c-a379bc4fbc9b")
+	)
+	(hierarchical_label "SD_ISENSE_PH_C_A"
+		(shape input)
+		(at 190.5 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c9bcb915-09f0-4874-91b5-a8eaf19d7c63")
 	)
 	(hierarchical_label "GATE_DRIVE_READY"
 		(shape input)
@@ -2180,7 +2506,7 @@
 		)
 		(uuid "e695b2cd-1eba-48d9-8bb0-20788a6f34db")
 	)
-	(hierarchical_label "SIGMA_DELTA_DOUT_A"
+	(hierarchical_label "SD_ISENSE_VOUT_A"
 		(shape input)
 		(at 232.41 137.16 0)
 		(effects
@@ -2212,6 +2538,17 @@
 			(justify right)
 		)
 		(uuid "f8a93bb2-f502-4900-9df0-559e95df5f32")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 38.1 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fa56eb6d-8bad-4370-9ba0-6495403e0f51")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2296,6 +2633,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 133.35 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dbb10ad-69e7-4865-b875-ab4e61f8491b")
+		(property "Reference" "TP13"
+			(at 130.048 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 131.3179 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
+			(at 133.35 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 133.35 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "919a70cd-2fbb-4ff0-9d29-f1f7b0fd96a9")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 148.59 147.32 90)
 		(unit 1)
@@ -2369,6 +2785,85 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(reference "R76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 100.33 179.07 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3daf5426-8269-45cf-b978-809676ee9e68")
+		(property "Reference" "TP10"
+			(at 97.028 176.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 98.2979 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
+			(at 100.33 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 100.33 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cf6bb2a-8b01-48e9-8638-6e6bd9bcd0c9")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -3115,6 +3610,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 100.33 191.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c895695-ab9b-434d-a010-21ff31d0761d")
+		(property "Reference" "TP12"
+			(at 97.028 189.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 98.2979 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
+			(at 100.33 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 100.33 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b576b2b1-16fa-40e2-868d-2c625746a946")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 185.42 121.92 0)
 		(unit 1)
@@ -3714,6 +4288,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 100.33 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a333bc9b-2e9a-4da6-8f7c-aa48de651453")
+		(property "Reference" "TP11"
+			(at 97.028 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 98.2979 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
+			(at 100.33 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 100.33 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "722710cb-601c-458f-a290-939107b97759")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 166.37 121.92 0)
 		(unit 1)
@@ -4181,10 +4834,166 @@
 				(justify left)
 			)
 		)
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 190.5 82.55 180)
+			(uuid "df0c83e7-1be2-4541-8dd0-63c080bf4fb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_DOUT_A" input
+			(at 190.5 85.09 180)
+			(uuid "e68a2a37-ef4d-4c30-bbff-97d8532bdf4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39.37 144.78)
+		(size 38.1 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "324b3720-8264-46e6-ad34-ce546f20cfb6")
+		(property "Sheetname" "Voltage Sense"
+			(at 39.37 144.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VoltageSense.kicad_sch"
+			(at 39.37 174.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3.3V_A" input
+			(at 39.37 152.4 180)
+			(uuid "d09a9988-2bab-450e-a30c-ef06a52e980b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DC_LINK+_Z" input
+			(at 77.47 152.4 0)
+			(uuid "d2b6796d-011f-4b23-ab56-be788a631d30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DC_LINK-_Z" input
+			(at 77.47 154.94 0)
+			(uuid "bb3251db-ef11-427c-9f50-c393169fd288")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND_A" input
+			(at 39.37 154.94 180)
+			(uuid "24ecb722-2d20-41a2-b24c-c310f79c6093")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 39.37 168.91 180)
+			(uuid "0c750a0e-6556-48ad-9f06-a1351fdd6e8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "V+_OUT_Z" input
+			(at 77.47 157.48 0)
+			(uuid "611dc4db-e9c6-407c-8168-bb412c205869")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V-_OUT_Z" input
+			(at 77.47 160.02 0)
+			(uuid "9e2c35ee-e38f-4b22-b5e5-65d39301445e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_VSENSE_IN_A" input
+			(at 39.37 166.37 180)
+			(uuid "16c33374-f5e8-45a5-b2d8-322f65424b13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_VSENSE_OUT_A" input
+			(at 39.37 163.83 180)
+			(uuid "da61be26-ddf3-4a3e-80b6-5a8a627f60b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(page "15")
 				)
 			)
 		)
@@ -4330,6 +5139,26 @@
 		(pin "RESET" input
 			(at 114.3 77.47 180)
 			(uuid "c940f011-ac34-4d9f-86bb-d7ffcc1b7d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 114.3 82.55 180)
+			(uuid "c012d64a-248d-495e-a748-a7ab2b73c91e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_DOUT_A" input
+			(at 114.3 85.09 180)
+			(uuid "7cdb25fe-72cf-4945-bc2c-3bb172055be0")
 			(effects
 				(font
 					(size 1.27 1.27)

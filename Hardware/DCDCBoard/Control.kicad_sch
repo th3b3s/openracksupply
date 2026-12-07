@@ -6172,6 +6172,17 @@
 		)
 		(uuid "fffb7650-1842-4a80-b778-23489204beb4")
 	)
+	(hierarchical_label "I2C1_SDA"
+		(shape input)
+		(at 97.79 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "066c62bc-3435-4967-b032-e8aa21a2ef1b")
+	)
 	(hierarchical_label "FDCAN_TX_A"
 		(shape input)
 		(at 67.31 58.42 90)
@@ -6293,6 +6304,17 @@
 		)
 		(uuid "2eaca211-cda4-4ff1-bc4b-e41c05c053c4")
 	)
+	(hierarchical_label "LED_BOARD_5"
+		(shape input)
+		(at 196.85 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3069b0bb-779c-4ecc-bf1c-aba30dc4e458")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 21.59 96.52 180)
@@ -6303,6 +6325,17 @@
 			(justify right)
 		)
 		(uuid "39ca5ce4-2c3b-44eb-a9c4-0bb698c91295")
+	)
+	(hierarchical_label "LED_BOARD_4"
+		(shape input)
+		(at 194.31 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f248a5a-4635-4480-bf13-f57a8565b4e6")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6348,6 +6381,17 @@
 		)
 		(uuid "6333aafc-544c-4a4e-b957-907e3635b43c")
 	)
+	(hierarchical_label "I2C1_SCL"
+		(shape input)
+		(at 100.33 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a2d6665-f75d-40be-a14a-03595ba13e64")
+	)
 	(hierarchical_label "GD_RESET"
 		(shape input)
 		(at 209.55 58.42 90)
@@ -6369,6 +6413,17 @@
 			(justify right)
 		)
 		(uuid "7a158705-9577-4502-94cd-22e23e36b0c8")
+	)
+	(hierarchical_label "LED_BOARD_2"
+		(shape input)
+		(at 189.23 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7c2a46a0-0927-47e6-84da-c4ffa57980dc")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6458,6 +6513,17 @@
 		)
 		(uuid "a0abfd14-0868-43ee-8293-22b3e3fd951c")
 	)
+	(hierarchical_label "LED_BOARD_3"
+		(shape input)
+		(at 191.77 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a36a18fa-cade-4663-9f0d-b932069a0098")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 238.76 139.7 0)
@@ -6512,6 +6578,17 @@
 			(justify left)
 		)
 		(uuid "c031989d-a4c1-4a53-be9c-44517ec7d88e")
+	)
+	(hierarchical_label "DFSDM1_DATAIN7"
+		(shape input)
+		(at 105.41 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c230ed1f-1e96-44cc-8c92-4638384e9736")
 	)
 	(hierarchical_label "DFSDM1_DATAIN2"
 		(shape input)
@@ -6666,6 +6743,17 @@
 			(justify left)
 		)
 		(uuid "fc63c9f0-69f1-4832-8907-d96c03653b0a")
+	)
+	(hierarchical_label "LED_BOARD_1"
+		(shape input)
+		(at 186.69 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fdbcea8c-875a-4bc4-985d-7947a6b084e2")
 	)
 	(hierarchical_label "PH_C_LOW_A"
 		(shape input)
