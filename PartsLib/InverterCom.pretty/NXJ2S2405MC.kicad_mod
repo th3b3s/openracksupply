@@ -1,0 +1,390 @@
+	(footprint "NXJ2S2405MC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions NXJ2S2405MC, NXJ2 series isolated 2W single output SM DC-DC converter, SMD 16.00 x 14.48 x 4.41 mm, 8-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 13.46mm rows")
+		(tags "DC-DC converter isolated SMD power module")
+		(property "Reference" "PS**"
+			(at 0 -8.44 0)
+			(layer "F.SilkS")
+			(uuid "6794f5f4-232c-47f6-b289-02f847e18bca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "NXJ2S2405MC"
+			(at 0 8.44 0)
+			(layer "F.Fab")
+			(uuid "361b5711-17fb-4415-b293-0b58dff479ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NXJ2_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "748be802-86e4-4474-af2b-d307548a0eef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions NXJ2S2405MC, NXJ2 series isolated 2W single output SM DC-DC converter, SMD 16.00 x 14.48 x 4.41 mm, 8-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 13.46mm rows"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "119dde7d-b131-42a8-849f-8df84c5d46a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4a25b36-9424-4ae2-b2b3-69989e4b98a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NXJ2S2405MC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "024a5f23-1f63-455e-b000-413e548fa7cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -8 -6.89)
+			(end -8 6.89)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c617dbe8-d03e-4a4b-ae83-a0f8ac0be0d9")
+		)
+		(fp_line
+			(start 8 -6.89)
+			(end 8 6.89)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "65cd0fed-7310-4797-812a-aa6090715e64")
+		)
+		(fp_line
+			(start -8 -7.24)
+			(end -7.05 -7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2b0e38fc-432a-42ee-b339-96f195421f58")
+		)
+		(fp_line
+			(start -5.65 -7.24)
+			(end -4.51 -7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d4e62e18-c3db-41f8-bd92-796a058131c6")
+		)
+		(fp_line
+			(start -3.11 -7.24)
+			(end 3.11 -7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cd17c262-9dcf-4665-9080-f1dd802b23fe")
+		)
+		(fp_line
+			(start 4.51 -7.24)
+			(end 5.65 -7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "961f929e-75c1-4558-8bbe-9b928f3a663c")
+		)
+		(fp_line
+			(start 7.05 -7.24)
+			(end 8 -7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d1efb38b-64a1-41b0-b8a5-fa6e4330b05d")
+		)
+		(fp_line
+			(start -8 7.24)
+			(end -7.05 7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "69337318-d578-491d-bd03-625e65fd3fa4")
+		)
+		(fp_line
+			(start -5.65 7.24)
+			(end -4.51 7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2ae397a2-68ab-4234-b3b6-72bba6266d8a")
+		)
+		(fp_line
+			(start -3.11 7.24)
+			(end 3.11 7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4ad9aa28-4a72-411b-9d18-ef8da44d5fdd")
+		)
+		(fp_line
+			(start 4.51 7.24)
+			(end 5.65 7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "205fe299-193c-437b-a227-0e121ffc43e1")
+		)
+		(fp_line
+			(start 7.05 7.24)
+			(end 8 7.24)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dd75e508-0d17-410d-af0a-a91b453a84fd")
+		)
+		(fp_circle
+			(center -7.7 6.73)
+			(end -7.6 6.73)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "87e023af-50c3-49c8-83e2-cd9d462e1783")
+		)
+		(fp_line
+			(start -8 -7.24)
+			(end 8 -7.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "034cf6ec-1421-4ef5-96f0-5cbd764f781c")
+		)
+		(fp_line
+			(start 8 -7.24)
+			(end 8 7.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9eb3c768-6918-4ea7-ace8-fd08af0b2714")
+		)
+		(fp_line
+			(start 8 7.24)
+			(end -7 7.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1fb9f64c-b1e1-43f4-a353-a18868f79407")
+		)
+		(fp_line
+			(start -7 7.24)
+			(end -8 6.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4b96c3e1-7fdc-4012-84cc-0c668030b1b4")
+		)
+		(fp_line
+			(start -8 6.24)
+			(end -8 -7.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "392ae40c-b84b-4afe-ac46-aa0250996795")
+		)
+		(fp_line
+			(start -8 -7.24)
+			(end -8 -7.24)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b76dc427-400d-426b-a7d6-dd37f466c344")
+		)
+		(fp_line
+			(start -8.25 -8.13)
+			(end 8.25 -8.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1a493ecd-c22f-4f75-8c8d-42f43dca7161")
+		)
+		(fp_line
+			(start 8.25 -8.13)
+			(end 8.25 8.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3b003cf0-62f6-45a3-aba8-bdeb6ed5dcb1")
+		)
+		(fp_line
+			(start 8.25 8.13)
+			(end -8.25 8.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8e7aa6b6-3c81-46c8-babc-d062c2d21787")
+		)
+		(fp_line
+			(start -8.25 8.13)
+			(end -8.25 -8.13)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "64a27e02-0ce3-48da-8458-3b761ba853bc")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bdbcf658-d13b-48bd-ab49-4f42da913ffa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -6.35 6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "3d3c595b-d70c-4bb0-b0e3-5dfc7bb94b0c")
+		)
+		(pad "2" smd rect
+			(at -3.81 6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "a6d58246-6120-4678-965e-f8c729129970")
+		)
+		(pad "5" smd rect
+			(at 3.81 6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "a029c0d5-26c5-4108-b12f-eca6300b051e")
+		)
+		(pad "6" smd rect
+			(at 6.35 6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "489399c9-87ab-4505-a08f-13a3f6ec4887")
+		)
+		(pad "12" smd rect
+			(at -6.35 -6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "5d296ee1-7b65-47b1-86e3-a206bad05f16")
+		)
+		(pad "11" smd rect
+			(at -3.81 -6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "1d670e88-2599-42b5-992a-b321dfa50ffb")
+		)
+		(pad "8" smd rect
+			(at 3.81 -6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "430983f5-ffc7-410d-b868-deaf2ff81877")
+		)
+		(pad "7" smd rect
+			(at 6.35 -6.73)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ac61653e-263b-4496-96f4-2d341c4edac4")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/NXJ2S2405MC.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

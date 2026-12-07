@@ -1,0 +1,263 @@
+	(footprint "MYC0409-NA-200WD-EVM"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions MYC0409-NA-200WD-EVM, UltraCP MYC0409-NA-BRICK-EVM evaluation board, 1/16 brick 33.0x22.8x7.7 mm, 4x MYC0409-NA, 200 W / 19 A max, 20-60Vin, Vin/4 Vout; 6 wire-solder THT terminals (1 VIN+, 2 EN, 3 VIN-, 4 VOUT+, 5 NC, 6 VOUT-); terminal positions photo-measured from user guide Fig. 2 (no official land pattern published)")
+		(tags "evaluation board EVM charge pump DC-DC brick")
+		(property "Reference" "PS**"
+			(at 0 -12.6 0)
+			(layer "F.SilkS")
+			(uuid "01671c0c-2974-46b1-9e1e-21187567ecd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MYC0409-NA-200WD-EVM"
+			(at 0 12.6 0)
+			(layer "F.Fab")
+			(uuid "b03e680e-f2b4-49e4-99e4-edf8c7c38a5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYC0409-NA-BRICK-EVM_PDF_NONISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "684c8c7c-6f54-4d0d-a8e2-e05224d2b96b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions MYC0409-NA-200WD-EVM, UltraCP MYC0409-NA-BRICK-EVM evaluation board, 1/16 brick 33.0x22.8x7.7 mm, 4x MYC0409-NA, 200 W / 19 A max, 20-60Vin, Vin/4 Vout; 6 wire-solder THT terminals (1 VIN+, 2 EN, 3 VIN-, 4 VOUT+, 5 NC, 6 VOUT-); terminal positions photo-measured from user guide Fig. 2 (no official land pattern published)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ffd3d0a-c812-48c1-8234-d7d84236a3e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "157ab50c-3eed-4f27-af4d-634a637af14a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MYC0409-NA-200WD-EVM"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53f312d8-c48b-4d2d-a361-3ec4a3ddbc11")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -16.5 -11.4)
+			(end 16.5 -11.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "caf61cbd-f0bd-403f-a6d8-87634b36db2d")
+		)
+		(fp_line
+			(start 16.5 -11.4)
+			(end 16.5 11.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "29357023-e1c9-46c4-8549-c7aa282dae11")
+		)
+		(fp_line
+			(start 16.5 11.4)
+			(end -16.5 11.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "196aad58-10aa-4aeb-8f80-485d0adc5c18")
+		)
+		(fp_line
+			(start -16.5 11.4)
+			(end -16.5 -11.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c557de18-4d06-4515-a88b-b7a5143b720a")
+		)
+		(fp_circle
+			(center -13.9 -7.62)
+			(end -13.7 -7.62)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "15b1bba3-4cc7-49d2-a44f-c1896a0630a8")
+		)
+		(fp_line
+			(start -15.3 -11.4)
+			(end 16.5 -11.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1f565bf7-3dfe-4774-8ceb-e9d60b6074bb")
+		)
+		(fp_line
+			(start 16.5 -11.4)
+			(end 16.5 11.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "61596a62-7f8b-4bbe-a32b-c6098126361e")
+		)
+		(fp_line
+			(start 16.5 11.4)
+			(end -16.5 11.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b0ce4139-cce2-4da5-823a-bd102e6c4652")
+		)
+		(fp_line
+			(start -16.5 11.4)
+			(end -16.5 -10.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ef1cf76e-4c0a-41a3-abc3-0ec560dd0298")
+		)
+		(fp_line
+			(start -16.5 -10.2)
+			(end -15.3 -11.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "dd18ec24-b8bf-4cdc-b2d8-c411ea899e3c")
+		)
+		(fp_rect
+			(start -16.75 -11.65)
+			(end 16.75 11.65)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "46c8e2b3-413c-4ff9-948d-08019593ae70")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e9a416a5-96aa-4bbc-a809-aab320f7563b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at -13.9 -7.62)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "e2be82e5-e4e7-4ae7-b296-ac8a3f59b160")
+		)
+		(pad "2" thru_hole circle
+			(at -13.9 0)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "cfa6c43f-2763-4560-a1df-9711d378bab0")
+		)
+		(pad "3" thru_hole circle
+			(at -13.9 7.62)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "fb857164-570c-46d1-bb70-e3a22e1cda62")
+		)
+		(pad "4" thru_hole circle
+			(at 13.9 -7.62)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "0b433968-78bb-4402-85e0-4cf104854686")
+		)
+		(pad "5" thru_hole circle
+			(at 13.9 0)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "7d98cbbc-d5d2-4628-b3fb-8f3ff925ea39")
+		)
+		(pad "6" thru_hole circle
+			(at 13.9 7.62)
+			(size 1.8 1.8)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "786d1655-dded-4041-8c96-b9895425efb1")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/MYC0409-NA-200WD-EVM.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

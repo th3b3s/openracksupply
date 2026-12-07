@@ -1,0 +1,539 @@
+(footprint "MYMGC0R88RFLF2RV"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Murata MonoBK MYMGC0R88RFLF2RV, non-isolated point-of-load DC-DC converter, 3.3-5.5 V input, 0.85 V 8 A single output (6.8 W), 81% eff, 2 MHz buck, ON/OFF (positive), Power Good, nINT, SCL/SDA, LGA 11.9x15.0x2.4 mm, pins 1-7/17-23/45-52=Vout1 8=Sense 9-16/24-31/37-44/53-60=GND 10-14=Vin 32=nINT 33=PWGOOD 34=SCL 35=SDA 36=ON/OFF")
+	(tags "DC-DC converter PoL non-isolated buck MonoBK Murata MYMGC LGA")
+	(attr smd)
+	(property "Reference" "REF**"
+		(at 0 -8.7 0)
+		(layer "F.SilkS")
+		(uuid "9aa17ea9-08d5-49a5-8af6-7f9790504bbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MYMGC0R88RFLF2RV"
+		(at 0 8.7 0)
+		(layer "F.Fab")
+		(uuid "661f39d8-5c2b-4670-af61-c551555df71b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYMGC0R88RFLF2RV_PDF_NONISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78b168e9-820b-4c57-9193-1bb31d6ef3b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Murata MonoBK MYMGC0R88RFLF2RV, non-isolated point-of-load DC-DC converter, 3.3-5.5 V input, 0.85 V 8 A single output (6.8 W), 81% eff, 2 MHz buck, ON/OFF (positive), Power Good, nINT, SCL/SDA, LGA 11.9x15.0x2.4 mm, pins 1-7/17-23/45-52=Vout1 8=Sense 9-16/24-31/37-44/53-60=GND 10-14=Vin 32=nINT 33=PWGOOD 34=SCL 35=SDA 36=ON/OFF"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e4f9fc7-c433-44ec-9b88-1fe80f2cac95")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+		(fp_line
+			(start -4.45 -7.5)
+			(end 5.95 -7.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5f34991c-b6e8-4c2a-9026-f0def89041a2")
+		)
+		(fp_line
+			(start 5.95 -7.5)
+			(end 5.95 7.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "23eab190-6b13-4467-86ef-1d0483f1dded")
+		)
+		(fp_line
+			(start 5.95 7.5)
+			(end -5.95 7.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e7b21837-3f85-4cc5-9b33-5b5c0e9451f2")
+		)
+		(fp_line
+			(start -5.95 7.5)
+			(end -5.95 -6.0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "60698ab4-cc2f-4621-9960-e0cc6310f9ee")
+		)
+		(fp_line
+			(start -5.95 -6.0)
+			(end -4.45 -7.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0d4d18b3-24c1-45ab-aeb3-96be21504a51")
+		)
+		(fp_line
+			(start -4.45 -7.5)
+			(end 5.95 -7.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "917d43ba-b535-4cf3-b109-9933656cf7bf")
+		)
+		(fp_line
+			(start 5.95 -7.5)
+			(end 5.95 7.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "35aa3ece-8af4-44e8-8e41-d9a03e5474a4")
+		)
+		(fp_line
+			(start 5.95 7.5)
+			(end -5.95 7.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ce76cea1-8c3b-4759-82e9-19aa9a04e5a4")
+		)
+		(fp_line
+			(start -5.95 7.5)
+			(end -5.95 -6.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c03efcfb-c558-4f85-87e1-33d1727056ca")
+		)
+		(fp_line
+			(start -5.95 -6.0)
+			(end -4.45 -7.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "78406e8e-fb63-4ae2-81eb-51b578a5874b")
+		)
+		(fp_line
+			(start -6.2 -7.75)
+			(end 6.2 -7.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0f446dfd-6481-47cb-9bc2-874f17f48430")
+		)
+		(fp_line
+			(start 6.2 -7.75)
+			(end 6.2 7.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3ee39bf9-93c4-4c57-825b-299652f60ad5")
+		)
+		(fp_line
+			(start 6.2 7.75)
+			(end -6.2 7.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5e8758fb-616a-479d-b2a5-2484f13142bb")
+		)
+		(fp_line
+			(start -6.2 7.75)
+			(end -6.2 -7.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2fa386d0-98ce-4a9d-9d05-863ac34c67cb")
+		)
+		(fp_circle
+			(center -6.0 -7.55)
+			(end -5.85 -7.55)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "0f776018-9933-4f45-8c7b-c748304c70e4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 6.6 0)
+			(layer "F.Fab")
+			(uuid "a3cdb0a5-0c2a-4aa7-ae5a-901b8c31492e")
+			(effects
+				(font
+					(size 1.0 1.0)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.25 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "2" smd rect
+			(at -2.05 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "3" smd rect
+			(at -0.85 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "4" smd rect
+			(at -2.05 -5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "5" smd rect
+			(at -0.85 -5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "6" smd rect
+			(at -2.05 -4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "7" smd rect
+			(at -0.85 -4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "8" smd rect
+			(at -5.15 -4.8)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "9" smd rect
+			(at -5.15 -3.2)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "10" smd rect
+			(at -5.15 -1.6)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "11" smd rect
+			(at -5.15 -0.0)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "12" smd rect
+			(at -5.15 1.6)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "13" smd rect
+			(at -3.85 -0.55)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "14" smd rect
+			(at -3.85 0.55)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "15" smd rect
+			(at -5.15 3.2)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "16" smd rect
+			(at -5.15 4.8)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "17" smd rect
+			(at -2.05 4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "18" smd rect
+			(at -0.85 4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "19" smd rect
+			(at -2.05 5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "20" smd rect
+			(at -0.85 5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "21" smd rect
+			(at -3.25 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "22" smd rect
+			(at -2.05 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "23" smd rect
+			(at -0.85 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "24" smd rect
+			(at 0.85 4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "25" smd rect
+			(at 2.05 4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "26" smd rect
+			(at 0.85 5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "27" smd rect
+			(at 2.05 5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "28" smd rect
+			(at 0.85 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "29" smd rect
+			(at 2.05 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "30" smd rect
+			(at 3.25 6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "31" smd rect
+			(at 5.15 4.8)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "32" smd rect
+			(at 5.15 3.2)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "33" smd rect
+			(at 5.15 1.6)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "34" smd rect
+			(at 5.15 -0.0)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "35" smd rect
+			(at 5.15 -1.6)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "36" smd rect
+			(at 5.15 -3.2)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "37" smd rect
+			(at 5.15 -4.8)
+			(size 1.1 0.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "38" smd rect
+			(at 2.05 -4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "39" smd rect
+			(at 0.85 -4.1)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "40" smd rect
+			(at 2.05 -5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "41" smd rect
+			(at 0.85 -5.4)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "42" smd rect
+			(at 3.25 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "43" smd rect
+			(at 2.05 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "44" smd rect
+			(at 0.85 -6.7)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "45" smd custom
+			(at -1.9 -1.95)
+			(size 0.2 0.2)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(options
+				(clearance outline)
+				(anchor rect)
+			)
+			(primitives
+				(gr_poly
+					(pts
+						(xy -0.5 0.1) (xy 0.05 -0.55) (xy 0.5 -0.55) (xy 0.5 0.55) (xy -0.5 0.55)
+					)
+					(width 0)
+					(fill yes)
+				)
+			)
+		)
+		(pad "46" smd rect
+			(at -1.9 -0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "47" smd rect
+			(at -1.9 0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "48" smd rect
+			(at -1.9 1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "49" smd rect
+			(at -0.7 -1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "50" smd rect
+			(at -0.7 -0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "51" smd rect
+			(at -0.7 0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "52" smd rect
+			(at -0.7 1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "53" smd rect
+			(at 0.7 -1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "54" smd rect
+			(at 0.7 -0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "55" smd rect
+			(at 0.7 0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "56" smd rect
+			(at 0.7 1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "57" smd rect
+			(at 1.9 -1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "58" smd rect
+			(at 1.9 -0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "59" smd rect
+			(at 1.9 0.65)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+		(pad "60" smd rect
+			(at 1.9 1.95)
+			(size 1.0 1.1)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+		)
+	(model "${KIPRJMOD}/PartsLib/3D/MYMGC0R88RFLF2RV.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

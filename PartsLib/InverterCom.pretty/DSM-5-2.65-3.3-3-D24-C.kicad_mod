@@ -1,0 +1,276 @@
+	(footprint "DSM-5-2.65-3.3-3-D24-C"
+		(version 20260206)
+		(generator "gen_dsm.py")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions DSM-5/2.65-3.3/3-D24-C, DSM (15 W) series dual output (5 V/3.3 V) isolated DC-DC converter, 18-36 V in, SMT Case C18A 50.8x25.4x11.43 mm, 9 gull-wing leads 2.79x2.54 mm, 4.06x3.30 mm pads on 54.864 mm rows, pinout P36")
+		(tags "DC-DC converter isolated SMD power module dual output")
+		(property "Reference" "PS**"
+			(at 0 -16.5 0)
+			(layer "F.SilkS")
+			(uuid "0460e38d-a350-4c43-a915-3e988c05f276")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "DSM-5-2.65-3.3-3-D24-C"
+			(at 0 16.5 0)
+			(layer "F.Fab")
+			(uuid "76c11e3b-b85f-4a02-aa30-e8c587712df1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/DSM15W_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4f7065a-1a5e-4a3c-ad49-415b35fe7511")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions DSM-5/2.65-3.3/3-D24-C, DSM (15 W) series dual output (5 V/3.3 V) isolated DC-DC converter, 18-36 V in, SMT Case C18A 50.8x25.4x11.43 mm, 9 gull-wing leads 2.79x2.54 mm, 4.06x3.30 mm pads on 54.864 mm rows, pinout P36"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b66b711-67c5-496a-b964-c0d7507f0511")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25793a19-80e7-4cd7-89f3-db52e069d299")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "DSM-5/2.65-3.3/3-D24-C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3edd2156-7418-4958-86f2-f321474c1322")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -25.4 12.809999999999999)
+			(end 25.4 12.809999999999999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9f4e4e4f-7a93-4486-9cbb-7f43dea8d7d7")
+		)
+		(fp_line
+			(start -25.4 -12.809999999999999)
+			(end 25.4 -12.809999999999999)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "978a0773-cc59-4754-8eef-74316911111a")
+		)
+		(fp_circle
+			(center -27.432 15.2)
+			(end -27.182 15.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "bc000c2d-b73e-48ba-9ea4-e0d55d3c430c")
+		)
+		(fp_line
+			(start -25.4 -12.7)
+			(end 25.4 -12.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1010e520-0ca4-4a0b-904b-324b36d3e250")
+		)
+		(fp_line
+			(start 25.4 -12.7)
+			(end 25.4 12.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "282e4dc4-2ba9-4ec7-a649-1438de3a1001")
+		)
+		(fp_line
+			(start 25.4 12.7)
+			(end -22.86 12.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0de10b57-9dd2-4534-a862-7d59e60a87e7")
+		)
+		(fp_line
+			(start -22.86 12.7)
+			(end -25.4 10.16)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "493140d2-15bb-4bee-ab7b-4b726c4adeab")
+		)
+		(fp_line
+			(start -25.4 10.16)
+			(end -25.4 -12.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a187e901-80bd-4d20-bb10-071e702edeb1")
+		)
+		(fp_line
+			(start -29.712 -12.95)
+			(end 29.712 -12.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "085e67f8-42a3-4d70-be7c-9d7b07f857db")
+		)
+		(fp_line
+			(start 29.712 -12.95)
+			(end 29.712 12.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a2a9d62a-ee9d-4af9-8a18-1f7300578139")
+		)
+		(fp_line
+			(start 29.712 12.95)
+			(end -29.712 12.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f8443196-011a-4c9a-b40e-0e0b0999a5f6")
+		)
+		(fp_line
+			(start -29.712 12.95)
+			(end -29.712 -12.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d35e9aac-0f8b-463a-af70-b2c39d93214d")
+		)
+		(pad "1" smd rect
+			(at -27.432 10.16)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "6e5f66cf-cd4c-4912-8d8d-8d6159aa35c9")
+		)
+		(pad "2" smd rect
+			(at -27.432 2.54)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "d2aecbdf-4050-4ca2-8adc-03671b89cd34")
+		)
+		(pad "3" smd rect
+			(at -27.432 -2.54)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "3f3ef261-a3bd-4086-b237-6b202471b206")
+		)
+		(pad "4" smd rect
+			(at -27.432 -10.16)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "a362e55f-f023-4c71-b10b-6dc33707a10c")
+		)
+		(pad "5" smd rect
+			(at 27.432 10.16)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "13e08d15-80ac-4aca-b284-35b0d44f1a63")
+		)
+		(pad "6" smd rect
+			(at 27.432 5.08)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "60d2ad9d-c06c-49c1-84f5-f311eca8470b")
+		)
+		(pad "7" smd rect
+			(at 27.432 0.0)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "274c4241-145a-465c-9962-70f29ec453d7")
+		)
+		(pad "8" smd rect
+			(at 27.432 -5.08)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "efc46605-92b6-4015-8439-ba221566794b")
+		)
+		(pad "9" smd rect
+			(at 27.432 -10.16)
+			(size 4.06 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "7a84ae52-8bbf-49a6-a47f-2a062ff48e60")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/DSM-5-2.65-3.3-3-D24-C.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(embedded_fonts no)
+	)

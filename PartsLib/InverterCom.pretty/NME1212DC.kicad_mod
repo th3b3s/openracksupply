@@ -1,0 +1,282 @@
+(footprint "NME1212DC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata Power Solutions NME1212DC, NME series isolated 1W single output DC-DC converter, 8-pin DIP outline, 4 leads (Murata DC package, 11.6 x 9.9 x 6.9 mm), land pattern: 4 x dia 1.00-1.15mm holes (1.1mm drill), 2.54mm pitch")
+	(tags "Murata NME DC-DC converter isolated DIP")
+	(property "Reference" "PS**"
+		(at 3.81 -2.84 0)
+		(layer "F.SilkS")
+		(uuid "a3a6f45e-8090-4476-8a3f-3909339192b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NME1212DC"
+		(at 3.81 10.46 0)
+		(layer "F.Fab")
+		(uuid "b46a5e98-dd43-4940-abd3-5ad12133ef01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NME_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68adfbe1-ebaa-4768-8a5c-b473fe948073")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata Power Solutions NME1212DC, NME series isolated 1W single output DC-DC converter, 8-pin DIP outline, 4 leads (Murata DC package, 11.6 x 9.9 x 6.9 mm), land pattern: 4 x dia 1.00-1.15mm holes (1.1mm drill), 2.54mm pitch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5de4f669-15c0-46b1-b08a-256282bd2bc1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f647187-1c0b-49a7-9d57-c58d6d4d829e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NME1212DC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b44cce5-d86a-418a-9eb4-fd16ff83eba9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.19 8.96)
+		(end -2.19 -0.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ad976de-9735-40bf-a5b4-a65db4188d25")
+	)
+	(fp_line
+		(start -2.19 -0.34)
+		(end -1.19 -1.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "46489305-7870-49a2-a2b0-0164447262af")
+	)
+	(fp_line
+		(start -1.19 -1.34)
+		(end 9.81 -1.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a4e532ed-0513-4214-85e5-318490425f96")
+	)
+	(fp_line
+		(start 9.81 -1.34)
+		(end 9.81 8.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04a88f93-8035-43df-ba69-faa00c4c319f")
+	)
+	(fp_line
+		(start 9.81 8.96)
+		(end -2.19 8.96)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b1c71eb-3f43-43e7-9378-d99f0e327b21")
+	)
+	(fp_line
+		(start -1.99 8.76)
+		(end -1.99 -0.14)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3bcac2f6-9c3b-4020-adb2-93735aeabb41")
+	)
+	(fp_line
+		(start -1.99 -0.14)
+		(end -0.99 -1.14)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "85594ffa-8f29-4ada-97e0-f6379cb61bf7")
+	)
+	(fp_line
+		(start -0.99 -1.14)
+		(end 9.61 -1.14)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "811cc66d-bd11-4bf6-8db0-f43cfde1cb57")
+	)
+	(fp_line
+		(start 9.61 -1.14)
+		(end 9.61 8.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd21bf85-6e16-4015-977b-adc9169bf414")
+	)
+	(fp_line
+		(start 9.61 8.76)
+		(end -1.99 8.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9a56da12-35f5-4aac-9264-24715104eb56")
+	)
+	(fp_line
+		(start -2.24 9.01)
+		(end -2.24 -1.39)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2bbddad8-7bbe-424c-a030-dc42700a4d63")
+	)
+	(fp_line
+		(start -2.24 -1.39)
+		(end 9.86 -1.39)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f7663e40-b51d-4ec4-b27e-312897ecddc9")
+	)
+	(fp_line
+		(start 9.86 -1.39)
+		(end 9.86 9.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2dfb6b1a-1efd-4309-9048-385d907b45e4")
+	)
+	(fp_line
+		(start 9.86 9.01)
+		(end -2.24 9.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d4f6d396-3d73-4f07-a415-7b7453d1b00a")
+	)
+	(fp_circle
+		(center -1.75 -1.95)
+		(end -1.65 -1.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "aee6ad11-d003-4501-bc7e-926f615f4cea")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.81 3.81 0)
+		(layer "F.Fab")
+		(uuid "01d5823f-956a-4e61-a1aa-5749954dab5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2f08947e-e7e3-4199-b811-bc69aa6e1339")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7b25c049-6a82-4727-b22e-7c06c11fe57d")
+	)
+	(pad "5" thru_hole circle
+		(at 7.62 7.62)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1daea63f-492b-4ba9-abff-cd755e02098b")
+	)
+	(pad "7" thru_hole circle
+		(at 2.54 7.62)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "30efa738-9c12-467f-9d48-098271d46b05")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PartsLib/3D/NME1212DC.stp"
+		(offset
+			(xyz 0 0 -4.1)
+		)
+		(scale
+			(xyz 1 1 -1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

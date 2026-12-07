@@ -1,0 +1,316 @@
+	(footprint "DAQ0150V2NBC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions DAQ0150V2NBC, DAQ series isolated 600W quarter-brick DC-DC converter, 36-75Vin 12Vout 50A, DOSA through-hole 8-pin land pattern, holes 1.40mm x6 / 1.91mm x2, pin rows 50.8mm apart, 58.4x36.8x13.21mm with baseplate")
+		(tags "DC-DC converter isolated quarter brick THT power module")
+		(property "Reference" "PS**"
+			(at 0 -20.3 0)
+			(layer "F.SilkS")
+			(uuid "03573ce0-5a57-4dfa-a178-cb78252cd7e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "DAQ0150V2NBC"
+			(at 0 20.3 0)
+			(layer "F.Fab")
+			(uuid "ad4df36a-d133-4bdd-8f3a-5a5d1bbbdbcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/DSQ_DAQ_DCQ_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6cb1cfc-7edc-49d5-b901-089712b61aad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions DAQ0150V2NBC, DAQ series isolated 600W quarter-brick DC-DC converter, 36-75Vin 12Vout 50A, DOSA through-hole 8-pin land pattern, holes 1.40mm x6 / 1.91mm x2, pin rows 50.8mm apart, 58.4x36.8x13.21mm with baseplate"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ca0bbdb-c66f-4702-b4d6-896e07aaa69c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10bf1ca9-7a6e-498b-87d9-2c8f3305a8bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "DAQ0150V2NBC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a12494a7-600f-46c1-bf95-4ac35eff735e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -29.2 -18.4)
+			(end 29.2 -18.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0120b989-4423-44d1-83c6-1578cd1273eb")
+		)
+		(fp_line
+			(start 29.2 -18.4)
+			(end 29.2 18.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "df493b93-2cbf-4d8a-8a13-7ceca6215a0f")
+		)
+		(fp_line
+			(start 29.2 18.4)
+			(end -29.2 18.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0e7e5c01-75cc-40ab-ad8a-3413ca7213e7")
+		)
+		(fp_line
+			(start -29.2 18.4)
+			(end -29.2 -18.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2e59a9bc-396e-4052-bbd4-11d2f947a063")
+		)
+		(fp_line
+			(start -28.6 -11.6)
+			(end -26.6 -11.6)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1cd9360f-0062-435b-8688-a0214dc99598")
+		)
+		(fp_line
+			(start -26.6 -11.6)
+			(end -27.6 -9.6)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f44682d9-14c4-44fd-94f6-b760a5b7d1b1")
+		)
+		(fp_line
+			(start -27.6 -9.6)
+			(end -28.6 -11.6)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5bcb9004-e49e-46ac-b097-f6f426ed5ca2")
+		)
+		(fp_line
+			(start -26.2 -18.4)
+			(end 29.2 -18.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c7496d3a-99f9-44e6-ba27-c799531ecaa3")
+		)
+		(fp_line
+			(start 29.2 -18.4)
+			(end 29.2 18.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4dc1be9b-5a57-412b-8de6-9dcacd6cf159")
+		)
+		(fp_line
+			(start 29.2 18.4)
+			(end -29.2 18.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65c3ce31-d68d-474f-a41c-dbc097c11cb6")
+		)
+		(fp_line
+			(start -29.2 18.4)
+			(end -29.2 -15.399999999999999)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "191f2ba1-9709-4f7d-9fc1-695d52316b3a")
+		)
+		(fp_line
+			(start -29.2 -15.399999999999999)
+			(end -26.2 -18.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b28b060d-53cc-45e7-a85d-f614d3a4f285")
+		)
+		(fp_line
+			(start -29.6 -18.8)
+			(end 29.6 -18.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d256870d-2886-401c-b69c-7f974224485b")
+		)
+		(fp_line
+			(start 29.6 -18.8)
+			(end 29.6 18.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6ea0890b-73ba-4df4-a40a-cac08a64d65b")
+		)
+		(fp_line
+			(start 29.6 18.8)
+			(end -29.6 18.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c576dd72-3d28-4080-b08a-05137e3efecf")
+		)
+		(fp_line
+			(start -29.6 18.8)
+			(end -29.6 -18.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "63ce7dc2-eb4c-4109-bc89-cfc7e9a166c3")
+		)
+		(pad "1" thru_hole rect
+			(at -25.4 -7.62)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "53bb9005-7435-4a55-b168-156375c1fc39")
+		)
+		(pad "2" thru_hole circle
+			(at -25.4 0.0)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "c8717956-7298-40ce-85d8-d4d44c5cb918")
+		)
+		(pad "3" thru_hole circle
+			(at -25.4 7.62)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "84150ed2-b083-4379-a196-2ae376430c4a")
+		)
+		(pad "4" thru_hole circle
+			(at 25.4 7.62)
+			(size 3.2 3.2)
+			(drill 1.91)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "51d4f700-eab3-461d-9736-e7d87e9ed249")
+		)
+		(pad "5" thru_hole circle
+			(at 25.4 3.81)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "6c00a363-563a-4608-891a-336a348b4cd0")
+		)
+		(pad "6" thru_hole circle
+			(at 25.4 0.0)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "06408062-e3f5-4cb5-a31d-227dd43dee67")
+		)
+		(pad "7" thru_hole circle
+			(at 25.4 -3.81)
+			(size 2.4 2.4)
+			(drill 1.4)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "e277cb66-d240-497d-ba74-482e1e9fdab8")
+		)
+		(pad "8" thru_hole circle
+			(at 25.4 -7.62)
+			(size 3.2 3.2)
+			(drill 1.91)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "2e527e7b-ec3e-47fd-816f-856e9b3d47ea")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/DAQ0150V2NBC.stp"
+			(offset
+				(xyz -27.26 26.78 50.23)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 180 0 0)
+			)
+		)
+	)

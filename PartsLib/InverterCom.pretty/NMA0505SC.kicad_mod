@@ -1,0 +1,228 @@
+(footprint "NMA0505SC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata NMA 1 W isolated unregulated dual-output DC-DC converter, 5 V input (4.5-5.5 V), ±5 V ±100 mA, 1000 VDC isolation, 69 % typ efficiency, SIP-7 THT (5 leads), -40 to +85 C")
+	(tags "Murata NMA DC-DC converter isolated SIP THT")
+	(property "Reference" "PS**"
+		(at 0 6.2 0)
+		(layer "F.SilkS")
+		(uuid "1d190580-d711-401c-b290-d6b19d069ffb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NMA0505SC"
+		(at 0 -2.7 0)
+		(layer "F.Fab")
+		(uuid "5bf1b5f0-0625-4260-8591-4f3649859285")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NMA_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "24c6f7a5-f9f3-424d-bcdd-206d11325a07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata NMA 1 W isolated unregulated dual-output DC-DC converter, 5 V input (4.5-5.5 V), ±5 V ±100 mA, 1000 VDC isolation, 69 % typ efficiency, SIP-7 THT (5 leads), -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c59eeb3b-522a-42d4-88cf-1923851d84e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ff14897-27e8-4e2d-aaf0-df7a783e08b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NMA0505SC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "621a286d-668d-46eb-ba83-c2ee1ad44609")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "NMA"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6ebb39d-201c-4832-8066-faf219f4f305")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SIP-7 (SC, 5 leads), 19.5 x 6.0 x 10.0 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b22ed3f8-20dc-46fb-9f96-660d944ee8b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+				(xy -8.38 -0.25)
+				(xy -7.380000000000001 -1.25)
+				(xy 11.12 -1.25)
+				(xy 11.12 4.75)
+				(xy -8.38 4.75)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "6fb89e8c-2b69-4625-a800-a5e3ccf3ecb2")
+	)
+	(fp_line
+		(start -8.49 -1.36)
+		(end 11.229999999999999 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "de6f2c10-113b-4f2a-b97c-d96ff82ce2f8")
+	)
+	(fp_line
+		(start 11.229999999999999 -1.36)
+		(end 11.229999999999999 4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5520e473-f1da-43d9-a2c5-9b13fd73bc54")
+	)
+	(fp_line
+		(start 11.229999999999999 4.86)
+		(end -8.49 4.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7686f6c-732c-4631-8aae-fb89f3708ffb")
+	)
+	(fp_line
+		(start -8.49 4.86)
+		(end -8.49 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "247b3204-dca8-4928-8ac6-6fa403a73149")
+	)
+	(fp_circle
+		(center -7.95 -0.85)
+		(end -7.7 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "586d519f-aad7-400b-a65b-921db08d6768")
+	)
+	(fp_rect
+		(start -8.63 -1.5)
+		(end 11.37 5.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "5457c3f5-ac2d-452e-8c29-9929b858ae8a")
+	)
+	(pad "1" thru_hole rect
+		(at -6.35 0.0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d6270fd2-0d56-48dd-84ff-6eca56aa3465")
+	)
+	(pad "2" thru_hole circle
+		(at -3.81 0.0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "552f9071-81b1-41e5-82f6-db69eda612bc")
+	)
+	(pad "4" thru_hole circle
+		(at 1.27 0.0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2221920e-de5c-4a1d-9ddb-b7f12d32fde0")
+	)
+	(pad "5" thru_hole circle
+		(at 3.81 0.0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3f66e16b-b1fa-4639-8cf8-6d610925ae3e")
+	)
+	(pad "6" thru_hole circle
+		(at 6.35 0.0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9a6e0f5c-641b-40e3-97e8-d78e4eb1fb02")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NMA0505SC.step"
+		(offset
+			(xyz -6.35 0 -3.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

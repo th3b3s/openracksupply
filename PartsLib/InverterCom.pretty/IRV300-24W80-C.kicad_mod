@@ -1,0 +1,397 @@
+(footprint "IRV300-24W80-C"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Murata IRV300 series chassis-mount converter (IRV300-24W80-C): mechanical footprint, case 184.6 x 116.0 x 39.7 mm, 4x O5.5 mm mounting holes at 174.6 x 100.0 mm. No PCB land pattern - electrical connection via wire connectors on the -X face: J1 output Weidmuller 1048500000 (mate 1060550000), J2 input Weidmuller 1048390000 (mate 1060580000), J3 control WAGO 713-1426/037-000 (mate 713-1106/037-000); mating kit IRV300-MCK. Datasheet WDC_IRV300 Series.B01 pp.19-21.")
+	(tags "power dcdc isolated chassis-mount railway")
+	(property "Reference" "PS**"
+		(at 0 60.540 0)
+		(layer "F.SilkS")
+		(uuid "45a5c738-694e-4180-bd60-bd92ce0c8cc6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "IRV300-24W80-C"
+		(at 0 -60.540 0)
+		(layer "F.Fab")
+		(uuid "65de69d0-c920-46cc-bb5d-61c2dc3488ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/IRV300_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "297b7837-801f-49fc-b4b4-9f3289b75d86")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Chassis-mount isolated DC-DC converter 24 V 12.5 A 300 W"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d38a631b-7db4-4f32-be39-c01b3fad9ef8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(pad "" np_thru_hole circle
+		(at -87.300 -50.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "72ee04cd-fde2-4e95-921c-5c5943774f7b")
+	)
+	(pad "" np_thru_hole circle
+		(at -87.300 50.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "04205432-9b71-4fe1-91e2-351043b0ef9d")
+	)
+	(pad "" np_thru_hole circle
+		(at 87.300 -50.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "4a13e78a-8933-48d1-ae30-a0500af92ad3")
+	)
+	(pad "" np_thru_hole circle
+		(at 87.300 50.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "cb3bc83b-a1b1-486c-96cf-32421898f7cf")
+	)
+	(fp_rect
+		(start -92.300 -58.000)
+		(end 92.300 58.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "db9e59af-bdf7-42e2-bdfb-4f7fdea9af73")
+	)
+	(fp_rect
+		(start -87.300 -53.000)
+		(end 87.300 53.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "357f0e7d-8f08-455d-8ad8-22c49ca74545")
+	)
+	(fp_rect
+		(start -92.300 35.500)
+		(end -82.300 44.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "e8729a99-ce33-4876-98cd-4a0afc73156d")
+	)
+	(fp_text user "J1 OUT"
+		(at -78.300 40.000 90)
+		(layer "F.Fab")
+		(uuid "c7af6c9e-71c2-4dfe-b384-3162bdd14904")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -92.300 -3.500)
+		(end -82.300 13.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "d74fdc7c-b987-4803-b08c-ed4adc2c10af")
+	)
+	(fp_text user "J3 CTRL"
+		(at -78.300 5.000 90)
+		(layer "F.Fab")
+		(uuid "e275a18e-db11-4135-8369-43b83e03edee")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -92.300 -38.750)
+		(end -82.300 -27.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "ce68a8bb-dffa-490b-acd4-1dc37ee86b1f")
+	)
+	(fp_text user "J2 IN"
+		(at -78.300 -33.000 90)
+		(layer "F.Fab")
+		(uuid "f7baa03f-846a-4610-b774-42c4986a7a4f")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "CONN. FACE"
+		(at -78.300 52.000 90)
+		(layer "F.Fab")
+		(uuid "af359254-b787-487f-addc-e534be9fe299")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center -88.300 52.000)
+		(end -86.800 52.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "6cf47a4d-fb97-4d16-9f59-df870157c119")
+	)
+	(fp_text user "POWER OK"
+		(at -84.300 52.000 90)
+		(layer "F.Fab")
+		(uuid "782c5825-4dc5-4558-87ae-b80f6ad39c20")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "IRV300 24V 12.5A"
+		(at 0.000 18.000 0)
+		(layer "F.Fab")
+		(uuid "fd90e4bb-bd08-481b-a0ac-4cebbb72635d")
+		(effects
+			(font
+				(size 2.0 2.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "MECH. FOOTPRINT - MOUNTING HOLES ONLY"
+		(at 0.000 -16.000 0)
+		(layer "F.Fab")
+		(uuid "caeffeb0-813b-4177-a9de-c589f6d6ae92")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "ELECTRICAL VIA J1/J2/J3 WIRE CONNECTORS"
+		(at 0.000 -22.000 0)
+		(layer "F.Fab")
+		(uuid "63c8d8b3-2a1f-4724-a7d2-a00b86f3d01a")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -86.300 58.000)
+		(end 92.300 58.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e4aa38a-86fc-42e8-b2df-7f7313c556e5")
+	)
+	(fp_line
+		(start 92.300 58.000)
+		(end 92.300 -58.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c3d932b-8844-4ec8-adb4-961006e3cee1")
+	)
+	(fp_line
+		(start 92.300 -58.000)
+		(end -92.300 -58.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e5c93bc-aa49-4381-810e-a030a6b54d05")
+	)
+	(fp_line
+		(start -92.300 -58.000)
+		(end -92.300 52.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18785248-18cb-4032-9749-b90db0290aeb")
+	)
+	(fp_line
+		(start -86.300 58.000)
+		(end -92.300 52.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da270253-8bbf-4b2a-a952-1c77c21e06ed")
+	)
+	(fp_circle
+		(center -87.300 -50.000)
+		(end -84.050 -50.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "001f4525-1333-4a8c-8c4a-31bff24612ad")
+	)
+	(fp_circle
+		(center -87.300 50.000)
+		(end -84.050 50.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "4faaf35f-845e-4873-bf98-fb158bebf22a")
+	)
+	(fp_circle
+		(center 87.300 -50.000)
+		(end 90.550 -50.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "d8cfa0f4-293e-40e9-b039-fbed505f991c")
+	)
+	(fp_circle
+		(center 87.300 50.000)
+		(end 90.550 50.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "5e5aaa52-4e12-4655-aa84-72168316f528")
+	)
+	(fp_text user "J1"
+		(at -88.300 40.000 90)
+		(layer "F.SilkS")
+		(uuid "8f46ea09-07f6-4237-b216-8db41913fa25")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "J3"
+		(at -88.300 5.000 90)
+		(layer "F.SilkS")
+		(uuid "3ae90356-a7da-445b-ba47-e8c7bcdb22bc")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "J2"
+		(at -88.300 -33.000 90)
+		(layer "F.SilkS")
+		(uuid "a3b274f1-d2aa-406b-a19c-acf43ceea5da")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "CONNECTORS"
+		(at -88.300 -48.000 90)
+		(layer "F.SilkS")
+		(uuid "2e758829-0904-4ba9-88f1-586dabb84580")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -92.550 -58.250)
+		(end 92.550 58.250)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "f8c56404-007f-444d-a8c4-3470b874db94")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/IRV300-24W80-C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

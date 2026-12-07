@@ -1,0 +1,269 @@
+(footprint "MGJ6D122005LMC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MGJ6 series 6 W isolated dual-output gate-drive DC-DC converter, 9-18 VDC (12 V nominal), +20/-5 V at 240/240 mA (4.8 W + 1.2 W), 5.7 kVDC isolation, SMD-7 (LMC) package, 79% typ (76% min), -40 to +105 C (derating above 80 C); datasheet recommended footprint")
+	(tags "Murata MGJ6 DC-DC converter isolated gate drive LMC")
+	(property "Reference" "PS**"
+		(at 18.415 -3.325 0)
+		(layer "F.SilkS")
+		(uuid "96f70bb7-5870-4378-b20a-70a668d9c0c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MGJ6D122005LMC"
+		(at 18.415 28.085 0)
+		(layer "F.Fab")
+		(uuid "139bdb27-fe6f-42e3-bdf6-264214e5f5a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedGateDrivePower/KDC_MGJ6LP_PDF_ISOLATEDGATEDRIVEPOWER"
+		(at 18.415 12.380 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2811561b-e590-420b-b7ea-413382b3ea67")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Murata MGJ6 series 6 W isolated dual-output gate-drive DC-DC converter, 9-18 VDC (12 V nominal), +20/-5 V at 240/240 mA (4.8 W + 1.2 W), 5.7 kVDC isolation, SMD-7 (LMC) package, 79% typ (76% min), -40 to +105 C (derating above 80 C); datasheet recommended footprint"
+		(at 18.415 12.380 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1e0357b-eae8-4a0c-9798-9d9df06810b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+(fp_line
+	(start -1.575 -1.525)
+	(end 38.405 -1.525)
+	(stroke
+		(width 0.1)
+		(type solid)
+	)
+	(layer "F.Fab")
+	(uuid "ba034396-38d1-4f35-883d-14361c7a2122")
+)
+(fp_line
+	(start 38.405 -1.525)
+	(end 38.405 26.285)
+	(stroke
+		(width 0.1)
+		(type solid)
+	)
+	(layer "F.Fab")
+	(uuid "fc4ae4f8-0e5f-451e-8ad2-e915e70cf5af")
+)
+(fp_line
+	(start 38.405 26.285)
+	(end -0.575 26.285)
+	(stroke
+		(width 0.1)
+		(type solid)
+	)
+	(layer "F.Fab")
+	(uuid "2b3f4f3a-8a1f-4798-b356-5c8f3f969fbb")
+)
+(fp_line
+	(start -0.575 26.285)
+	(end -1.575 25.285)
+	(stroke
+		(width 0.1)
+		(type solid)
+	)
+	(layer "F.Fab")
+	(uuid "c31df9cc-221b-4f1b-ad63-58a05143e722")
+)
+(fp_line
+	(start -1.575 25.285)
+	(end -1.575 -1.525)
+	(stroke
+		(width 0.1)
+		(type solid)
+	)
+	(layer "F.Fab")
+	(uuid "a85b994d-3958-4536-a88b-498da05d0d0b")
+)
+(fp_line
+	(start -1.775 -1.725)
+	(end 38.605 -1.725)
+	(stroke
+		(width 0.12)
+		(type solid)
+	)
+	(layer "F.SilkS")
+	(uuid "187409b5-dfad-4f9f-b32a-5f42ab9e42e9")
+)
+(fp_line
+	(start 38.605 -1.725)
+	(end 38.605 26.485)
+	(stroke
+		(width 0.12)
+		(type solid)
+	)
+	(layer "F.SilkS")
+	(uuid "8b4981ba-e532-4b8a-962a-b8b30571bb7c")
+)
+(fp_line
+	(start 38.605 26.485)
+	(end -0.375 26.485)
+	(stroke
+		(width 0.12)
+		(type solid)
+	)
+	(layer "F.SilkS")
+	(uuid "fbc3e5af-8339-4615-a8a9-596026dc499c")
+)
+(fp_line
+	(start -0.375 26.485)
+	(end -1.775 25.085)
+	(stroke
+		(width 0.12)
+		(type solid)
+	)
+	(layer "F.SilkS")
+	(uuid "440c3f1a-8f24-4a1b-9651-a7b9530d31f6")
+)
+(fp_line
+	(start -1.775 25.085)
+	(end -1.775 -1.725)
+	(stroke
+		(width 0.12)
+		(type solid)
+	)
+	(layer "F.SilkS")
+	(uuid "3f51ad6c-306a-446d-b99e-90456d4e30ad")
+)
+	(fp_circle
+		(center -0.675 25.385)
+		(end -0.525 25.385)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "8cc5c952-4567-4fbd-be07-12211fbfe2b7")
+	)
+(fp_line
+	(start -1.825 -1.775)
+	(end 38.655 -1.775)
+	(stroke
+		(width 0.05)
+		(type solid)
+	)
+	(layer "F.CrtYd")
+	(uuid "dd91f7ca-52f6-46c5-88a2-6efb95e08315")
+)
+(fp_line
+	(start 38.655 -1.775)
+	(end 38.655 26.535)
+	(stroke
+		(width 0.05)
+		(type solid)
+	)
+	(layer "F.CrtYd")
+	(uuid "e006a9f5-498f-4839-ad77-2d887407fa73")
+)
+(fp_line
+	(start 38.655 26.535)
+	(end -1.825 26.535)
+	(stroke
+		(width 0.05)
+		(type solid)
+	)
+	(layer "F.CrtYd")
+	(uuid "e85be81f-70b9-4dd9-8996-5eab762cb832")
+)
+(fp_line
+	(start -1.825 26.535)
+	(end -1.825 -1.775)
+	(stroke
+		(width 0.05)
+		(type solid)
+	)
+	(layer "F.CrtYd")
+	(uuid "a33dc854-52c4-4962-b3ea-6e82d52ec86a")
+)
+	(fp_text user "%R"
+		(at 18.415 12.380 0)
+		(layer "F.Fab")
+		(uuid "0a9770d4-5e56-4b7f-8b53-5ca2e8a010bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.000 24.760)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "efae31e3-88bc-40a2-92dd-fff5faa274b3")
+	)
+	(pad "2" smd rect
+		(at 36.830 24.760)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8806c616-3155-4fef-9a51-675499147cc6")
+	)
+	(pad "3" smd rect
+		(at 36.830 16.510)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5f1cf3a5-d6e4-4dc8-94d4-eed6c68b0f13")
+	)
+	(pad "4" smd rect
+		(at 36.830 8.250)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5122ef40-a5b7-4534-bd51-b11f1adabd60")
+	)
+	(pad "5" smd rect
+		(at 36.830 0.000)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ea59a9c2-d823-45c6-a010-93cf80639b51")
+	)
+	(pad "6" smd rect
+		(at 0.000 0.000)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "905f15bb-2ed9-438a-a43d-764c874d8f6b")
+	)
+	(pad "7" smd rect
+		(at 0.000 20.950)
+		(size 3.38 2.41)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1b9c104d-e965-4168-81c6-48a570e2511b")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MGJ6D122005LMC.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

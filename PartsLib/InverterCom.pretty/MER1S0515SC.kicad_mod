@@ -1,0 +1,193 @@
+(footprint "MER1S0515SC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MER1 1W isolated DC-DC converter, SC package (4-lead SIP, pins 1/2/4/6 on 2.54mm grid, body 19.65x6.15x10.15mm max), recommended land pattern 4x dia 1.00-1.15mm holes, pin span 12.70mm, pin row 1.25mm from body edge")
+	(tags "Murata MER1 DC-DC converter SIP 1W isolated")
+	(property "Reference" "PS**"
+		(at 6.35 -2.85 0)
+		(layer "F.SilkS")
+		(uuid "4fbd99ef-9124-44dd-86ce-d556d8731fd3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MER1S0515SC"
+		(at 6.35 6.35 0)
+		(layer "F.Fab")
+		(uuid "fc7602ee-a315-43b7-9cda-5131a51b95e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_MER1_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5aea7748-d7dc-4a3b-93cb-9ff37ba24f2d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata MER1 1W isolated DC-DC converter, SC package (4-lead SIP, pins 1/2/4/6 on 2.54mm grid, body 19.65x6.15x10.15mm max), recommended land pattern 4x dia 1.00-1.15mm holes, pin span 12.70mm, pin row 1.25mm from body edge"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f609c4e0-c92b-4de5-9ba5-1c496a06d290")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.13 -1.5)
+		(end 17.87 5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "f60e6649-1a07-4030-9069-190fdf4363be")
+	)
+	(fp_line
+		(start -0.68 -1.25)
+		(end 17.62 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3bec6cbd-10aa-40b2-95d4-eff05343af7b")
+	)
+	(fp_line
+		(start 17.62 -1.25)
+		(end 17.62 4.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8faf8028-4898-4fde-b1bf-e9bfd8479c60")
+	)
+	(fp_line
+		(start 17.62 4.75)
+		(end -1.88 4.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d45c9790-d65b-4474-837b-50377432a6f9")
+	)
+	(fp_line
+		(start -1.88 4.75)
+		(end -1.88 -0.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6837d8c-c199-4976-bfd7-b04a685fe26a")
+	)
+	(fp_line
+		(start -1.88 -0.05)
+		(end -0.68 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "424575e4-ccc6-4896-82fd-db91e86e1170")
+	)
+	(fp_rect
+		(start -2.08 -1.45)
+		(end 17.82 4.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "fd7135f3-0d66-4aef-9fe0-7e75b72b6388")
+	)
+	(fp_circle
+		(center -2.48 -1.85)
+		(end -2.23 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "832692af-85a0-484a-a03a-d44cf32c0753")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4a36350b-f3c2-4f10-8a7b-b928cb12e827")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e8fe8e8-166e-46f9-8563-e0acc5087c7f")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7e3d5370-12e4-44f3-a23f-de04de66454b")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "64c3ce1e-4f8c-4db7-a9cb-abd907ae46cc")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MER1S0515SC.step"
+		(offset
+			(xyz 0 0 -3.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 6.35 0 0)
+		(layer "F.Fab")
+		(uuid "3d48034e-88be-475b-b7e6-95f14d35c4c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+)

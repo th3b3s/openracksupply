@@ -1,0 +1,305 @@
+	(footprint "MTC2S0505MC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Isolated 2 W single-output DC-DC converter, 5 V input (4.5-9 V), 5 V 400 mA output, 3 kVAC isolation, regulated +/-10 % trim, remote on/off, SMD 14.22x14.99x11.25 mm, pins 1 +Vin, 2 -Vout, 3 Trim, 4 +Vout, 5 Ctrl, 6 -Vin")
+		(tags "DC-DC converter isolated Murata MTC2 SMD 2W")
+		(attr smd)
+		(property "Reference" "PS**"
+			(at 0 -8.2 0)
+			(layer "F.SilkS")
+			(uuid "3f9f6436-e0e5-4ce2-9d25-03eb10da3919")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MTC2S0505MC"
+			(at 0 8.2 0)
+			(layer "F.Fab")
+			(uuid "081b4c3c-a186-4a05-a900-50ce05349f02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_MTC2_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8367e7d2-3b34-4d11-a8bc-8524d0f7ca85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Isolated 2 W single-output DC-DC converter, 5 V input (4.5-9 V), 5 V 400 mA output, 3 kVAC isolation, regulated +/-10 % trim, remote on/off, SMD 14.22x14.99x11.25 mm, pins 1 +Vin, 2 -Vout, 3 Trim, 4 +Vout, 5 Ctrl, 6 -Vin"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7555af95-3352-4fcb-9dd0-fc6bfc435b04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61e5ae80-00cf-4fef-a22a-16c69cd3d15e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MTC2S0505MC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83625bb3-2811-4489-bfab-46bc462a19ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Series" "MTC2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1587b66-c0be-40c5-9f9a-7c3044ff299e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "SMD, 14.22x14.99x11.25 mm (MTC2S MC)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "949948fe-c2f8-4936-a145-5736e6ddecfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Input Voltage" "4.5-9 V (5 V nom.)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ddccbae-ec52-43bb-969e-2d5307d0ca73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Voltage" "5 V"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bcaee14-42b5-42a3-8449-f583bc2159b4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Current" "400 mA"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "209c6038-c4e1-4650-8c42-84c9d4fa949c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Power" "2 W"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cc59ce0-9aef-497e-ad8c-5a6e28f9d35f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_poly
+			(pts
+					(xy -6.295 7.11)
+					(xy 7.495 7.11)
+					(xy 7.495 -7.11)
+					(xy -7.495 -7.11)
+					(xy -7.495 5.91)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill none)
+			(layer "F.Fab")
+			(uuid "554b159f-52ad-442d-be55-26b29fbb028c")
+		)
+		(fp_line
+			(start -7.605 -7.22)
+			(end 7.605 -7.22)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a394ddc7-2b32-421f-8e99-f3f081f02095")
+		)
+		(fp_line
+			(start 7.605 -7.22)
+			(end 7.605 7.22)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "da35a85c-53ed-4ce8-adfc-4d69f7f27fe9")
+		)
+		(fp_line
+			(start 7.605 7.22)
+			(end -7.605 7.22)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dd5508f7-17d3-470a-aaa5-44150e6d4da9")
+		)
+		(fp_line
+			(start -7.605 7.22)
+			(end -7.605 -7.22)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4b668e81-f1ac-439d-8f1e-f3adc5ae32be")
+		)
+		(fp_circle
+			(center -4.8 6.4)
+			(end -4.55 6.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "4d3db446-a474-4c3f-86de-bc489c2416fe")
+		)
+		(fp_line
+			(start -7.745 -7.36)
+			(end 7.745 -7.36)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8846178e-8790-40c9-a3cb-22bcb0923873")
+		)
+		(fp_line
+			(start 7.745 -7.36)
+			(end 7.745 7.36)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e1aa6263-7e7d-4d80-88ad-fd313a9222bc")
+		)
+		(fp_line
+			(start 7.745 7.36)
+			(end -7.745 7.36)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5b2991e9-9f21-49db-b04a-394bb3f37f4a")
+		)
+		(fp_line
+			(start -7.745 7.36)
+			(end -7.745 -7.36)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "357819f3-99ab-4eb9-8f7f-510c1b5c6018")
+		)
+		(pad "1" smd rect
+			(at -6.355 6.22)
+			(size 1.91 1.37)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "6df48651-27a3-4c01-80cf-357007eb8ebd")
+		)
+		(pad "2" smd rect
+			(at 6.355 6.22)
+			(size 1.91 1.37)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "fadd5cf3-57f3-46d8-a572-f5beabf88069")
+		)
+		(pad "3" smd rect
+			(at 6.605 -1.4)
+			(size 1.37 1.91)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "18bc0bfc-6fe0-4527-88d6-f9894bf78cdf")
+		)
+		(pad "4" smd rect
+			(at 6.355 -6.23)
+			(size 1.91 1.37)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "3e67f3e6-075c-444d-a5e8-78b55990192b")
+		)
+		(pad "5" smd rect
+			(at -6.605 -5.97)
+			(size 1.37 1.91)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "52e53013-09c4-4e3f-9cda-15e9e0773b3f")
+		)
+		(pad "6" smd rect
+			(at -6.605 -3.69)
+			(size 1.37 1.91)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "c99a39a1-a3de-457e-b4d1-8a17a21332fb")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/MTC2S0505MC.stp"
+			(offset
+				(xyz -6.35 -6.223 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

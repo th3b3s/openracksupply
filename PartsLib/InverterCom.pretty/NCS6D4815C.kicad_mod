@@ -1,0 +1,358 @@
+	(footprint "NCS6D4815C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "DIP-24 isolated DC-DC converter, NCS6D4815C")
+		(tags "Murata NCS DC-DC converter isolated DIP-24 THT")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 11.45 0)
+		(layer "F.SilkS")
+		(uuid "8e0823fa-3e4b-47b9-877f-c399bfc9ce80")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NCS6D4815C"
+		(at 0 -11.45 0)
+		(layer "F.Fab")
+		(uuid "1a3af795-5350-46c8-84f7-47027965e2dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NCS6_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e091b486-bd7f-4d7d-bdc7-611cce054943")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "DIP-24 isolated DC-DC converter, NCS6D4815C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b093cd6-9280-41e8-adb8-e206285d47b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfeef71f-664b-45e0-8787-337414c914ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NCS6D4815C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e976806a-a400-47fd-8069-242ba7ff40d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "NCS6"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12be4cd6-df99-462a-8db0-33785d793d67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "DIP-24, 32x20x10 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05f06452-9892-4e79-9583-494d620f4957")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+				(xy -15 -10)
+				(xy 16 -10)
+				(xy 16 10)
+				(xy -16 10)
+				(xy -16 -9)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "6788d61a-5b24-43e1-b6bd-80107c4b115a")
+	)
+	(fp_line
+		(start -16.11 -10.11)
+		(end -12.53 -10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa325111-5194-470d-aeb7-97fae0046b28")
+	)
+	(fp_line
+		(start -10.33 -10.11)
+		(end -9.99 -10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2f3c0b7-8ba9-4162-a1ac-66a97e62d1fe")
+	)
+	(fp_line
+		(start -7.79 -10.11)
+		(end 5.25 -10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ecb4608-d417-4a59-bbf0-a11f75cf5d3a")
+	)
+	(fp_line
+		(start 7.45 -10.11)
+		(end 10.33 -10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0fa93a70-3fe7-4e3b-b98f-f31f460d484d")
+	)
+	(fp_line
+		(start 12.53 -10.11)
+		(end 16.11 -10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3699970-ae62-45cd-a9ce-93e1f8a83697")
+	)
+	(fp_line
+		(start -16.11 10.11)
+		(end -12.53 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f9d7628e-b031-40cb-99db-9927d8912675")
+	)
+	(fp_line
+		(start -10.33 10.11)
+		(end -9.99 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "283d687c-6c41-4348-889a-d7b5e4f88e72")
+	)
+	(fp_line
+		(start -7.79 10.11)
+		(end 5.25 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4d87cd39-d412-4983-a34c-85c73138c7e3")
+	)
+	(fp_line
+		(start 7.45 10.11)
+		(end 10.33 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ab752eef-190f-4f5b-95f7-12b4990ede8f")
+	)
+	(fp_line
+		(start 12.53 10.11)
+		(end 16.11 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "99d559c3-bbbc-4083-821f-3f236a8aab79")
+	)
+	(fp_line
+		(start -16.11 -10.11)
+		(end -16.11 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf480a9b-fef6-4377-a580-d9155884d988")
+	)
+	(fp_line
+		(start 16.11 -10.11)
+		(end 16.11 10.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "66f1e1da-0d9d-4efc-ace0-2a9afae4b8d8")
+	)
+	(fp_circle
+		(center -15.44 9.76)
+		(end -15.19 9.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "7e9612c0-5530-433b-b3f6-f99063aac729")
+	)
+	(fp_line
+		(start -16.25 -10.25)
+		(end 16.25 -10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cb793f0a-cc34-443b-8f03-26d0c78e53e4")
+	)
+	(fp_line
+		(start 16.25 -10.25)
+		(end 16.25 10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "afcab3ff-b410-4d54-a72f-41282691276c")
+	)
+	(fp_line
+		(start 16.25 10.25)
+		(end -16.25 10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f0fb06fc-6be8-4d0c-bcbe-59ff03f4f99b")
+	)
+	(fp_line
+		(start -16.25 10.25)
+		(end -16.25 -10.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3cad7242-0cfe-4b5d-b7ec-4516c74ce65e")
+	)
+	(pad "2" thru_hole rect
+		(at -11.43 7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a80739e9-eaeb-45a0-9354-1aac4338a1e5")
+	)
+	(pad "3" thru_hole circle
+		(at -8.89 7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3cce7857-c47b-4a86-b80c-e487ad5d0b70")
+	)
+	(pad "9" thru_hole circle
+		(at 6.35 7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "56d8cb0c-b350-4f15-9abd-dfa29973b202")
+	)
+	(pad "11" thru_hole circle
+		(at 11.43 7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8f8a395d-ee40-4bf0-b078-8546fedcd892")
+	)
+	(pad "14" thru_hole circle
+		(at 11.43 -7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4404cc00-81eb-4eb8-aafd-ba12dbe7d7e0")
+	)
+	(pad "16" thru_hole circle
+		(at 6.35 -7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9e46922e-d4de-417c-8d78-769380574980")
+	)
+	(pad "22" thru_hole circle
+		(at -8.89 -7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "f0b7ef7e-09fb-4f1a-b107-f92e2774e6e1")
+	)
+	(pad "23" thru_hole circle
+		(at -11.43 -7.62)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "49f3c85e-87cb-4a5b-98ed-7265cbb188dc")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NCS6D4815C.step"
+		(offset
+			(xyz -11.43 -7.62 -6.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	)

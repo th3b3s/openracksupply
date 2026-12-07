@@ -1,0 +1,332 @@
+(footprint "MYRGP300060W21RC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MYRGP series 600mA non-isolated step-down mini DC-DC converter, 9-land PicoBK land grid (8 numbered pins, plus unnumbered center dissipation pad) (2.5 x 2.0 x 1.0 mm body; land pattern 2.9 x 2.25 mm), pin 1 = Lx, 2 = VSS, 3 = VOUT, 4 = CE/MODE, 5 = VSS, 6 = VIN, 7 = L1, 8 = L2; datasheet Reference Pattern Layout (side lands 0.4 x 2.1 mm at 0.55 mm pitch, signal lands 0.35 x 0.375 mm, center EP land 1.5 x 1.1 mm with C0.1 pin-1 chamfer). Stencil per datasheet Reference Metal Mask Design (signal 0.3 x 0.3 mm, center 2 x 0.9 x 0.4 mm with 0.5 mm gap, side 0.325 x 2.2 mm). Connect EP/dissipation pad to GND per datasheet.")
+	(tags "Murata MYRGP DC-DC converter non-isolated buck PicoBK LGA-8")
+	(property "Reference" "PS**"
+		(at 0.000 -2.200 0)
+		(layer "F.SilkS")
+		(uuid "0b07ba04-5127-4a77-9a48-e53434e0290b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MYRGP300060W21RC"
+		(at 0.000 2.200 0)
+		(layer "F.Fab")
+		(uuid "de10f64f-784e-4cbd-832e-6ffa2e4b0c05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYRGP-WB-RC_PDF_NONISOLATEDDCDCCONVERTER"
+		(at 0.000 0.000 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5cefa807-bfba-4628-a76f-3a02af30b896")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata MYRGP series 600mA non-isolated step-down mini DC-DC converter, 9-land PicoBK land grid (8 numbered pins, plus unnumbered center dissipation pad) (2.5 x 2.0 x 1.0 mm body; land pattern 2.9 x 2.25 mm), pin 1 = Lx, 2 = VSS, 3 = VOUT, 4 = CE/MODE, 5 = VSS, 6 = VIN, 7 = L1, 8 = L2; datasheet Reference Pattern Layout (side lands 0.4 x 2.1 mm at 0.55 mm pitch, signal lands 0.35 x 0.375 mm, center EP land 1.5 x 1.1 mm with C0.1 pin-1 chamfer). Stencil per datasheet Reference Metal Mask Design (signal 0.3 x 0.3 mm, center 2 x 0.9 x 0.4 mm with 0.5 mm gap, side 0.325 x 2.2 mm). Connect EP/dissipation pad to GND per datasheet."
+		(at 0.000 0.000 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3262f9e0-ce7d-4c16-a384-172840e01b3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.925 -1.650)
+		(end 1.325 -1.650)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ed9b95f-681a-4676-ae06-1f216bfb5117")
+	)
+	(fp_line
+		(start 1.325 -1.650)
+		(end 1.325 1.650)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "332cb83d-487f-4c1f-b31e-9e0e23526c96")
+	)
+	(fp_line
+		(start 1.325 1.650)
+		(end -1.325 1.650)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1cb4109b-9f74-4a7b-9b9a-9ad9694ecc55")
+	)
+	(fp_line
+		(start -1.325 1.650)
+		(end -1.325 -1.250)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa4b02ea-28c7-4903-b1ce-6eedd4c32f25")
+	)
+	(fp_line
+		(start -1.325 -1.250)
+		(end -0.925 -1.650)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7631315-68e6-4d27-a6e2-6ad59727eb41")
+	)
+	(fp_circle
+		(center -1.625 -1.950)
+		(end -1.475 -1.950)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "faf7028d-8c08-4c4f-8a4e-616628551ea3")
+	)
+	(fp_line
+		(start -0.750 -1.250)
+		(end 1.000 -1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf56e8a2-01ab-43ac-8282-d390f85173db")
+	)
+	(fp_line
+		(start 1.000 -1.250)
+		(end 1.000 1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c3e6292-d0c5-427e-8896-b7de4d0a8665")
+	)
+	(fp_line
+		(start 1.000 1.250)
+		(end -1.000 1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2bc7a832-6fe8-4abf-beee-1a8a6d1a4b46")
+	)
+	(fp_line
+		(start -1.000 1.250)
+		(end -1.000 -1.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b788a2c4-cbcb-4b5c-9590-466e64d7399e")
+	)
+	(fp_line
+		(start -1.000 -1.000)
+		(end -0.750 -1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "02c7ff51-5139-49f3-9fc9-271f1ba81355")
+	)
+	(fp_line
+		(start -1.375 -1.700)
+		(end 1.375 -1.700)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "768737e8-be9d-4304-867c-7995389ae972")
+	)
+	(fp_line
+		(start 1.375 -1.700)
+		(end 1.375 1.700)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "df0bbc67-7ff6-439b-a9d6-24b719a660b4")
+	)
+	(fp_line
+		(start 1.375 1.700)
+		(end -1.375 1.700)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "16d5418f-3996-408d-8ba8-2b9ef3ee2f0e")
+	)
+	(fp_line
+		(start -1.375 1.700)
+		(end -1.375 -1.700)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "669808b6-541e-4f85-b64c-f8aa1d413ae1")
+	)
+	(pad "1" smd rect
+		(at -0.9375 0.5500)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c1a917a5-d7fd-49cd-89fc-7c5d4ec6b170")
+	)
+	(pad "2" smd rect
+		(at -0.9375 0.0000)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ce912e41-19d1-4752-8738-485f95636bf2")
+	)
+	(pad "3" smd rect
+		(at -0.9375 -0.5500)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "01d548f4-24f3-465e-be1e-758b874235dd")
+	)
+	(pad "4" smd rect
+		(at 0.9375 -0.5500)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "0911e11b-b94d-4486-845e-2a9b9d33e6d6")
+	)
+	(pad "5" smd rect
+		(at 0.9375 0.0000)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "dbe5cd5a-2efe-4ce4-aad1-ba2bc9e310f4")
+	)
+	(pad "6" smd rect
+		(at 0.9375 0.5500)
+		(size 0.3750 0.3500)
+		(layers "F.Cu" "F.Mask")
+		(uuid "32de4655-d80f-4c0e-b582-91caeba85534")
+	)
+	(pad "7" smd rect
+		(at 0.0000 1.2500)
+		(size 2.1000 0.4000)
+		(layers "F.Cu" "F.Mask")
+		(uuid "8b4f344c-c146-4752-9f43-aa1b5944c694")
+	)
+	(pad "8" smd rect
+		(at 0.0000 -1.2500)
+		(size 2.1000 0.4000)
+		(layers "F.Cu" "F.Mask")
+		(uuid "6eac2d25-ab94-4ea1-b09c-18450ac32517")
+	)
+	(pad "" smd rect
+		(at 0.0000 0.0000)
+		(size 1.1000 1.5000)
+		(layers "F.Cu" "F.Mask")
+		(uuid "a7392bd0-eb4f-42f7-bef9-e90bb2e42591")
+	)
+	(pad "" smd rect
+		(at -0.9375 0.5500)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "9e62772d-f1b6-4548-ac27-daf6096777c8")
+	)
+	(pad "" smd rect
+		(at -0.9375 0.0000)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "acb571ca-f526-4349-a064-28c27c55a394")
+	)
+	(pad "" smd rect
+		(at -0.9375 -0.5500)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "2d9e6bfc-b960-44f6-a6ab-eacfd7f99e22")
+	)
+	(pad "" smd rect
+		(at 0.9375 -0.5500)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "e9b9e769-359a-45e9-990d-9e7b6151629f")
+	)
+	(pad "" smd rect
+		(at 0.9375 0.0000)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "ff8b9ccb-45b0-4e79-b908-eba2e05a2250")
+	)
+	(pad "" smd rect
+		(at 0.9375 0.5500)
+		(size 0.3000 0.3000)
+		(layers "F.Paste")
+		(uuid "4e73ae52-c5eb-4a0e-bfb1-84441c077c4f")
+	)
+	(pad "" smd rect
+		(at 0.0000 1.2500)
+		(size 2.2000 0.3250)
+		(layers "F.Paste")
+		(uuid "62d7f236-917e-47c5-afed-46af75d168eb")
+	)
+	(pad "" smd rect
+		(at 0.0000 -1.2500)
+		(size 2.2000 0.3250)
+		(layers "F.Paste")
+		(uuid "93b9091d-201d-4b7e-920f-8f82a77cf625")
+	)
+	(pad "" smd rect
+		(at 0.0000 0.4500)
+		(size 0.9000 0.4000)
+		(layers "F.Paste")
+		(uuid "d15c8744-2ee3-47c1-a5aa-637906b54b2b")
+	)
+	(pad "" smd rect
+		(at 0.0000 -0.4500)
+		(size 0.9000 0.4000)
+		(layers "F.Paste")
+		(uuid "dc1554fc-73d9-45f4-9409-c5a7d1194aea")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MYRGP300060W21RC.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

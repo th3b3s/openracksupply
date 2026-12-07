@@ -1,0 +1,316 @@
+(footprint "AMC3336DWER"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "16-SOIC (DWE, 10.3x7.5 mm body, TI DWE0016A) for Texas Instruments AMC3336DWER high-precision ±1-V input reinforced isolated delta-sigma modulator with integrated DC/DC; TI HV/isolation land pattern (0.6 x 1.65 mm pads, 9.75 mm row spacing, 8.1 mm clearance/creepage)")
+	(tags "SOIC DWE AMC3336DWER isolated modulator delta-sigma")
+	(property "Reference" "U**"
+		(at 0 -6.5 0)
+		(layer "F.SilkS")
+		(uuid "b309109c-b4cb-4ab5-87da-402138138dce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "AMC3336DWER"
+		(at 0 6.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2994ed61-3ea7-4afb-a237-be4779680cc8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/amc3336.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "280a8f5f-bcf7-48fd-a9fc-578189d25ad1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Description" "High-precision +/-1-V input, reinforced isolated delta-sigma modulator with integrated DC/DC converter, 16-SOIC (DWE), -40 to +125 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "caaedaba-be58-4f65-b1e1-188c89bcb13c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.7 -4.36)
+		(end -2.7 -5.36)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b29a3eb8-c911-48c2-bd22-218124d21ea7")
+	)
+	(fp_line
+		(start -2.7 -5.36)
+		(end 3.7 -5.36)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "255a6154-3feb-4410-b1bd-8bff23f13f9f")
+	)
+	(fp_line
+		(start 3.7 -5.36)
+		(end 3.7 5.36)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed33c0e8-6b63-4adb-8f91-7606c1313e82")
+	)
+	(fp_line
+		(start 3.7 5.36)
+		(end -3.7 5.36)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "349b5eb7-3c6c-4e1a-acce-b085b0b26ffb")
+	)
+	(fp_line
+		(start -3.7 5.36)
+		(end -3.7 -4.36)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ccd84d69-2f5b-4b10-b534-e1373c94eec9")
+	)
+	(fp_line
+		(start -3.75 -3.88)
+		(end -2.48 -5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "05458ffd-11d4-42a7-b099-df9bfffb3ba1")
+	)
+	(fp_line
+		(start -2.48 -5.15)
+		(end 3.75 -5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "12a90ea7-469a-4c07-9239-9354023846c1")
+	)
+	(fp_line
+		(start 3.75 -5.15)
+		(end 3.75 5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e52fe223-1f18-419a-ab04-a74d7922fc57")
+	)
+	(fp_line
+		(start 3.75 5.15)
+		(end -3.75 5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6098f707-5141-4381-aa33-1fd064bf3c6d")
+	)
+	(fp_line
+		(start -3.75 5.15)
+		(end -3.75 -3.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "189bb8f6-f10d-43aa-beed-8dffdf1aef64")
+	)
+	(fp_line
+		(start -5.95 -5.5)
+		(end 5.95 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "24658c61-7106-456a-90d2-140adc526f8a")
+	)
+	(fp_line
+		(start 5.95 -5.5)
+		(end 5.95 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9553fbba-956d-4263-b94f-791aa1563741")
+	)
+	(fp_line
+		(start 5.95 5.5)
+		(end -5.95 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a997fd2-0d2f-4cf0-9c27-25bfdf6187e3")
+	)
+	(fp_line
+		(start -5.95 5.5)
+		(end -5.95 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8e5f356e-94cf-43a3-96f6-b0d662a9dfbb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2aaa2d50-7a7d-455b-8f5b-a512e903371d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.875 -4.445 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5121a7de-bd79-49ed-8729-f211a27d7b77")
+	)
+	(pad "2" smd rect
+		(at -4.875 -3.175 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5d69ed01-fb9c-4c2a-8741-a60a7c431122")
+	)
+	(pad "3" smd rect
+		(at -4.875 -1.905 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2f312fa-8693-44b1-ba2c-ae0c005f1a2f")
+	)
+	(pad "4" smd rect
+		(at -4.875 -0.635 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "24744630-fc9a-4a4f-b0fd-66d3516e0c0a")
+	)
+	(pad "5" smd rect
+		(at -4.875 0.635 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dae187c8-bb87-4229-9938-8f375a0f3928")
+	)
+	(pad "6" smd rect
+		(at -4.875 1.905 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1c908b2d-0d83-4158-a0fa-6b006f31dd9e")
+	)
+	(pad "7" smd rect
+		(at -4.875 3.175 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b5ae5ba2-5c11-4717-8c68-78631fe55842")
+	)
+	(pad "8" smd rect
+		(at -4.875 4.445 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e5a8f568-972d-4922-b374-1dd000298200")
+	)
+	(pad "9" smd rect
+		(at 4.875 4.445 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4041285b-faa2-46dd-aef8-93ebdabee79b")
+	)
+	(pad "10" smd rect
+		(at 4.875 3.175 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d3c5614f-2cc6-402b-99c7-fd904802da61")
+	)
+	(pad "11" smd rect
+		(at 4.875 1.905 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "aa615c49-a420-4524-b497-eb92817a5fa0")
+	)
+	(pad "12" smd rect
+		(at 4.875 0.635 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "103f14a1-b28e-43bc-89a5-3cc258188902")
+	)
+	(pad "13" smd rect
+		(at 4.875 -0.635 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c9282398-3dfa-441a-a4c0-e10e8b6adb70")
+	)
+	(pad "14" smd rect
+		(at 4.875 -1.905 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5c1d3741-8f70-44bf-af63-baa6b46a28ca")
+	)
+	(pad "15" smd rect
+		(at 4.875 -3.175 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ef55af53-16b5-4b89-b7ff-93da8c2b36f1")
+	)
+	(pad "16" smd rect
+		(at 4.875 -4.445 90)
+		(size 0.6 1.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eddd64fc-4c56-41d4-a008-b3e8c660a13d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PartsLib/3D/AMC3336DWER.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

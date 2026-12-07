@@ -1,0 +1,193 @@
+(footprint "MER1S4805SC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MER1 1W isolated DC-DC converter, SC package (4-lead SIP, pins 1/2/4/6 on 2.54mm grid, body 19.65x7.65x10.15mm max), recommended land pattern 4x dia 1.00-1.15mm holes, pin span 12.70mm, pin row 1.25mm from body edge")
+	(tags "Murata MER1 DC-DC converter SIP 1W isolated")
+	(property "Reference" "PS**"
+		(at 6.35 -2.85 0)
+		(layer "F.SilkS")
+		(uuid "1244412c-14f8-47ad-b929-d8be26f62b74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MER1S4805SC"
+		(at 6.35 8 0)
+		(layer "F.Fab")
+		(uuid "cf607a74-9549-47a5-83a2-a8f3a0c98580")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_MER1_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e24569c-7a4e-4266-852f-7f1ae2bfc6c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata MER1 1W isolated DC-DC converter, SC package (4-lead SIP, pins 1/2/4/6 on 2.54mm grid, body 19.65x7.65x10.15mm max), recommended land pattern 4x dia 1.00-1.15mm holes, pin span 12.70mm, pin row 1.25mm from body edge"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26258656-8549-466b-8943-b2afe627ee9d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.13 -1.5)
+		(end 17.87 6.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "7586a321-89d0-4496-a76f-b6b3585d6e94")
+	)
+	(fp_line
+		(start -0.68 -1.25)
+		(end 17.62 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "962d0741-766c-4388-bdd6-73b67466ea7b")
+	)
+	(fp_line
+		(start 17.62 -1.25)
+		(end 17.62 6.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5964ccd-c776-4d15-9f7e-410078a97dff")
+	)
+	(fp_line
+		(start 17.62 6.4)
+		(end -1.88 6.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d7c9979-524f-4d02-af21-229dbc212a4d")
+	)
+	(fp_line
+		(start -1.88 6.4)
+		(end -1.88 -0.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c1aba56f-6883-450b-b68b-7fd81f25817d")
+	)
+	(fp_line
+		(start -1.88 -0.05)
+		(end -0.68 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "23a480f9-a20f-4a7e-a8ff-328cfc0eed6c")
+	)
+	(fp_rect
+		(start -2.08 -1.45)
+		(end 17.82 6.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "ee7c99c9-5911-4939-9feb-adb92f6f070c")
+	)
+	(fp_circle
+		(center -2.48 -1.85)
+		(end -2.23 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "7663a978-9225-4627-8f6c-d5f22b543429")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f406be5c-80e3-4739-990f-6aeb72d0bb7b")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d93b214b-2873-4cd9-83cd-616ce27c63e3")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bc3c1b7a-8444-4618-8cdf-1eccde92065d")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "701cd82d-a824-46ce-ae3f-6dc57305ebb7")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MER1S4805SC.step"
+		(offset
+			(xyz 0 0 -3.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 6.35 0 0)
+		(layer "F.Fab")
+		(uuid "62f610be-ad3b-45ec-acff-58302e7f814b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+)

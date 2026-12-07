@@ -1,0 +1,302 @@
+	(footprint "MYRBP450080B21RD"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Non-isolated synchronous step-up (boost) mini DC/DC converter with integrated inductor, 0.65-6.0V input (0.9V start-up), fixed 4.5V output, automatic PWM/PFM switching control (B series), load disconnection + CL auto discharge function (D type), 3.0MHz, 2.0x2.5x1.0mm PicoBK LGA, -40 to +85C")
+		(tags "power supply DC-DC converter non-isolated boost step-up SMD LGA Murata MYRBP PicoBK")
+		(property "Reference" "PS**"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(uuid "631bad3d-600a-414d-b916-0c0f83e2b565")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MYRBP450080B21RD"
+			(at 0 2 0)
+			(layer "F.Fab")
+			(uuid "47f94a01-9f1e-4c4f-a8dd-7ff2d56624fd")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYRBP-B-W_PDF_NONISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26320f4a-ebd1-40e3-9615-25a544fca571")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Non-isolated synchronous step-up (boost) mini DC/DC converter with integrated inductor, 0.65-6.0V input (0.9V start-up), fixed 4.5V output, automatic PWM/PFM switching control (B series), load disconnection + CL auto discharge function (D type), 3.0MHz, 2.0x2.5x1.0mm PicoBK LGA, -40 to +85C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d12e833-7177-401d-82de-0e8b1f463680")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.67 1.385)
+			(end 1.67 1.385)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2cba18b5-2e1f-40bf-97b2-5805aa5a59d0")
+		)
+		(fp_line
+			(start -1.67 -1.385)
+			(end 1.67 -1.385)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fc0fc902-2178-49d7-9756-56aef1b6f6f7")
+		)
+		(fp_circle
+			(center -1.62 1.385)
+			(end -1.5 1.385)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "7fef5341-115c-4b15-af34-aa70b0112641")
+		)
+		(fp_line
+			(start -1.25 -1.0)
+			(end 1.25 -1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a36f60e6-690f-44be-b90b-96e0b19936b0")
+		)
+		(fp_line
+			(start 1.25 -1.0)
+			(end 1.25 1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "db46b4da-60f8-4f82-8358-1de6ef86344d")
+		)
+		(fp_line
+			(start 1.25 1.0)
+			(end -1.0 1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b51d43b5-3ea6-407e-a99c-6ca67dc6258e")
+		)
+		(fp_line
+			(start -1.0 1.0)
+			(end -1.25 0.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6e78e4a6-8392-471f-b7fb-40babb9760c7")
+		)
+		(fp_line
+			(start -1.25 0.75)
+			(end -1.25 -1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d86b44cb-c3eb-4dae-83c2-7c606929770c")
+		)
+		(fp_line
+			(start -1.7 -1.4)
+			(end 1.7 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7c995eb5-d853-4ceb-a3e9-c0ce13ae6a32")
+		)
+		(fp_line
+			(start 1.7 -1.4)
+			(end 1.7 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a29884c8-f7d9-417c-9f80-54d63d0cb983")
+		)
+		(fp_line
+			(start 1.7 1.4)
+			(end -1.7 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cc5c6677-849e-443a-901e-2cad71c7c336")
+		)
+		(fp_line
+			(start -1.7 1.4)
+			(end -1.7 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "41ef5beb-3527-4c61-8c81-f5d0fae88f33")
+		)
+		(pad "1" smd rect
+			(at -0.55 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "53541653-3dcf-4520-ac7b-f482d67ffee3")
+		)
+		(pad "2" smd rect
+			(at 0.0 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "2f8c6244-b35a-4f6d-9c54-ada627191246")
+		)
+		(pad "3" smd rect
+			(at 0.55 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "ca7e0b26-b429-4f8d-9704-d0f56bbb597b")
+		)
+		(pad "4" smd rect
+			(at 0.55 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "1acfe6c5-48c5-463b-b8b3-dd48af879800")
+		)
+		(pad "5" smd rect
+			(at 0.0 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "e54c7d51-7ac6-4477-85b4-1e6bfa6ca3ce")
+		)
+		(pad "6" smd rect
+			(at -0.55 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask")
+			(uuid "89e6a4d2-5b7a-4f16-8bed-ac5ce9e4cd4f")
+		)
+		(pad "7" smd roundrect
+			(at -1.25 0.0)
+			(size 0.4 2.1)
+			(roundrect_rratio 0.25)
+			(layers "F.Cu" "F.Mask")
+			(uuid "587a0740-c22d-4cd7-bee6-ea3ccfd6d5e2")
+		)
+		(pad "8" smd roundrect
+			(at 1.25 0.0)
+			(size 0.4 2.1)
+			(roundrect_rratio 0.25)
+			(layers "F.Cu" "F.Mask")
+			(uuid "9fa2c9b0-946a-4832-8f31-01082b590acb")
+		)
+		(pad "" smd rect
+			(at 0.0 0.0)
+			(size 1.5 1.1)
+			(layers "F.Cu" "F.Mask")
+			(uuid "6bb8f1be-0e9c-422d-bca1-460aa96dede5")
+		)
+		(pad "" smd rect
+			(at -0.55 0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "74e47fda-6f6d-4984-9efc-52416e6aba9a")
+		)
+		(pad "" smd rect
+			(at 0.0 0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "3349f655-6951-4135-b198-8132d1ad5d2c")
+		)
+		(pad "" smd rect
+			(at 0.55 0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "956ec667-0091-43b8-aee6-e4cdce4b35a3")
+		)
+		(pad "" smd rect
+			(at 0.55 -0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "52872b2f-7b88-4249-85d8-77e654ece75a")
+		)
+		(pad "" smd rect
+			(at 0.0 -0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "fc511072-f0c6-40ac-92ed-696806f5cf9c")
+		)
+		(pad "" smd rect
+			(at -0.55 -0.9375)
+			(size 0.3 0.3)
+			(layers "F.Paste")
+			(uuid "4f3ee756-b9e4-4ffc-8a19-ca3b7c5800e6")
+		)
+		(pad "" smd rect
+			(at -1.25 0.0)
+			(size 0.325 2.05)
+			(layers "F.Paste")
+			(uuid "660a3648-a672-4cae-a670-dbc19c4e0fef")
+		)
+		(pad "" smd rect
+			(at 1.25 0.0)
+			(size 0.325 2.05)
+			(layers "F.Paste")
+			(uuid "3cfb0c43-14c1-4927-b4b6-3eebfc932e47")
+		)
+		(pad "" smd rect
+			(at -0.45 0)
+			(size 0.4 0.9)
+			(layers "F.Paste")
+			(uuid "7f1f091b-a5b0-47df-ad17-928828fa0344")
+		)
+		(pad "" smd rect
+			(at 0.45 0)
+			(size 0.4 0.9)
+			(layers "F.Paste")
+			(uuid "61f19ff8-fd4f-4dc7-9655-0eae9315c679")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/MYRBP450080B21RD.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

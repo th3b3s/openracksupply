@@ -1,0 +1,257 @@
+(footprint "NCM3S1212MC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata NCM3 3W isolated DC-DC converter, MC package (SMD, 4 castellated pins, 23.50x15.60x5.45mm), recommended land pattern 4x 2.20mm wide pads, 22.00mm column spacing, 6.75mm row spacing")
+	(tags "Murata NCM3 DC-DC converter SMD")
+	(property "Reference" "PS**"
+		(at 0 -9.4 0)
+		(layer "F.SilkS")
+		(uuid "b0962e7c-a677-4789-9876-254f523428d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NCM3S1212MC"
+		(at 0 9.4 0)
+		(layer "F.Fab")
+		(uuid "a89b47d6-1b7c-41cc-b452-9d0a90f59a7d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NCM3_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ac9b7084-2b89-41f6-b97a-d79ac66a5f91")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata NCM3 3W isolated DC-DC converter, MC package (SMD, 4 castellated pins, 23.50x15.60x5.45mm), recommended land pattern 4x 2.20mm wide pads, 22.00mm column spacing, 6.75mm row spacing"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "486edc92-dfbe-43b7-b63a-b4fb6881f4e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.35 -8.05)
+		(end 12.35 8.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "161395fe-0d1d-4e53-9f5f-4638410519be")
+	)
+	(fp_line
+		(start -9.75 -7.8)
+		(end 11.75 -7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7c9bab2b-259f-4433-af5e-d1446947afad")
+	)
+	(fp_line
+		(start 11.75 -7.8)
+		(end 11.75 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7aecfa93-849c-4a69-b80b-ef22afcd866d")
+	)
+	(fp_line
+		(start 11.75 7.8)
+		(end -11.75 7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7149e779-525a-4155-a8d5-74a6fd80cd56")
+	)
+	(fp_line
+		(start -11.75 7.8)
+		(end -11.75 -5.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a54565e-edda-4579-962f-1a656e427d54")
+	)
+	(fp_line
+		(start -11.75 -5.8)
+		(end -9.75 -7.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "477606a1-9089-4304-8f52-961e2abd0feb")
+	)
+	(fp_line
+		(start -11.95 8)
+		(end 11.95 8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "474697c5-a38c-42d4-8baa-b972af94e517")
+	)
+	(fp_line
+		(start -11.95 -8)
+		(end 11.95 -8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9a5f4ab-ca73-4765-a3da-7db217415671")
+	)
+	(fp_line
+		(start -11.95 -7.75)
+		(end -11.95 -4.725)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "203fe84a-676a-4bf7-81ad-a624cf16c822")
+	)
+	(fp_line
+		(start -11.95 -0.675)
+		(end -11.95 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed1a4131-605a-4bc2-8e12-1b9cef97e977")
+	)
+	(fp_line
+		(start -11.95 6.7)
+		(end -11.95 7.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f8e8bc5-0dc1-4ecd-8a71-fa2779217265")
+	)
+	(fp_line
+		(start 11.95 -7.75)
+		(end 11.95 -4.725)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a89ecf9d-f749-422a-b8b1-2884df80b2be")
+	)
+	(fp_line
+		(start 11.95 -0.675)
+		(end 11.95 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "173e4519-c1ec-4ca7-87be-e67eb55019e3")
+	)
+	(fp_line
+		(start 11.95 6.7)
+		(end 11.95 7.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03a641b4-126e-4e9d-9ebc-fbc55c04879f")
+	)
+	(fp_circle
+		(center -12.85 -5.35)
+		(end -12.7 -5.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "32a9f010-abb2-4c60-b45e-fb2ab3b42c40")
+	)
+	(pad "1" smd rect
+		(at -11 -2.7)
+		(size 2.2 3.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c8d8f88f-31d4-464f-8987-dbf0b9e60668")
+	)
+	(pad "2" smd roundrect
+		(at -11 4.05)
+		(size 2.2 4.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "bd995339-939d-4b11-ba15-f6b99dcd754c")
+	)
+	(pad "3" smd roundrect
+		(at 11 4.05)
+		(size 2.2 4.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "061bda35-e0c4-49d4-a002-8581c9b34b0a")
+	)
+	(pad "4" smd roundrect
+		(at 11 -2.7)
+		(size 2.2 3.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "9c75c360-94a8-4a44-802e-2650d2693b80")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NCM3S1212MC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a11dbf0a-5b91-4f71-90a8-d42c63c1b194")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+)

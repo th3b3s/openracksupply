@@ -1,0 +1,193 @@
+(footprint "CRE1S0505S3C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata CRE1 1W isolated DC-DC converter, 3C package (4-pin SIP, 3kVDC isolation, 11.53x6.10x7.46mm), recommended land pattern 4x dia 1.00-1.15mm holes at 2.54mm pitch")
+	(tags "Murata CRE1 DC-DC converter SIP 3kVDC")
+	(property "Reference" "PS**"
+		(at 0 -6.57 0)
+		(layer "F.SilkS")
+		(uuid "7018ab84-53e0-45d0-9305-0915ec8adbd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CRE1S0505S3C"
+		(at 0 2.73 0)
+		(layer "F.Fab")
+		(uuid "dcb95f99-11d0-4ece-8975-3d60e7934a0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_CRE1_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f59dd3c3-03d8-4ee8-a7cd-2a932d8b2307")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata CRE1 1W isolated DC-DC converter, 3C package (4-pin SIP, 3kVDC isolation, 11.53x6.10x7.46mm), recommended land pattern 4x dia 1.00-1.15mm holes at 2.54mm pitch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71831158-a901-4404-9a7b-f94a3e798c14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.2 -5.22)
+		(end 9.83 1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "70cb0f74-3516-4735-b4fc-4f5a20f24fb8")
+	)
+	(fp_line
+		(start -1.95 -4.97)
+		(end 9.58 -4.97)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6cf9e5f-7f1c-4b32-8705-5114f2712f63")
+	)
+	(fp_line
+		(start 9.58 -4.97)
+		(end 9.58 1.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d61a3d6c-0ca9-4451-a67b-f7028d2e3959")
+	)
+	(fp_line
+		(start 9.58 1.13)
+		(end -0.75 1.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aa73243f-184c-4a60-b49b-36c60cfd1e7a")
+	)
+	(fp_line
+		(start -0.75 1.13)
+		(end -1.95 -0.07)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b15220bd-c168-4f66-b95e-7b47ef98aa1b")
+	)
+	(fp_line
+		(start -1.95 -0.07)
+		(end -1.95 -4.97)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d516746b-e49c-4cfc-a388-64288044733a")
+	)
+	(fp_rect
+		(start -2.15 -5.17)
+		(end 9.78 1.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "9ec82b8d-465a-4c4a-9728-f846c135e95b")
+	)
+	(fp_circle
+		(center -2.55 1.73)
+		(end -2.3 1.73)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "3169453a-350d-4d32-803d-b78e511fd7d3")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "483ca5f7-0fbb-4bf9-9f9d-18f4ca2b6d4b")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c1d0c8ac-a806-4a16-b4e6-d61104e15996")
+	)
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb7d13af-5afd-4abc-bf33-e98339c66779")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c13f8263-f82b-4326-be9f-f4946be47167")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/CRE1S0505S3C.step"
+		(offset
+			(xyz 0 0 -0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "fedf7cfc-92b5-4126-84d4-6fc395fa288b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+)

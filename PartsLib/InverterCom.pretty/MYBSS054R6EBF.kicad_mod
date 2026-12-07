@@ -1,0 +1,261 @@
+	(footprint "MYBSS054R6EBF"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "30 W isolated regulated boost DC-DC converter for PoE PSE, 10.8-27 V input (24 V nom.), 54 V 0.56 A single output, 2250 VDC isolation, 90 % typ efficiency, SMD 22.4x35.5x8.9 mm, -40 to +85 C; 4-pin SMD (2.2x2.8 R1.0 lands, keyed 30.44 x 15.24/11.43 pin grid) per datasheet D90DH-00045")
+		(tags "Murata MYBSS DC-DC converter isolated boost PoE PSE SMD")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0.0 12.65 0)
+		(layer "F.SilkS")
+		(uuid "04485a8b-2b1c-46b8-96c8-3029b122a0dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MYBSS054R6EBF"
+		(at 0.0 -12.65 0)
+		(layer "F.Fab")
+		(uuid "40f537be-a813-4ef1-ba76-c5518d90b348")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/MYBSS054R6EBF_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ba6185a-2238-4f0c-ab34-335d7c7804dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "30 W isolated regulated boost DC-DC converter for PoE PSE, 10.8-27 V input (24 V nom.), 54 V 0.56 A single output, 2250 VDC isolation, 90 % typ efficiency, SMD 22.4x35.5x8.9 mm, -40 to +85 C"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ef6ed23-d775-4d01-881a-f8dd020d7ceb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88c344b3-0eb4-4eb9-ae61-8f4086672e08")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "MYBSS054R6EBF"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "660949d9-7513-458f-8779-8b76821aeafa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "MYBSS"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "684fcba6-b0ff-4861-bfd7-686fa869f27d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SMD, 22.4x35.5x8.9 mm"
+		(at 0.0 0.0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02ea9a1b-f0d7-4060-bcf1-161c1469ef20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+				(xy -17.75 10.2)
+				(xy -16.75 11.2)
+				(xy 17.75 11.2)
+				(xy 17.75 -11.2)
+				(xy -17.75 -11.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "522c6f22-b99f-4881-b900-63a43e2a9b71")
+	)
+	(fp_line
+		(start -17.86 11.31)
+		(end 17.86 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "751983e3-2a67-4d69-86be-33d726114d3d")
+	)
+	(fp_line
+		(start 17.86 11.31)
+		(end 17.86 -11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "987ce7d8-00f6-4d2c-979d-f4992b264d86")
+	)
+	(fp_line
+		(start 17.86 -11.31)
+		(end -17.86 -11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d9be2a01-37c4-41f9-b8b6-b3b2bf5c06e8")
+	)
+	(fp_line
+		(start -17.86 -11.31)
+		(end -17.86 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f101f45-6873-45cc-bc1e-0dcf0b1d0a48")
+	)
+	(fp_circle
+		(center -17.41 10.96)
+		(end -17.16 10.96)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "ea82e4b2-837e-465a-912a-eece26664ae9")
+	)
+	(fp_line
+		(start -18.0 11.45)
+		(end 18.0 11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "223bd86c-4b46-41bd-8d81-4df57afcd135")
+	)
+	(fp_line
+		(start 18.0 11.45)
+		(end 18.0 -11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "011655c6-4d95-4fbf-a6bb-5f5edb9d3760")
+	)
+	(fp_line
+		(start 18.0 -11.45)
+		(end -18.0 -11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55e8be9e-4286-4ed7-8215-61fa30bf6e25")
+	)
+	(fp_line
+		(start -18.0 -11.45)
+		(end -18.0 11.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84c93f56-cd04-45ad-b32b-82071ccbbcab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "491b97ad-212a-4d03-9527-53ddf879b72f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -15.22 7.62)
+		(size 2.8 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.4545)
+		(uuid "8a90b016-3641-4663-b274-0f1c3cbe1d3a")
+	)
+	(pad "2" smd roundrect
+		(at -15.22 -7.62)
+		(size 2.8 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.4545)
+		(uuid "ce419eb0-8c57-4687-9d44-08b95151cbe3")
+	)
+	(pad "3" smd roundrect
+		(at 15.22 -3.81)
+		(size 2.8 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.4545)
+		(uuid "cc988c12-ddcb-4008-8838-09005bef1d44")
+	)
+	(pad "4" smd roundrect
+		(at 15.22 7.62)
+		(size 2.8 2.2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.4545)
+		(uuid "1490cc4f-79b7-4df8-bf6c-03a7e392ecd2")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MYBSS054R6EBF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	)

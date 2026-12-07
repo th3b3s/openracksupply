@@ -1,0 +1,251 @@
+	(footprint "NMJ0509SC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Isolated 1W dual-output DC-DC converter, 5V input (4.5-5.5V), +/-9V +/-55mA output, 5200VDC isolation, SIP package, -40 to +85C")
+	(tags "power supply DC-DC converter isolated SIP THT Murata NMJ")
+	(property "Reference" "PS**"
+		(at 7.620 -8.270 0)
+		(layer "F.SilkS")
+		(uuid "82107350-3d02-4d7e-b018-7e142ec510c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NMJ0509SC"
+		(at 7.620 3.730 0)
+		(layer "F.Fab")
+		(uuid "5a3f0166-02ee-4b01-98ca-e1fc64eeb64d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NMJ_PDF_ISOLATEDDCDCCONVERTER"
+		(at 7.620 -1.870 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "252cfc4b-4a31-4327-b99a-157f64db2162")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Isolated 1W dual-output DC-DC converter, 5V input (4.5-5.5V), +/-9V +/-55mA output, 5200VDC isolation, SIP package, -40 to +85C"
+		(at 7.620 -1.870 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "172db871-2035-45dc-b9b0-2a660c890d27")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.240 -7.240)
+		(end 17.480 -7.240)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d158cb7f-1e37-4e9d-811b-2ef790b2dba5")
+	)
+	(fp_line
+		(start 17.480 -7.240)
+		(end 17.480 2.780)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a507ee4-a550-4c01-a9cd-a57e8ed22766")
+	)
+	(fp_line
+		(start 17.480 2.780)
+		(end -2.240 2.780)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5726a11d-9b3e-498b-8494-e943260c2e23")
+	)
+	(fp_line
+		(start -2.240 2.780)
+		(end -2.240 -7.240)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87817192-24c0-4817-8d05-b6aa4ef8b32b")
+	)
+	(fp_circle
+		(center -1.400 0.000)
+		(end -1.250 0.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "93b4b98f-b8b1-4ca6-b3e4-9aad239afe6a")
+	)
+	(fp_line
+		(start -2.130 1.670)
+		(end -1.130 2.670)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27b58ba9-b940-43a8-9788-9d0bbac85078")
+	)
+	(fp_line
+		(start -1.130 2.670)
+		(end 17.370 2.670)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3e66fa9e-333c-463d-8611-a7b6022b76fc")
+	)
+	(fp_line
+		(start 17.370 2.670)
+		(end 17.370 -7.130)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4a6bb95-9a83-4987-a4be-ac7bbf08b6cc")
+	)
+	(fp_line
+		(start 17.370 -7.130)
+		(end -2.130 -7.130)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b9ca057-e55b-4703-9e68-acbe3674e72e")
+	)
+	(fp_line
+		(start -2.130 -7.130)
+		(end -2.130 1.670)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55e63bbc-4b48-418e-9df6-8bf4ff0d6283")
+	)
+	(fp_line
+		(start -2.380 -7.380)
+		(end 17.620 -7.380)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27072138-fc47-46b0-9a86-ce34e2fba5de")
+	)
+	(fp_line
+		(start 17.620 -7.380)
+		(end 17.620 2.920)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84ffccf9-8e0c-420b-9f48-8060818d5c41")
+	)
+	(fp_line
+		(start 17.620 2.920)
+		(end -2.380 2.920)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d776b802-ac10-426e-9960-74cf309aac2e")
+	)
+	(fp_line
+		(start -2.380 2.920)
+		(end -2.380 -7.380)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2a621704-98b4-4cf5-b4e8-34b08583546b")
+	)
+	(pad "1" thru_hole rect
+		(at 0.000 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "a05a90d5-3f80-4716-8a52-fd77369d4a48")
+	)
+	(pad "2" thru_hole circle
+		(at 2.540 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "dada2202-1161-450a-aaaa-0918c64f16fa")
+	)
+	(pad "5" thru_hole circle
+		(at 10.160 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "ecd2476d-8996-407f-aa50-d9a73fdd7abf")
+	)
+	(pad "6" thru_hole circle
+		(at 12.700 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d86b2958-47b0-4d62-a578-967f6294fc85")
+	)
+	(pad "7" thru_hole circle
+		(at 15.240 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "ed05fd19-8716-4335-8c26-c6c01c5856cb")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NMJ0509SC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	)

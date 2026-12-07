@@ -1,0 +1,206 @@
+(footprint "NMH2415SC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Isolated 2W dual-output DC-DC converter, 24V input (21.6-26.4V), +/-15V +/-67mA output, 1000VDC isolation, SIP package, -40 to +85C")
+	(tags "power supply DC-DC converter isolated SIP THT Murata NMH")
+	(property "Reference" "PS**"
+		(at 7.720 -2.950 0)
+		(layer "F.SilkS")
+		(uuid "255c0977-f81b-434a-b39d-ed0d52782947")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NMH2415SC"
+		(at 7.720 7.950 0)
+		(layer "F.Fab")
+		(uuid "0c684251-118a-44b8-9e34-0b267cafe43a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NMH_PDF_ISOLATEDDCDCCONVERTER"
+		(at 7.720 2.500 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ae484eb-9029-4c4b-b047-ac080c1c47bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Isolated 2W dual-output DC-DC converter, 24V input (21.6-26.4V), +/-15V +/-67mA output, 1000VDC isolation, SIP package, -40 to +85C"
+		(at 7.720 2.500 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "36e62fa8-49e4-44d4-9c0b-cbe4b97936f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.140 -1.360)
+		(end 17.580 6.360)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "48341c43-4949-4b66-8e05-551d1e87025a")
+	)
+	(fp_line
+		(start -2.030 -0.250)
+		(end -1.030 -1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb7a6d11-9016-42af-adb9-b3b3e53acfd5")
+	)
+	(fp_line
+		(start -1.030 -1.250)
+		(end 17.470 -1.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "022af582-af89-4234-9c57-7da685a34e1b")
+	)
+	(fp_line
+		(start 17.470 -1.250)
+		(end 17.470 6.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b30a253-b35c-4685-afd4-5afab5408831")
+	)
+	(fp_line
+		(start 17.470 6.250)
+		(end -2.030 6.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6ade6d73-256c-4530-aedf-9ea1b6109944")
+	)
+	(fp_line
+		(start -2.030 6.250)
+		(end -2.030 -0.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9372bbac-8524-4836-87ca-52022463b4b6")
+	)
+	(fp_rect
+		(start -2.280 -1.500)
+		(end 17.720 6.500)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2f459b69-50ab-479e-8a21-a72437c54b64")
+	)
+	(fp_circle
+		(center -1.400 0.000)
+		(end -1.250 0.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "d3bba7a9-43e2-488f-8de9-9fadaa606cce")
+	)
+	(fp_text user "%R"
+		(at 7.720 2.500 0)
+		(layer "F.Fab")
+		(uuid "0c5ac291-27e8-4a78-8fcd-bd8063d045c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0.000 0.000)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "3b84ec5a-a748-4e4f-953d-9d0e0a12689d")
+	)
+	(pad "2" thru_hole circle
+		(at 2.540 0.000)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "948e3784-558c-4b76-b297-5a4e0fe491ec")
+	)
+	(pad "4" thru_hole circle
+		(at 7.620 0.000)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "60cae3e4-5d09-46fb-bd10-aa333cad8020")
+	)
+	(pad "5" thru_hole circle
+		(at 10.160 0.000)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "c6f0e320-ee4c-4040-8dc6-15bde8348e19")
+	)
+	(pad "6" thru_hole circle
+		(at 12.700 0.000)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "6aad8563-755b-4671-8546-72bd04263540")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NMH2415SC.step"
+		(offset
+			(xyz 0 0 -4.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

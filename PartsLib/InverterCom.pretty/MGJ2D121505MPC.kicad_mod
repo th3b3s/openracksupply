@@ -1,0 +1,238 @@
+(footprint "MGJ2D121505MPC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MGJ2 SM series +15V/-5V 2W isolated gate-drive DC/DC converter, 10.8-13.2VDC input, SMD 8-lead gullwing (pins 1-4/8-5, 2.54mm pair pitch, 10.92mm inner span), body 19.94x14.99x4.39mm, land 1.0x2.3mm on 13.97mm rows, per KDC_MGJ2SM datasheet p.14")
+	(tags "Murata MGJ2 DC-DC isolated gate drive SMD gullwing")
+	(property "Reference" "PS**"
+		(at 0 9.2 0)
+		(layer "F.SilkS")
+		(uuid "6e206df6-29b6-4828-a489-46af167fd864")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MGJ2D121505MPC"
+		(at 0 -9.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c18fbe74-70da-4090-9126-7f5971c8fb45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedGateDrivePower/KDC_MGJ2SM_PDF_ISOLATEDGATEDRIVEPOWER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8dddba5-6bd2-4e1f-b4a0-9931211f2c4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Isolated 2W dual-output gate-drive DC/DC, 10.8-13.2VDC in, +15V/-5V out, SMD"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bae39c3a-f9c3-4410-bd97-9d59766a8433")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.97 -5.495)
+		(end -7.97 -7.495)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c857c8bd-6308-4559-b467-36d19e8d005f")
+	)
+	(fp_line
+		(start -7.97 -7.495)
+		(end 9.97 -7.495)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0999b93-ce01-49d1-bb07-9ef3fc31c92a")
+	)
+	(fp_line
+		(start 9.97 -7.495)
+		(end 9.97 7.495)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1b8cadd6-1516-4f3c-a96f-c413b28387d8")
+	)
+	(fp_line
+		(start 9.97 7.495)
+		(end -9.97 7.495)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14a7c167-5a73-4f3e-b422-ab5ba52a2e73")
+	)
+	(fp_line
+		(start -9.97 7.495)
+		(end -9.97 -5.495)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ee95cc9b-0535-45ef-8743-1d53677e08a8")
+	)
+	(fp_line
+		(start -10.083 -7.495)
+		(end -10.083 7.495)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1d6c7d9-3581-44b4-9ce3-a11ad836d6b9")
+	)
+	(fp_line
+		(start 10.083 -7.495)
+		(end 10.083 7.495)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be496708-c113-494a-aabc-94dee485ede5")
+	)
+	(fp_circle
+		(center -9.175 -5.3)
+		(end -8.925 -5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "138cc15d-fcb0-4646-a6c6-ee8c9d2610f4")
+	)
+	(fp_line
+		(start -10.22 -8.385)
+		(end 10.22 -8.385)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "10f9bad8-ae67-4b2c-9fee-8f4450d5db94")
+	)
+	(fp_line
+		(start 10.22 -8.385)
+		(end 10.22 8.385)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "36dca841-4ad3-455e-812d-a32e6b284aa7")
+	)
+	(fp_line
+		(start 10.22 8.385)
+		(end -10.22 8.385)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dc61d127-24f8-4904-bbe2-cb32d7fd943d")
+	)
+	(fp_line
+		(start -10.22 8.385)
+		(end -10.22 -8.385)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b0799ad-01b0-4f52-8a14-39f4c6c8ae15")
+	)
+	(pad "1" smd rect
+		(at -8.89 -6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b436baf7-a986-417b-ac12-2928936c0626")
+	)
+	(pad "2" smd rect
+		(at -6.35 -6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "aec2537a-0354-4bd1-b88a-61d66293528a")
+	)
+	(pad "3" smd rect
+		(at 4.57 -6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f171ba1b-f353-4c0b-8af6-26f0ccf93487")
+	)
+	(pad "4" smd rect
+		(at 7.11 -6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8ef0006c-0e32-4c77-a828-fca5cb9fa600")
+	)
+	(pad "5" smd rect
+		(at 7.11 6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "6edaad01-d3fb-409f-8bb4-8c4ed93ea101")
+	)
+	(pad "6" smd rect
+		(at 4.57 6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bf24f7fe-ef48-4e09-bae9-ffa738514012")
+	)
+	(pad "7" smd rect
+		(at -6.35 6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "a363c256-8d34-47d2-899f-5fd1e1a6a244")
+	)
+	(pad "8" smd rect
+		(at -8.89 6.985)
+		(size 1 2.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "30bd2590-6b43-4486-8c08-718b94d9677b")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MGJ2D121505MPC.step"
+		(offset
+			(xyz 0 0 0.195)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

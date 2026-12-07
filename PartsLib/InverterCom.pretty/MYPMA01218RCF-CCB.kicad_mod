@@ -1,0 +1,411 @@
+(footprint "MYPMA01218RCF-CCB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Murata MYPMA01218RCF-CCB 125 W non-isolated DC-DC converter 36-75 Vin, 12 Vout 10 A main + 5 Vout 1 A aux: mechanical chassis-mount footprint, IP56 case 122.36 x 86.5 x 35.35 mm, 4x dia5.5 mm M5 mounting holes at 74.0 x 72.0 mm (first column 23.78 mm from the non-cable end). No PCB land pattern - electrical connection via the JST VLP-06V-1 6-pin pigtail (mates VLR-06V), datasheet P72 connection table pads 1-6. Undimensioned bottom case-screw bosses (dia18.2 mm at 90.6 x 25.0 mm) shown on F.Fab for reference only. 3D model: official Murata family STEP.")
+	(tags "Murata MYPMA DC-DC converter non-isolated chassis-mount IP56")
+	(property "Reference" "PS**"
+		(at 0.000 -45.790 0)
+		(layer "F.SilkS")
+		(uuid "ccc78e8a-3511-4605-8fab-2d57a127d410")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MYPMA01218RCF-CCB"
+		(at 0.000 45.790 0)
+		(layer "F.Fab")
+		(uuid "6dc921bd-2eb4-40c4-aff2-f4e83bada01f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYPMA01218RCF-CCB_PDF_NONISOLATEDDCDCCONVERTER"
+		(at 0.000 0.000 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45c6b0b2-1dbd-4520-a658-1fc8565acdb7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata MYPMA01218RCF-CCB 125 W non-isolated DC-DC converter 36-75 Vin, 12 Vout 10 A main + 5 Vout 1 A aux: mechanical chassis-mount footprint, IP56 case 122.36 x 86.5 x 35.35 mm, 4x dia5.5 mm M5 mounting holes at 74.0 x 72.0 mm (first column 23.78 mm from the non-cable end). No PCB land pattern - electrical connection via the JST VLP-06V-1 6-pin pigtail (mates VLR-06V), datasheet P72 connection table pads 1-6. Undimensioned bottom case-screw bosses (dia18.2 mm at 90.6 x 25.0 mm) shown on F.Fab for reference only. 3D model: official Murata family STEP."
+		(at 0.000 0.000 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2fab949-bfda-4d89-906f-63007e0614dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(pad "" np_thru_hole circle
+		(at -37.400 -36.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "5d842d6d-b875-48b1-a789-048c45592548")
+	)
+	(pad "" np_thru_hole circle
+		(at -37.400 36.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "e1cdd78f-8ae2-481b-85f3-60179ba21818")
+	)
+	(pad "" np_thru_hole circle
+		(at 36.600 -36.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "ccaf3a3a-ad07-42c7-9469-d9986aad6789")
+	)
+	(pad "" np_thru_hole circle
+		(at 36.600 36.000)
+		(size 5.5 5.5)
+		(drill 5.5)
+		(layers "F&B.Cu" "F&B.Mask")
+		(uuid "bf44183b-2043-40e5-9c7f-7ee5d46f6cb9")
+	)
+	(fp_rect
+		(start -61.180 -43.250)
+		(end 61.180 43.250)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "f96c3bf2-d8ac-475d-be60-7bb5299a18fe")
+	)
+	(fp_rect
+		(start -44.900 -43.000)
+		(end -29.900 -29.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "1d607844-6326-48e8-8f29-0e46f0a583a6")
+	)
+	(fp_circle
+		(center -37.400 -36.000)
+		(end -34.650 -36.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "1b6d25ba-d868-4a24-8000-836507d7fd4a")
+	)
+	(fp_rect
+		(start -44.900 29.000)
+		(end -29.900 43.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "9e79fec6-1b9e-4b91-8b2a-1a9087ff1830")
+	)
+	(fp_circle
+		(center -37.400 36.000)
+		(end -34.650 36.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "241acc86-e19c-45b0-bdd8-c8895c74356f")
+	)
+	(fp_rect
+		(start 29.100 -43.000)
+		(end 44.100 -29.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "5fbc930e-8e5d-482a-ac81-d52cd60c11d8")
+	)
+	(fp_circle
+		(center 36.600 -36.000)
+		(end 39.350 -36.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "844fcc37-3b44-46ab-94cd-2cdb255c7cbb")
+	)
+	(fp_rect
+		(start 29.100 29.000)
+		(end 44.100 43.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "76d4dcfb-12a1-4fa1-bf24-47624b703e24")
+	)
+	(fp_circle
+		(center 36.600 36.000)
+		(end 39.350 36.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "92833d0f-c269-4f94-977f-8f746770376e")
+	)
+	(fp_rect
+		(start -53.800 -20.750)
+		(end 61.000 20.750)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "08ae8310-7052-4cc9-a860-91bcae11f503")
+	)
+	(fp_circle
+		(center -41.250 -12.500)
+		(end -32.150 -12.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "d04f7581-0cd7-4a77-918f-1cc091f59764")
+	)
+	(fp_circle
+		(center -41.250 12.500)
+		(end -32.150 12.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "bf12ecdd-f040-4d74-8e42-84cdaae5776d")
+	)
+	(fp_circle
+		(center 49.350 -12.500)
+		(end 58.450 -12.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "7575267b-24f7-4d61-b837-5db898a8a962")
+	)
+	(fp_circle
+		(center 49.350 12.500)
+		(end 58.450 12.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "0231f150-24dc-486b-b75d-5d04946aba0c")
+	)
+	(fp_rect
+		(start 61.180 -4.000)
+		(end 96.180 4.000)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "ae7cec9a-2f44-47bd-ad94-dd914beb9f0b")
+	)
+	(fp_text user "VLP-06V-1"
+		(at 67.180 -5.600 0)
+		(layer "F.Fab")
+		(uuid "1cc5f776-6d37-4f0e-b531-efac090e6ea9")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "MYPMA 12V/10A+5V/1A"
+		(at 0.000 6.000 0)
+		(layer "F.Fab")
+		(uuid "969a0dac-f49c-492a-91b4-b8f03a84005d")
+		(effects
+			(font
+				(size 2.0 2.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "M5 TYP."
+		(at -37.400 38.400 0)
+		(layer "F.Fab")
+		(uuid "78eb5224-92bd-4b41-b04d-8c4b63ac546e")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "MECH. FOOTPRINT - MOUNTING HOLES ONLY"
+		(at 0.000 -8.000 0)
+		(layer "F.Fab")
+		(uuid "31625bc1-d32f-4537-9014-159e38329b02")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "ELECTRICAL VIA P72 PIGTAIL PADS 1-6"
+		(at 0.000 -11.000 0)
+		(layer "F.Fab")
+		(uuid "6da2df3b-0ba5-4d30-a397-64b7f1252234")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -61.290 -43.360)
+		(end 61.290 43.360)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "4d1cc45e-c258-4bef-8fbc-3b736f69dae9")
+	)
+	(fp_circle
+		(center -37.400 -36.000)
+		(end -34.150 -36.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "654f4ad3-9d9b-4c04-b9f2-15d56cd63975")
+	)
+	(fp_circle
+		(center -37.400 36.000)
+		(end -34.150 36.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "7ac2290c-827d-4a37-b870-3c9c0515ac23")
+	)
+	(fp_circle
+		(center 36.600 -36.000)
+		(end 39.850 -36.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "5e1113e2-096a-4689-b905-05a026e422c1")
+	)
+	(fp_circle
+		(center 36.600 36.000)
+		(end 39.850 36.000)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "57e79eb3-304f-4132-ad4f-8f6f2e06db35")
+	)
+	(fp_text user "CABLE"
+		(at 65.180 0.000 0)
+		(layer "F.SilkS")
+		(uuid "6957117e-0dbf-4e80-87db-afe267112fcd")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 61.180 -4.500)
+		(end 98.180 -4.500)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55376f81-2e85-436f-ad53-80005b436df7")
+	)
+	(fp_line
+		(start 61.180 4.500)
+		(end 98.180 4.500)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "37496202-25cb-481b-bbfc-ca66a2191a3a")
+	)
+	(fp_rect
+		(start -61.430 -43.500)
+		(end 61.430 43.500)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "fa307a21-ee33-406c-a4ff-0865b9f1a782")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MYPMA01218RCF-CCB.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

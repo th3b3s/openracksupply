@@ -1,0 +1,311 @@
+	(footprint "NDL2405SC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "2 W isolated regulated DC-DC converter, 18-36 V (24 V nom.), 5 V 400 mA single output, 1 kVDC isolation, 74% typ efficiency, SIP-8 THT, -40 to +85 C")
+		(tags "Murata NDL DC-DC converter isolated SIP THT")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 7.45 0)
+		(layer "F.SilkS")
+		(uuid "ba8caa68-498a-4b9a-b068-465e2b197912")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NDL2405SC"
+		(at 0 -4.65 0)
+		(layer "F.Fab")
+		(uuid "62e49637-c0d3-4d02-984b-3952b253a16c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NDL_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1db782f-1f2d-4991-a629-f15d1b82e189")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2 W isolated regulated DC-DC converter, 18-36 V (24 V nom.), 5 V 400 mA single output, 1 kVDC isolation, 74% typ efficiency, SIP-8 THT, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "583bcfe8-4855-44a3-b1e7-dfcfcbd74c2e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0da3cdb6-544c-4fa0-9fe3-282cdbf5dc45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NDL2405SC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57412c1e-06ad-46a4-b0ef-55543b85b905")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "NDL"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9cd7f91-07a7-4238-ab87-0b24c1c828f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SIP-8, 21.8x9.2x11.1 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e1c3147-8e70-4a2c-a0de-4ab9644a958f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+				(xy -10.9 5)
+				(xy -9.9 6)
+				(xy 10.9 6)
+				(xy 10.9 -3.2)
+				(xy -10.9 -3.2)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "1e77b8ba-4882-4106-9e80-03ff6a3789bb")
+	)
+	(fp_line
+		(start -11.01 -3.31)
+		(end -10.09 -3.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "254b7c02-705d-4785-a75e-302307c9bfaa")
+	)
+	(fp_line
+		(start -2.61 -3.31)
+		(end 0.07 -3.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "19e9f1d4-68bc-4bd6-82fa-7bb06dc87084")
+	)
+	(fp_line
+		(start 10.09 -3.31)
+		(end 11.01 -3.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33f83882-0816-4ee0-b388-196f18b9b21f")
+	)
+	(fp_line
+		(start -11.01 6.11)
+		(end -10.09 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4b43ff0-a238-4292-bacb-d366cc015820")
+	)
+	(fp_line
+		(start -2.61 6.11)
+		(end 0.07 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a8e0e0d-0f6a-4842-8a8e-e53d8b5bf749")
+	)
+	(fp_line
+		(start 10.09 6.11)
+		(end 11.01 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8eea3938-0be4-4c0f-b6c0-5a94c2986892")
+	)
+	(fp_line
+		(start -11.01 -3.31)
+		(end -11.01 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c57689ff-45b3-49fe-bdd6-a0d83e809046")
+	)
+	(fp_line
+		(start 11.01 -3.31)
+		(end 11.01 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c09df4e1-5f40-477a-a72f-8865718abe4d")
+	)
+	(fp_circle
+		(center -10.56 5.76)
+		(end -10.31 5.76)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "3c9c3f7b-c1ed-4fe4-b6b1-a8e33d009d1e")
+	)
+	(fp_line
+		(start -11.15 -3.45)
+		(end 11.15 -3.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f27c647-d4fd-4f8b-9593-58bc588b6f8d")
+	)
+	(fp_line
+		(start 11.15 -3.45)
+		(end 11.15 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dd048a54-4f66-496c-8b87-8638dd71f283")
+	)
+	(fp_line
+		(start 11.15 6.25)
+		(end -11.15 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d8d4b06f-febf-4f3f-87b6-113d8f61226f")
+	)
+	(fp_line
+		(start -11.15 6.25)
+		(end -11.15 -3.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c35dda8d-cfd4-4779-be02-6fcbce5958aa")
+	)
+	(pad "1" thru_hole rect
+		(at -8.89 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c7dfe730-ad92-4cd4-8d2c-5b625eace902")
+	)
+	(pad "2" thru_hole circle
+		(at -6.35 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7f124656-787e-4129-9f3a-f760ee9e9477")
+	)
+	(pad "3" thru_hole circle
+		(at -3.81 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c548ce06-cbaf-4296-b654-8c2e12aea571")
+	)
+	(pad "5" thru_hole circle
+		(at 1.27 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c12b8dea-a8cc-451e-acdd-6b1d5a43a427")
+	)
+	(pad "6" thru_hole circle
+		(at 3.81 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6505e6b9-6919-40b0-b1da-eab790346696")
+	)
+	(pad "7" thru_hole circle
+		(at 6.35 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "50336805-870e-44bf-bbb0-74787dc754ee")
+	)
+	(pad "8" thru_hole circle
+		(at 8.89 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "47dadd82-ffa0-4b44-b941-96e64915ddbf")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NDL2405SC.step"
+		(offset
+			(xyz -8.89 0 -4.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	)

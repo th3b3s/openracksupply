@@ -1,0 +1,309 @@
+	(footprint "MGN1S1212MC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata MGN1 series 1 W isolated GaN gate-drive DC/DC, 12 V input, +12 V 83.3 mA output, 3 kVAC isolation, SMD 14.5x12x4.25 mm, pins 1/2 -Vin, 9/10 0V, 11/12 +Vout, 19/20 +Vin")
+		(tags "DC-DC converter isolated gate-drive Murata MGN1 SMD")
+		(attr smd)
+		(property "Reference" "PS**"
+			(at 0 -8.1 0)
+			(layer "F.SilkS")
+			(uuid "f90fcaa5-7702-4335-ad89-393888693b38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MGN1S1212MC"
+			(at 0 8.1 0)
+			(layer "F.Fab")
+			(uuid "0625e304-23d6-4434-8f1d-e01aa60d08c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedGateDrivePower/KDC_MGN1_PDF_ISOLATEDGATEDRIVEPOWER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15c3d281-2012-4217-9038-d72bfa0138fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "1 W isolated GaN gate-drive DC/DC, 12 V input, +12 V 83.3 mA output, 3 kVAC isolation, SMD 14.5x12x4.25 mm, pins 1/2 -Vin, 9/10 0V, 11/12 +Vout, 19/20 +Vin"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b907cec-7bc2-4f4b-9b34-5a9d76a4260d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "554bf07e-edfc-4221-929b-086c1d1c369b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MGN1S1212MC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e6f37ac-3647-4a78-a964-861134e9f661")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Series" "MGN1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05f02de9-4df8-481b-b83f-cc1bb506909b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "14.5x12x4.25 mm (MGN1S)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "890e683a-b741-46d0-942a-aca8506141ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_poly
+			(pts
+					(xy -6.25 -6)
+					(xy -7.25 -5)
+					(xy -7.25 6)
+					(xy 7.25 6)
+					(xy 7.25 -6)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill none)
+			(layer "F.Fab")
+			(uuid "1de0271e-f3a8-4331-8116-16c4e8c83413")
+		)
+		(fp_line
+			(start -7.36 -6.11)
+			(end -6.45 -6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9d3fdbc5-7134-4a3a-9430-66963a68210c")
+		)
+		(fp_line
+			(start -3.8 -6.11)
+			(end 3.55 -6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8675ee25-cc26-4434-8740-d9560dccb7ea")
+		)
+		(fp_line
+			(start 6.2 -6.11)
+			(end 7.36 -6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "41320212-71c5-4aa3-9825-04af38bcdf11")
+		)
+		(fp_line
+			(start -7.36 6.11)
+			(end -6.45 6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9e066b93-8f3a-40fd-bd49-eb8e8eab4227")
+		)
+		(fp_line
+			(start -3.8 6.11)
+			(end 3.55 6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e6ec35c2-8864-44ed-a3b0-b655c0d29b02")
+		)
+		(fp_line
+			(start 6.2 6.11)
+			(end 7.36 6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3d7c6cc5-3044-4fd0-8a76-8b28e1ce8727")
+		)
+		(fp_line
+			(start -7.36 -6.11)
+			(end -7.36 6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6e4881b8-b8b3-4a55-883c-4c37ae3232ac")
+		)
+		(fp_line
+			(start 7.36 -6.11)
+			(end 7.36 6.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5839038b-1818-41ad-bca0-126c257d46f7")
+		)
+		(fp_circle
+			(center -6.91 -5.76)
+			(end -6.66 -5.76)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "4271fd2a-ecf7-4a5a-892d-07d1cdd16aca")
+		)
+		(fp_line
+			(start -7.5 -6.9)
+			(end 7.5 -6.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6672f14a-112f-40f3-9a89-3746af162e47")
+		)
+		(fp_line
+			(start 7.5 -6.9)
+			(end 7.5 6.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "feff3326-fa0d-4f64-a290-8056dee438ab")
+		)
+		(fp_line
+			(start 7.5 6.9)
+			(end -7.5 6.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "502e4e61-c2b4-46f6-b5b0-4ae427635d65")
+		)
+		(fp_line
+			(start -7.5 6.9)
+			(end -7.5 -6.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2937187d-c8b0-4b24-a25b-f69dd6fc6331")
+		)
+		(pad "1" smd rect
+			(at -5.75 -5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "6d6081f6-c626-4902-ac7a-c84234f0ffee")
+		)
+		(pad "2" smd rect
+			(at -4.5 -5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "cd1b3ab7-c4c1-40eb-90bc-6ce31e8186f2")
+		)
+		(pad "9" smd rect
+			(at 4.25 -5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "ee0a1888-4982-40c3-83e6-972c216ee93d")
+		)
+		(pad "10" smd rect
+			(at 5.5 -5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "69907ebd-3935-4597-a51b-624b0e6c0136")
+		)
+		(pad "11" smd rect
+			(at 5.5 5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "8efaed6d-949a-4c55-8194-3a19590195f0")
+		)
+		(pad "12" smd rect
+			(at 4.25 5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "5475e49e-9f40-407a-82db-73b5ec2380ae")
+		)
+		(pad "19" smd rect
+			(at -4.5 5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "e919082b-117a-43a4-9652-a63930af21df")
+		)
+		(pad "20" smd rect
+			(at -5.75 5.5)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "f77699ed-4f6f-4cb6-ac2e-d3dd406aea41")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/MGN1S1212MC.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

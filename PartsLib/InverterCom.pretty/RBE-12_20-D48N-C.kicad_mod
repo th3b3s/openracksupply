@@ -1,0 +1,241 @@
+	(footprint "RBE-12_20-D48N-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions RBE series RBE-12/20-D48N-C, 240W-class isolated DC-DC converter, 1/8 brick 58.42 x 22.86 mm body, 5 through-hole pins (1,2,3,4,8); holes per datasheet IPC-D-275 Level C (1.4 mm x3, 1.95 mm x2)")
+		(tags "Murata RBE DC-DC converter isolated 1/8 brick 240W")
+	(property "Reference" "PS**"
+		(at 0 -13.4 0)
+		(layer "F.SilkS")
+		(uuid "85cbd368-c0dc-446a-9fbd-2f63397c54bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RBE-12_20-D48N-C"
+		(at 0 13.4 0)
+		(layer "F.Fab")
+		(uuid "ce1d4c34-d2a0-4512-8d48-3c614fd601de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/RBE-12-20-D48_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01058eba-c2c0-4bb9-9b7e-432b81931b24")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Murata Power Solutions RBE series RBE-12/20-D48N-C, 240W-class isolated DC-DC converter, 1/8 brick 58.42 x 22.86 mm body, 5 through-hole pins (1,2,3,4,8); holes per datasheet IPC-D-275 Level C (1.4 mm x3, 1.95 mm x2)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d67f3e0e-a8d3-4d71-9c64-4b85d0396796")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -29.32 -11.54)
+		(end 29.32 -11.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9472dd7b-ccbf-41ef-84ac-c1626544a8c2")
+	)
+	(fp_line
+		(start 29.32 -11.54)
+		(end 29.32 11.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a3d6c34-84f6-4a2c-812d-4afbd6fb4070")
+	)
+	(fp_line
+		(start 29.32 11.54)
+		(end -29.32 11.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4d9a4cd8-c7ec-41d3-bd8e-8f4b207075bf")
+	)
+	(fp_line
+		(start -29.32 11.54)
+		(end -29.32 -11.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0e35159-bb87-4467-82f4-ca784c805f08")
+	)
+	(fp_circle
+		(center -27.61 9.83)
+		(end -27.36 9.83)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "77ac29fa-bcf8-4fa1-b323-6bf1bf2df6f0")
+	)
+	(fp_line
+		(start -29.21 -11.43)
+		(end 29.21 -11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b1ce468-a7c4-4650-b463-a5e7b0b5ee2b")
+	)
+	(fp_line
+		(start 29.21 -11.43)
+		(end 29.21 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7ea03598-5972-44f6-a770-ac320ebbd493")
+	)
+	(fp_line
+		(start 29.21 11.43)
+		(end -27.21 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "971dd1d6-512d-4534-98f1-6417c750b798")
+	)
+	(fp_line
+		(start -27.21 11.43)
+		(end -29.21 9.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f4a4bb0-f64b-48b1-ac44-f412b26154d0")
+	)
+	(fp_line
+		(start -29.21 9.43)
+		(end -29.21 -11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1515d723-dbec-4bbe-972d-32d2dec092f3")
+	)
+	(fp_line
+		(start -29.46 -11.68)
+		(end 29.46 -11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "05cb2f85-5d5b-424a-aa76-48cf68dec631")
+	)
+	(fp_line
+		(start 29.46 -11.68)
+		(end 29.46 11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "20cdecc6-c850-456b-8fb5-85ebcafa52df")
+	)
+	(fp_line
+		(start 29.46 11.68)
+		(end -29.46 11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fde3def9-77a5-4f73-8c20-be256dcc0d81")
+	)
+	(fp_line
+		(start -29.46 11.68)
+		(end -29.46 -11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3217be99-6e1d-4d57-ad22-ce13e669ff91")
+	)
+	(pad "1" thru_hole rect
+		(at -25.4 7.62)
+		(size 2.7 2.7)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d3b5477b-bcf5-4c58-9840-811cf1a3b576")
+	)
+	(pad "2" thru_hole circle
+		(at -25.4 0)
+		(size 2.7 2.7)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7b5c28be-23a5-4366-89f5-781b616895be")
+	)
+	(pad "3" thru_hole circle
+		(at -25.4 -7.62)
+		(size 2.7 2.7)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ca0c7c7f-66d1-4ca5-a445-a7bf07c6b1d4")
+	)
+	(pad "4" thru_hole circle
+		(at 25.4 -7.62)
+		(size 3.2 3.2)
+		(drill 1.95)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ead1cda6-53be-4703-b4c4-798bc806bc11")
+	)
+	(pad "8" thru_hole circle
+		(at 25.4 7.62)
+		(size 3.2 3.2)
+		(drill 1.95)
+		(layers "*.Cu" "*.Mask")
+		(uuid "cb139df3-7961-46cd-8030-66fcea660c91")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/RBE-12_20-D48N-C.step"
+		(offset
+			(xyz -5.98 -0.55 2.28)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+	)

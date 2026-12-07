@@ -1,0 +1,299 @@
+	(footprint "NXE2S1205MC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions NXE2S1205MC, NXE2 series isolated 2W single output SM DC-DC converter, SMD 12.7x10.41x4.41mm, 5-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows")
+		(tags "DC-DC converter isolated SMD power module")
+		(property "Reference" "PS**"
+			(at 0 -7.2 0)
+			(layer "F.SilkS")
+			(uuid "70967798-319c-4bc6-b568-cb6240a6e382")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "NXE2S1205MC"
+			(at 0 7.2 0)
+			(layer "F.Fab")
+			(uuid "52a86b52-7f60-4c95-bcd8-a814d7459072")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NXE2_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fbbceb2-cdff-4e83-b681-a4b403ecbcec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions NXE2S1205MC, NXE2 series isolated 2W single output SM DC-DC converter, SMD 12.7x10.41x4.41mm, 5-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25161253-f50f-406a-979e-ca3b4e6626db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bf286ac-1299-4717-854e-b8f4b053b058")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NXE2S1205MC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "832778ce-d6d1-43fc-8fb0-f247819e0593")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -6.35 -3.35)
+			(end -6.35 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "17d6fc06-8fbe-465e-b83d-e77fdbb45d55")
+		)
+		(fp_line
+			(start 6.35 -3.35)
+			(end 6.35 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "84a80257-8544-4f1a-83e9-a19a62cab54c")
+		)
+		(fp_line
+			(start -6.35 -5.205)
+			(end -4.51 -5.205)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c748098-810a-4779-b121-03f69ecd1072")
+		)
+		(fp_line
+			(start 4.51 -5.205)
+			(end 6.35 -5.205)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7750290b-6f4c-48e2-8d1d-c3d95b947d3c")
+		)
+		(fp_line
+			(start -6.35 5.205)
+			(end -4.51 5.205)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bc670ea1-edd1-4303-b935-ecd8d8db8acd")
+		)
+		(fp_line
+			(start 4.51 5.205)
+			(end 6.35 5.205)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d4e764dc-027c-4b31-b5b6-c922c457a42d")
+		)
+		(fp_circle
+			(center -5.75 4.7)
+			(end -5.55 4.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "c6bfc152-edf6-45d3-9737-2ad6fa56c970")
+		)
+		(fp_line
+			(start -5.35 5.205)
+			(end 6.35 5.205)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "17c483fc-c4c0-466e-b64e-ba3282a32839")
+		)
+		(fp_line
+			(start 6.35 5.205)
+			(end 6.35 -5.205)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9568fbfc-f6d1-468e-a352-431a8b77fa4a")
+		)
+		(fp_line
+			(start 6.35 -5.205)
+			(end -6.35 -5.205)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c09cd99b-a56d-4afd-a3bb-5b5c99239bd1")
+		)
+		(fp_line
+			(start -6.35 -5.205)
+			(end -6.35 4.205)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "255c2a27-5186-4ca7-8215-ef9d3b510c64")
+		)
+		(fp_line
+			(start -6.35 4.205)
+			(end -5.35 5.205)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5809a6af-ce95-478a-8b4d-632480b85e49")
+		)
+		(fp_line
+			(start -6.6 -6.1)
+			(end 6.6 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4bb45924-4512-4edb-add9-56a6ea09e7be")
+		)
+		(fp_line
+			(start 6.6 -6.1)
+			(end 6.6 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f5819df8-9007-459e-9866-18aca1f90cc3")
+		)
+		(fp_line
+			(start 6.6 6.1)
+			(end -6.6 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "80322dab-ea14-4e84-a4be-d7f1a77cd0f3")
+		)
+		(fp_line
+			(start -6.6 6.1)
+			(end -6.6 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "920dd77e-c0c4-4325-9113-3091528ffd17")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "53791a43-7e77-4e5d-a155-7948a29f27fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.81 4.7)
+			(size 1.0 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "e4810dc5-595f-4aeb-b1bb-fad38d0581ac")
+		)
+		(pad "3" smd rect
+			(at -1.27 4.7)
+			(size 1.0 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "cfd03b45-4085-4eb1-9994-3c6dab4f7a6b")
+		)
+		(pad "7" smd rect
+			(at 3.81 4.7)
+			(size 1.0 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "9f6ef78a-886b-49d7-8914-9af6b6ef200a")
+		)
+		(pad "14" smd rect
+			(at -3.81 -4.7)
+			(size 1.0 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "9e39c30f-c1ec-4da3-8671-72f4f5b74ad6")
+		)
+		(pad "8" smd rect
+			(at 3.81 -4.7)
+			(size 1.0 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "fc3225c2-fc46-4653-b111-952470165d79")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/NXE2S1205MC.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

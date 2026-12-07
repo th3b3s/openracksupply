@@ -1,0 +1,280 @@
+(footprint "MYRGM120150B31RB"
+  (version 20260206)
+  (generator "pcbnew")
+  (generator_version "10.0")
+  (layer "F.Cu")
+  (descr "Non-isolated 1.5A step-down mini DC/DC converter (PicoBK MYRGM-B), 2.5-5.5V input, 1.2V fixed output (1.8W), PWM/PFM auto, 3MHz, 3.2x2.5x1.0mm LGA-9, -40 to +105C")
+  (tags "power supply DC-DC converter non-isolated step-down LGA Murata MYRGM")
+  (property "Reference" "PS**"
+    (at 0 -2.3 0)
+    (layer "F.SilkS")
+    (uuid "80c82dc3-727f-45f5-875e-42160021de4e")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "MYRGM120150B31RB"
+    (at 0 2.3 0)
+    (layer "F.Fab")
+    (uuid "5c985996-d974-4b76-a7d4-381d54d6a354")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYRGM-WB_PDF_NONISOLATEDDCDCCONVERTER"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "32ec1c17-d33e-4557-80c8-1bf53eb3a866")
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (property "Description" "Non-isolated 1.5A step-down mini DC/DC converter (PicoBK MYRGM-B), 2.5-5.5V input, 1.2V fixed output (1.8W), PWM/PFM auto, 3MHz, 3.2x2.5x1.0mm LGA-9, -40 to +105C"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "fdc573d6-f7ff-448f-9d05-f780b0493d95")
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+    )
+  )
+  (attr smd)
+  (duplicate_pad_numbers_are_jumpers no)
+  (fp_circle
+    (center -1.42 1.72)
+    (end -1.3199999999999998 1.72)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (fill yes)
+    (layer "F.SilkS")
+    (uuid "13d75544-0362-4edc-a038-77b860f532af")
+  )
+  (fp_line
+    (start -1.25 1.2000000000000002)
+    (end -0.85 1.6)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "adcb2156-b6f6-480b-9db6-74cc9bd69f06")
+  )
+  (fp_line
+    (start -0.85 1.6)
+    (end 1.25 1.6)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "9b116aa1-e7e7-4d1a-9d4c-9d7af9447a4f")
+  )
+  (fp_line
+    (start 1.25 1.6)
+    (end 1.25 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "60e8adb6-334a-4480-a416-789c255719fa")
+  )
+  (fp_line
+    (start 1.25 -1.6)
+    (end -1.25 -1.6)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "dea9d8af-b60e-4cb0-aa1d-a9e5059d2ed5")
+  )
+  (fp_line
+    (start -1.25 -1.6)
+    (end -1.25 1.2000000000000002)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3ddc4dfd-5454-4d36-9c37-fda4c3fbf509")
+  )
+  (fp_line
+    (start -1.51 -1.86)
+    (end 1.51 -1.86)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4d113488-f2de-464c-bd7e-aa804c7cdeba")
+  )
+  (fp_line
+    (start 1.51 -1.86)
+    (end 1.51 1.86)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "580aec47-c3fa-4f84-a522-b2cd2dcd0f17")
+  )
+  (fp_line
+    (start 1.51 1.86)
+    (end -1.51 1.86)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "8a7921f9-8985-48ad-85ed-fd8cb8a1dee9")
+  )
+  (fp_line
+    (start -1.51 1.86)
+    (end -1.51 -1.86)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "7d761b8c-c385-4059-bc28-7dd597efc5cb")
+  )
+  (pad "1" smd rect
+    (at -1.1275 1.35)
+    (size 0.255 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "71b9427d-8bed-48c5-9a40-98a18ff18e73")
+  )
+  (pad "2" smd rect
+    (at -1.1275 0.9)
+    (size 0.255 0.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "1642ff0b-335e-4081-8afa-2c5588912a77")
+  )
+  (pad "3" smd rect
+    (at -1.1275 0.45)
+    (size 0.255 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "e4bd4b20-637b-447c-a126-477680d69e70")
+  )
+  (pad "4" smd rect
+    (at 1.1275 0.45)
+    (size 0.255 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "8358c087-d960-45b7-b19d-1c009b972475")
+  )
+  (pad "5" smd rect
+    (at 1.1275 0.9)
+    (size 0.255 0.2)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "df63409c-52e9-4331-9b37-44393ac3c7b0")
+  )
+  (pad "6" smd rect
+    (at 1.1275 1.35)
+    (size 0.255 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "5b25d1fd-2bcb-4721-9b0e-ad9a4fc04316")
+  )
+  (pad "7" smd custom
+    (at 0.0 0.865)
+    (size 0.1 0.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "d2d5fed0-3de7-4c02-a665-9384446e2619")
+    (options
+      (clearance outline)
+      (anchor rect)
+    )
+    (primitives
+      (gr_poly
+        (pts
+        (xy 0.8000 0.6350)
+        (xy -0.8000 0.6350)
+        (xy -0.8000 -0.6350)
+        (xy -0.2500 -0.6350)
+        (xy -0.2500 -0.8450)
+        (xy 0.2500 -0.8450)
+        (xy 0.2500 -0.6350)
+        (xy 0.8000 -0.6350)
+        )
+        (width 0)
+        (fill yes)
+      )
+    )
+  )
+  (pad "8" smd custom
+    (at -0.775 -0.775)
+    (size 0.1 0.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "b05da397-c269-4ad2-b9ef-ea28dfd231b2")
+    (options
+      (clearance outline)
+      (anchor rect)
+    )
+    (primitives
+      (gr_poly
+        (pts
+        (xy 0.3750 0.7250)
+        (xy -0.3750 0.7250)
+        (xy -0.3750 0.1250)
+        (xy -0.4800 0.1250)
+        (xy -0.4800 -0.1250)
+        (xy -0.3750 -0.1250)
+        (xy -0.3750 -0.7250)
+        (xy 0.3750 -0.7250)
+        )
+        (width 0)
+        (fill yes)
+      )
+    )
+  )
+  (pad "9" smd custom
+    (at 0.775 -0.775)
+    (size 0.1 0.1)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (uuid "d12bfab3-3dff-4e37-8ed8-de21aa38c232")
+    (options
+      (clearance outline)
+      (anchor rect)
+    )
+    (primitives
+      (gr_poly
+        (pts
+        (xy -0.3750 0.7250)
+        (xy 0.3750 0.7250)
+        (xy 0.3750 0.1250)
+        (xy 0.4800 0.1250)
+        (xy 0.4800 -0.1250)
+        (xy 0.3750 -0.1250)
+        (xy 0.3750 -0.7250)
+        (xy -0.3750 -0.7250)
+        )
+        (width 0)
+        (fill yes)
+      )
+    )
+  )
+  (model "${KIPRJMOD}/PartsLib/3D/MYRGM120150B31RB.stp"
+    (offset
+      (xyz 0 0 0)
+    )
+    (rotate
+      (xyz -90 0 -90)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+  )
+)

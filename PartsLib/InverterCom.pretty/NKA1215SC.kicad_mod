@@ -1,0 +1,291 @@
+	(footprint "NKA1215SC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "1 W isolated unregulated dual output DC-DC converter, 12 V input (10.8-13.2 V (12 V nom.)), ±15 V ±33 mA, 3 kVDC isolation, 82% typ efficiency, SIP-6 THT, -40 to +85 C")
+		(tags "Murata NKA DC-DC converter isolated THT power supply")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 6.6 -2.65 0)
+		(layer "F.SilkS")
+		(uuid "658e1816-7852-4e3f-a1c4-d055a11bf093")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NKA1215SC"
+		(at 6.6 6.1 0)
+		(layer "F.Fab")
+		(uuid "1910503b-936d-463d-bd5b-f6ef81351bcf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NKA_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1588ac70-d4d1-44b7-aa1e-4686bf33e425")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "1 W isolated unregulated dual output DC-DC converter, 12 V input (10.8-13.2 V (12 V nom.)), ±15 V ±33 mA, 3 kVDC isolation, 82% typ efficiency, SIP-6 THT, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f09ec3e-0def-4bb4-aed5-db24d436a434")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97f87e62-cf24-4051-887f-89667dbd9ebe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NKA1215SC"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39b816ad-bee5-4e44-ba4e-b25f2a1d5168")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "NKA"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afaf94bb-c01e-4bb3-99fc-bb58c049efa2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SIP-6 THT (pins 1,2,4,5,6 fitted), 16.55x5.95x7.55 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ac6970e-1169-40da-ae47-adc567ee8a92")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -1.675 -0.25)
+		(end -0.675 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f5d31854-63b2-4abd-b94f-81606e9269bc")
+	)
+	(fp_line
+		(start -0.675 -1.25)
+		(end 14.875 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b0ca2b8a-56dd-47a5-acd9-23bc3f480985")
+	)
+	(fp_line
+		(start 14.875 -1.25)
+		(end 14.875 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25a5ba62-48c0-4ce2-82e5-8ad59017b056")
+	)
+	(fp_line
+		(start 14.875 4.7)
+		(end -1.675 4.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9ed15a7e-a5be-49a1-a4f4-612c62e3342b")
+	)
+	(fp_line
+		(start -1.675 4.7)
+		(end -1.675 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5a31dbe7-bb45-4406-be8f-dc734e536e50")
+	)
+	(fp_line
+		(start -1.785 -1.36)
+		(end 14.985 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06268c5f-bea3-4f56-9163-4716984c9397")
+	)
+	(fp_line
+		(start 14.985 -1.36)
+		(end 14.985 4.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06562d8c-be1e-4412-bf27-3b99595988a9")
+	)
+	(fp_line
+		(start 14.985 4.81)
+		(end -1.785 4.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0154de72-0c19-4ba1-88ea-90317511dc24")
+	)
+	(fp_line
+		(start -1.785 4.81)
+		(end -1.785 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed02d5c1-e925-4ea5-9132-594707a4b0e0")
+	)
+	(fp_circle
+		(center -1.325 0)
+		(end -1.175 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "f13ac20b-aa1e-4089-8327-ee33c1cac395")
+	)
+	(fp_line
+		(start -1.925 -1.5)
+		(end 15.125 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "21eea30b-7906-4d56-b07a-c8b3568ebae3")
+	)
+	(fp_line
+		(start 15.125 -1.5)
+		(end 15.125 4.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5fffa692-f54e-42b7-8688-cbac838e4366")
+	)
+	(fp_line
+		(start 15.125 4.95)
+		(end -1.925 4.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d95c8738-9549-4501-90c1-9ddb6f182473")
+	)
+	(fp_line
+		(start -1.925 4.95)
+		(end -1.925 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d2dab59f-962a-4b14-a1d6-580232bc1ec8")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "14f30bf6-919e-4b10-a510-c8f145402d80")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "198c73ca-ff94-4edb-b741-af8858e3cb84")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fe50553f-1276-4264-8d25-831f0faafa16")
+	)
+	(pad "5" thru_hole circle
+		(at 10.16 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "829ab4f9-217a-4921-a955-702690f16fbd")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "525f82c2-862c-4808-b51b-1d0e34364aeb")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NKA1215SC.step"
+		(offset
+			(xyz 0 0 -4.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	)

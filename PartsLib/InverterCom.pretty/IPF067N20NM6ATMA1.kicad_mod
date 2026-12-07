@@ -1,0 +1,325 @@
+	(footprint "IPF067N20NM6ATMA1"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Infineon IPF067N20NM6ATMA1, N-Channel MOSFET, 200 V, RDS(on) max 6.7 mΩ, ID 138 A, OptiMOS™ 6, D²PAK 7pin (PG-TO263-7)")
+		(tags "MOSFET N-Channel D2PAK PG-TO263-7 TO-263")
+		(property "Reference" "Q**"
+			(at 0 -9.5 0)
+			(layer "F.SilkS")
+			(uuid "65ffb290-8630-42fe-a566-ac35fc7a19ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "IPF067N20NM6ATMA1"
+			(at 0 9.5 0)
+			(layer "F.Fab")
+			(uuid "2ea89801-9d58-4d43-b44f-2cd4ab4d72f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipf067n20nm6-datasheet-en.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d56e0ff-97c5-428a-b8f3-1c7b1d55268a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Infineon IPF067N20NM6ATMA1, N-Channel MOSFET, 200 V, RDS(on) max 6.7 mΩ, ID 138 A, OptiMOS™ 6, D²PAK 7pin (PG-TO263-7)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfa94763-4d45-4177-b533-b2bc0e36c678")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c05d5653-2174-4318-a6e2-4468132a5f5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "IPF067N20NM6ATMA1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "640dbbd9-712b-40aa-9bf1-7bf6fcb16f42")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -5.6 -5.5)
+			(end -5.6 3.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ab0c0ea-1e5f-4f7e-b7ac-bee8433e1d7f")
+		)
+		(fp_line
+			(start 5.6 -5.5)
+			(end 5.6 3.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "77d06e4e-cf65-498d-8773-b3b7bf62b6ea")
+		)
+		(fp_line
+			(start -5.6 3.5)
+			(end -4.5 3.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7e1dff52-cbc5-46dc-9f93-0f03d8001822")
+		)
+		(fp_line
+			(start 4.5 3.5)
+			(end 5.6 3.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5a6656c4-cc94-433a-825e-ce56826f8186")
+		)
+		(fp_circle
+			(center -5.0 5.775)
+			(end -4.85 5.775)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "db7f228a-0b1b-424c-b1e8-e7f341b4f506")
+		)
+		(fp_poly
+			(pts
+				(xy -5.0 0.25) (xy -4.0 1.25) (xy 5.0 1.25) (xy 5.0 -8.0) (xy -5.0 -8.0)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "62375756-16f3-46f8-8137-1fd92fd5d9e3")
+		)
+		(fp_line
+			(start -4.25 -7.15)
+			(end 4.25 -7.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "867696e3-48f9-40a7-828f-ae2ee33d8d3f")
+		)
+		(fp_line
+			(start 4.25 -7.15)
+			(end 4.25 0.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7689d00e-8fa6-46e8-b26b-909abd476bce")
+		)
+		(fp_line
+			(start 4.25 0.4)
+			(end -4.25 0.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "66b8c74d-600a-4ccd-8536-19a175bf870e")
+		)
+		(fp_line
+			(start -4.25 0.4)
+			(end -4.25 -7.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aef0e9d1-41e6-48f7-9530-c050d2a90120")
+		)
+		(fp_line
+			(start -5.65 -8.325)
+			(end 5.65 -8.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0cd2033b-b258-470d-8f06-e0283a2cb847")
+		)
+		(fp_line
+			(start 5.65 -8.325)
+			(end 5.65 8.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "acc097b0-b500-4254-a865-c342fcc5d57a")
+		)
+		(fp_line
+			(start 5.65 8.325)
+			(end -5.65 8.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5c8fc2e9-e5c8-46ef-b557-b0e30417d719")
+		)
+		(fp_line
+			(start -5.65 8.325)
+			(end -5.65 -8.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "73cd5880-43d3-4a12-8e72-a14b528c1d5d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -3.375 0)
+			(layer "F.Fab")
+			(uuid "805b4753-8b16-4163-9a4d-24271f98e513")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.81 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "1b1dec39-a2a8-455a-a856-d0044f686bd0")
+		)
+		(pad "2" smd rect
+			(at -2.54 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "9b577a93-f62b-4a81-9377-49c33e921992")
+		)
+		(pad "3" smd rect
+			(at -1.27 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "42e3f2da-3929-4788-b720-3d38faee6a8b")
+		)
+		(pad "5" smd rect
+			(at 1.27 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "a4a4fb76-472e-49c1-b481-73e4c9d8cb61")
+		)
+		(pad "6" smd rect
+			(at 2.54 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "4ad1f4a8-fa2a-4ebe-b002-4a19825307c1")
+		)
+		(pad "7" smd rect
+			(at 3.81 5.775)
+			(size 0.8 4.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin -0.05)
+			(solder_paste_margin -0.05)
+			(uuid "ca4132b3-1427-47e5-bccf-e604be5d8b01")
+		)
+		(pad "4" smd rect
+			(at 0 -3.375)
+			(size 10.8 9.4)
+			(layers "F.Cu" "F.Mask")
+			(solder_mask_margin -0.05)
+			(uuid "fb183ed1-317f-4ad6-8e1d-a589283368b3")
+		)
+		(pad "" smd rect
+			(at -2.75 -5.775)
+			(size 5.2 4.5)
+			(layers "F.Paste")
+			(uuid "02f7a507-e3b2-485e-954b-3ed7643fe7ac")
+		)
+		(pad "" smd rect
+			(at -2.75 -0.975)
+			(size 5.2 4.5)
+			(layers "F.Paste")
+			(uuid "3249bcd9-1cc3-4623-8eb0-1e4c1800be11")
+		)
+		(pad "" smd rect
+			(at 2.75 -5.775)
+			(size 5.2 4.5)
+			(layers "F.Paste")
+			(uuid "2b8229ff-7334-4ee5-b8c4-6b8ea052551c")
+		)
+		(pad "" smd rect
+			(at 2.75 -0.975)
+			(size 5.2 4.5)
+			(layers "F.Paste")
+			(uuid "f83ffdc9-5181-4432-8f8f-fd1f9883d9c0")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/IPF067N20NM6ATMA1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

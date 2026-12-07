@@ -1,0 +1,295 @@
+	(footprint "NMR100C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Isolated 1 W single-output unregulated DC-DC converter, 5 V input (4.5-5.5 V (5 V nom.)), 5 V 200 mA output, 1 kVDC isolation (hi-pot tested), 69 % min efficiency, 7-pin SIP (pins 1,2,4,6), 19.5 x 6.0 x 10.0 mm, -40 to +85 C")
+		(tags "Murata NMR DC-DC converter isolated 1W SIP THT power supply")
+		(attr through_hole exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 7.82 -6.27 0)
+		(layer "F.SilkS")
+		(uuid "69a781be-6617-402c-910f-1fad376118e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "NMR100C"
+		(at 7.82 2.53 0)
+		(layer "F.Fab")
+		(uuid "9b8ed723-6612-4002-ac38-588c92fdf36a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NMR_PDF_ISOLATEDDCDCCONVERTER"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f453ed03-7829-44b7-b5f2-ada52e12c9c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Isolated 1 W single-output unregulated DC-DC converter, 5 V input (4.5-5.5 V (5 V nom.)), 5 V 200 mA output, 1 kVDC isolation (hi-pot tested), 69 % min efficiency, 7-pin SIP (pins 1,2,4,6), 19.5 x 6.0 x 10.0 mm, -40 to +85 C"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0900e1fc-431b-4cad-9e0c-7fbfa19d55e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e675589-b857-48b6-bb06-54face7135d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "NMR100C"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a02bb1e6-4fed-4f38-a468-dd58cdb4807f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Series" "NMR"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eecc188c-7a2b-45f7-b9e3-999c6dc2bd10")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Package" "SIP-7 (pins 1,2,4,6 fitted), 19.5x6.0x10.0 mm"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a33c1d6e-f29d-4d8b-bcf4-4055ac0e59bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(fp_line
+		(start -1.93 0.13)
+		(end -0.93 1.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3c4b7f4-a2fe-4068-9e9c-63350ee78014")
+	)
+	(fp_line
+		(start -0.93 1.13)
+		(end 17.57 1.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2d601546-05e8-4fa7-aa71-d23d1674e4fb")
+	)
+	(fp_line
+		(start 17.57 1.13)
+		(end 17.57 -4.87)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7a1de7f7-9301-4910-9a43-a3083d71dcd4")
+	)
+	(fp_line
+		(start 17.57 -4.87)
+		(end -1.93 -4.87)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be71a7b6-4450-4beb-8415-d2134de1d83a")
+	)
+	(fp_line
+		(start -1.93 -4.87)
+		(end -1.93 0.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91069580-73f3-489f-91d6-ac772ff3d833")
+	)
+	(fp_text user "%R"
+		(at 7.82 -1.87 0)
+		(layer "F.Fab")
+		(uuid "a68accc4-c00b-490d-9a7f-35a3a8ac0c1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.04 -4.98)
+		(end 17.68 -4.98)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ec5a8a4-8cdf-433a-9fae-f1287af77a9f")
+	)
+	(fp_line
+		(start 17.68 -4.98)
+		(end 17.68 1.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "883af867-b698-4029-96e5-69e6caa11978")
+	)
+	(fp_line
+		(start 17.68 1.24)
+		(end -2.04 1.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c853688-83e0-4737-a298-2261949b3012")
+	)
+	(fp_line
+		(start -2.04 1.24)
+		(end -2.04 -4.98)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bdae7a6a-fd73-48fb-b6fe-7c79efef45b1")
+	)
+	(fp_circle
+		(center -1.4 0)
+		(end -1.25 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "be440529-7c9c-4186-8e3c-afed63c47cb0")
+	)
+	(fp_line
+		(start -2.18 -5.12)
+		(end 17.82 -5.12)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "652300b4-9d27-4db7-aeff-7c4b7676466d")
+	)
+	(fp_line
+		(start 17.82 -5.12)
+		(end 17.82 1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a50daa87-caa7-43f9-af22-db9d7a5e7586")
+	)
+	(fp_line
+		(start 17.82 1.38)
+		(end -2.18 1.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b27101f2-ed93-448c-b929-83cb76c2f115")
+	)
+	(fp_line
+		(start -2.18 1.38)
+		(end -2.18 -5.12)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "68561447-a564-4846-82be-1f9e6e9c7234")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "ebb0e2af-f8e5-4b3d-9c5e-5161c27fc8e5")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "59535232-ff78-4680-80d2-82563ef895b5")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d4005810-664f-417e-beb6-c86ea29d4cf1")
+	)
+	(pad "6" thru_hole circle
+		(at 12.7 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d0d77222-f155-43fb-a689-8ca4fc93c6ec")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NMR100C.step"
+		(offset
+			(xyz 0 0 -4.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	)

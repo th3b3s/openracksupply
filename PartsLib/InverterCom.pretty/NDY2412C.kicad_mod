@@ -1,0 +1,320 @@
+	(footprint "NDY2412C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "3 W isolated regulated DC-DC converter, 24 V input (18-36 V), 12 V 250 mA single output, 1 kVDC isolation, 80 % min efficiency, DIP-24 (8 leads) THT, -40 to +85 C")
+		(tags "Murata NDY DC-DC converter isolated DIP THT")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 -17.4 0)
+		(layer "F.SilkS")
+		(uuid "781dcc9a-cc4f-40e3-91eb-e4acb29c7e6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NDY2412C"
+		(at 0 17.4 0)
+		(layer "F.Fab")
+		(uuid "ee924a87-6fbc-4492-8a99-ea706f421317")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NDY_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c0edd58-52a9-46db-b2f8-b6aa54cc3bf1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "3 W isolated regulated DC-DC converter, 24 V input (18-36 V), 12 V 250 mA single output, 1 kVDC isolation, 80 % min efficiency, DIP-24 (8 leads) THT, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a202d873-d7a6-432d-b54a-ea3d3ad6f8b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83aab441-8b10-4c40-90fb-a1cfa7d45543")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "NDY2412C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "09e43050-842a-46a2-9557-d49ffc036026")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "NDY"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c75cc906-5b50-4fa3-ae26-df0c9b689616")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -7.44 -16.24)
+		(end 7.44 -16.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c508868f-067c-4e3a-8f8f-aed175d95893")
+	)
+	(fp_line
+		(start -7.44 16.24)
+		(end 7.44 16.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ea536f39-5a62-4d04-bab1-20863893d636")
+	)
+	(fp_line
+		(start -7.44 -16.24)
+		(end -7.44 -15.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "babc57b7-7367-491c-99b2-5049d5979cff")
+	)
+	(fp_line
+		(start -7.44 -12.77)
+		(end -7.44 7.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a253df2a-7ace-47f1-8f7e-d6d3a2ef29cd")
+	)
+	(fp_line
+		(start -7.44 15.17)
+		(end -7.44 16.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49ad33a6-966d-40a2-a6d9-9d919618e1a4")
+	)
+	(fp_line
+		(start 7.44 -16.24)
+		(end 7.44 -15.17)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1cbefa1-ebfe-4b0f-ab03-967cd876ea11")
+	)
+	(fp_line
+		(start 7.44 -12.77)
+		(end 7.44 7.69)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78c710f1-02e3-4763-9f22-8c40e6fdb36d")
+	)
+	(fp_line
+		(start 7.44 15.17)
+		(end 7.44 16.24)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a7d2774c-b996-4089-8a45-167c09dba240")
+	)
+	(fp_circle
+		(center -8.5 -15.6)
+		(end -8.35 -15.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "52b2db82-4bab-418b-83e4-48d989810b03")
+	)
+	(fp_line
+		(start -7.33 -15.13)
+		(end -6.33 -16.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "97ae20e9-78c6-4b84-a0f5-59b86598dc71")
+	)
+	(fp_line
+		(start -6.33 -16.13)
+		(end 7.33 -16.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3005273f-d0c1-41d3-9fb2-dbe603c5b50c")
+	)
+	(fp_line
+		(start 7.33 -16.13)
+		(end 7.33 16.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be74bd5e-3983-45f2-b6a3-e8cc75a8d5fe")
+	)
+	(fp_line
+		(start 7.33 16.13)
+		(end -7.33 16.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c1ed6708-e4a0-45e0-b08b-6e90d163c7a6")
+	)
+	(fp_line
+		(start -7.33 16.13)
+		(end -7.33 -15.13)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf6f0a0f-a8ed-4ae1-ba6a-5eb37115529c")
+	)
+	(fp_rect
+		(start -8.87 -16.38)
+		(end 8.87 16.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "953d12aa-1c9c-48fb-b0d9-92af582d3c02")
+	)
+	(pad "1" thru_hole rect
+		(at -7.62 -13.97)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "21f56763-6980-4e26-9def-2e346f338e02")
+	)
+	(pad "10" thru_hole circle
+		(at -7.62 8.89)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0f46f954-ed0c-4282-8b4a-a6ae25039722")
+	)
+	(pad "11" thru_hole circle
+		(at -7.62 11.43)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8d637218-e2d8-494c-8f04-5cd52369716e")
+	)
+	(pad "12" thru_hole circle
+		(at -7.62 13.97)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "952155eb-7fba-4928-a9d6-6ed114b8bb1c")
+	)
+	(pad "24" thru_hole circle
+		(at 7.62 -13.97)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "245a983b-9477-4746-93c1-275a159e8a26")
+	)
+	(pad "15" thru_hole circle
+		(at 7.62 8.89)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8b4df09a-b881-4aa2-aeb2-2ba197fc8bf3")
+	)
+	(pad "14" thru_hole circle
+		(at 7.62 11.43)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b797557b-4e90-4281-a9d1-3652ecb4566b")
+	)
+	(pad "13" thru_hole circle
+		(at 7.62 13.97)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39f2d936-6f4e-4eca-b7d9-3f8bead3de9c")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/NDY2412C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

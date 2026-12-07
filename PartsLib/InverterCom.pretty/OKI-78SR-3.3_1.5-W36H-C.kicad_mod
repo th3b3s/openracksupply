@@ -1,0 +1,277 @@
+	(footprint "OKI-78SR-3.3_1.5-W36H-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Non-isolated switching regulator DC-DC (78xx replacement), 7-36 VDC input, 3.3 V 1.5 A output (4.95 W), SIP-3 THT (horizontal mount), 85.5% typ efficiency, -40 to +85 C")
+		(tags "Murata OKI-78SR DC-DC converter non-isolated switching regulator THT power supply SIP")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 -16.64 0)
+		(layer "F.SilkS")
+		(uuid "b935f463-f2eb-4bb6-b16d-8b5a00c66fb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OKI-78SR-3.3/1.5-W36H-C"
+		(at 0 2.66 0)
+		(layer "F.Fab")
+		(uuid "0c6971c3-b74a-4db2-93ac-6cd45ca1b9f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/OKI-78SR_PDF_NONISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0181c305-2d3d-4ea9-b0ee-ad70fb529e0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Non-isolated switching regulator DC-DC (78xx replacement), 7-36 VDC input, 3.3 V 1.5 A output (4.95 W), SIP-3 THT (horizontal mount), 85.5% typ efficiency, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "206f0569-5aa7-4620-b615-bd8861b82dca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4610645e-fe28-4654-963a-02a136b89c97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "OKI-78SR-3.3/1.5-W36H-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dddac088-c9ee-484f-8b00-8cd2d11955b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "OKI-78SR"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "21aca26c-7a14-4150-99ea-a81e528485a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SIP-3 THT horizontal mount, 10.4x16.5x8.64 mm (0.41x0.65x0.34 in)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7f09877-94e3-4e25-969f-198424385231")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start 4.2 1.26)
+		(end -5.2 1.26)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03290021-3ad4-40f7-aef6-f3477b29ac9d")
+	)
+	(fp_line
+		(start -5.2 1.26)
+		(end -5.2 -15.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dfef5978-162d-476e-a881-a42ceecab251")
+	)
+	(fp_line
+		(start -5.2 -15.24)
+		(end 5.2 -15.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f4be297-4415-4b79-9402-bb20e996b790")
+	)
+	(fp_line
+		(start 5.2 -15.24)
+		(end 5.2 0.26)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14ba421a-dc56-4de5-95a9-a2d3bc64f244")
+	)
+	(fp_line
+		(start 5.2 0.26)
+		(end 4.2 1.26)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "08a23fd7-daae-4ab8-b441-be5a0b268b0c")
+	)
+	(fp_line
+		(start -5.31 -15.35)
+		(end 5.31 -15.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c118cc60-91d3-430d-8174-ecd5659cd814")
+	)
+	(fp_line
+		(start 5.31 -15.35)
+		(end 5.31 1.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2909cede-0d90-4df8-8d03-521f70d7960c")
+	)
+	(fp_line
+		(start 5.31 1.37)
+		(end -5.31 1.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1048906-95a5-4c28-8571-5fd891c16462")
+	)
+	(fp_line
+		(start -5.31 1.37)
+		(end -5.31 -15.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05bf3d5c-6c50-470c-a3cd-2901cb9ac720")
+	)
+	(fp_circle
+		(center 3.84 0)
+		(end 3.99 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "18d65c5e-e194-4258-9e5f-7a496147a8f4")
+	)
+	(fp_line
+		(start -5.46 -15.5)
+		(end 5.46 -15.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "09907ff0-e4ae-40e7-ba29-e8806d0d2bb7")
+	)
+	(fp_line
+		(start 5.46 -15.5)
+		(end 5.46 1.52)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84842d93-47fb-4cf0-a1f9-f79dedc6e362")
+	)
+	(fp_line
+		(start 5.46 1.52)
+		(end -5.46 1.52)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f25d6a0c-7f3b-4c4f-8c06-af04759c597d")
+	)
+	(fp_line
+		(start -5.46 1.52)
+		(end -5.46 -15.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "70b88353-e3f3-405d-bdb7-1496014ccd43")
+	)
+	(pad "1" thru_hole rect
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5ec2f748-6958-44e9-9b9e-9534f4e0300e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4e8aed1d-0831-4254-99df-9f1cf738f69c")
+	)
+	(pad "3" thru_hole circle
+		(at -2.54 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "55615415-e5a0-423e-b602-f3601c187528")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/OKI-78SR-3.3_1.5-W36H-C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	)

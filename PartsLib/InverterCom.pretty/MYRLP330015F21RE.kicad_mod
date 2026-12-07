@@ -1,0 +1,277 @@
+	(footprint "MYRLP330015F21RE"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata MYRLP330015F21RE, MYRLP series PicoBK ultra-low quiescent current inductor built-in PFM synchronous step-down DC/DC converter, 3.8-6 V input, 3.3 V output 150 mA (0.495 W), non-isolated, SMD 2.5x2.0x1.0 mm LGA-8 land pattern + dissipation pad, 0.35x0.375 mm pads 0.55 mm pitch, 2.9x2.25 mm overall land, no CL discharge function (RE), pins 1=Lx 2=GND 3=VOUT 4=CE 5=NC 6=VIN 7=L1 8=L2 9=EP. Murata reference stencil (metal mask) apertures: 0.3x0.3mm small pads, 0.325x2.05mm bars, 1.2x0.8mm dissipation pad (paste layers default to copper land).")
+		(tags "DC-DC converter buck step-down SMD LGA power module PicoBK")
+		(property "Reference" "PS**"
+			(at 0 -1.9 0)
+			(layer "F.SilkS")
+			(uuid "6d725049-db79-4eb1-aeda-3da86b0132ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MYRLP330015F21RE"
+			(at 0 1.9 0)
+			(layer "F.Fab")
+			(uuid "bc56f0b8-fbda-4af4-83b2-f89d54d3b431")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYRLP-F_PDF_NONISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b2e8bdb-bfbe-4540-91cb-a8ddd283560c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata MYRLP330015F21RE, MYRLP series PicoBK ultra-low quiescent current inductor built-in PFM synchronous step-down DC/DC converter, 3.8-6 V input, 3.3 V output 150 mA (0.495 W), non-isolated, SMD 2.5x2.0x1.0 mm LGA-8 land pattern + dissipation pad, 0.35x0.375 mm pads 0.55 mm pitch, 2.9x2.25 mm overall land, no CL discharge function (RE), pins 1=Lx 2=GND 3=VOUT 4=CE 5=NC 6=VIN 7=L1 8=L2 9=EP. Murata reference stencil (metal mask) apertures: 0.3x0.3mm small pads, 0.325x2.05mm bars, 1.2x0.8mm dissipation pad (paste layers default to copper land)."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20441114-9b2a-44ec-bba2-5523ea08bd08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "661eacc7-6fbb-4a11-86d1-b1d0f58a5003")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MYRLP330015F21RE"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80e10057-fe65-4624-862f-5b1ab96f953f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Series" "MYRLP"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6df0a4e-ad24-4c24-8c7b-5d7f6bed5f87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_line
+			(start -0.75 -1.0)
+			(end 1.25 -1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f666f9d0-301a-49d1-bfe8-158fc5c184ec")
+		)
+		(fp_line
+			(start 1.25 -1.0)
+			(end 1.25 1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9b089051-bb1d-4763-a0c0-1597183551ac")
+		)
+		(fp_line
+			(start 1.25 1.0)
+			(end -1.25 1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f80838c7-2c61-4511-9078-d38da476cb9d")
+		)
+		(fp_line
+			(start -1.25 1.0)
+			(end -1.25 -0.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "00e12bf0-0bc1-4c99-b325-c9a8db79d182")
+		)
+		(fp_line
+			(start -1.25 -0.5)
+			(end -0.75 -1.0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6eee18d1-dfd3-4655-b4af-cd48ded8e715")
+		)
+		(fp_circle
+			(center -1.6 -1.35)
+			(end -1.5 -1.35)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "896e781d-0fd4-46f8-a86d-2fbdbdbb2d0c")
+		)
+		(fp_line
+			(start -1.75 -1.425)
+			(end 1.75 -1.425)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b53fd691-253c-4f89-9800-17f670281f09")
+		)
+		(fp_line
+			(start 1.75 -1.425)
+			(end 1.75 1.425)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c788f1a5-2825-448d-9246-efd91fc2d799")
+		)
+		(fp_line
+			(start 1.75 1.425)
+			(end -1.75 1.425)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "753c8359-1e45-4503-990b-51097f21b9cd")
+		)
+		(fp_line
+			(start -1.75 1.425)
+			(end -1.75 -1.425)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c790b9d9-9882-4e64-864c-1b231fba994f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "865ce54b-7ac9-48c3-b646-7c0c746e0625")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.1)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.55 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "820fab1b-4b86-4cc9-a010-1f17e9f91131")
+		)
+		(pad "2" smd rect
+			(at 0.0 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "21af852b-3c32-47ea-9e48-07bf20a90a27")
+		)
+		(pad "3" smd rect
+			(at 0.55 -0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "3238b87d-8dda-4fe3-9de2-63b9fdb19b8c")
+		)
+		(pad "4" smd rect
+			(at 0.55 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "d3d00db7-c0ca-4fe1-9739-da31b9c4e735")
+		)
+		(pad "5" smd rect
+			(at 0.0 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ea4023d1-b3fa-4bb0-9e96-aabd0a2f20dc")
+		)
+		(pad "6" smd rect
+			(at -0.55 0.9375)
+			(size 0.35 0.375)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ffcfae5e-80ad-46e3-8b24-0811b855af7b")
+		)
+		(pad "7" smd rect
+			(at -1.25 0.0)
+			(size 0.4 2.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "86d0fb60-c15a-4eed-944c-280b5e8d41f5")
+		)
+		(pad "8" smd rect
+			(at 1.25 0.0)
+			(size 0.4 2.1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "01d6ee54-620b-4983-a744-834bda7d95a6")
+		)
+		(pad "9" smd rect
+			(at 0.0 0.0)
+			(size 1.3 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ac10f664-c58f-45a4-a380-f269d2f23faf")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/MYRLP330015F21RE.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

@@ -1,0 +1,302 @@
+(footprint "MEV1S1205DC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MEV series 1W single-output isolated DC-DC converter, DIP package (Murata 19.50 x 9.80 x 6.8 mm), pin 1 = -VIN, 7 = NC, 8 = +VOUT, 10 = -VOUT, 14 = +VIN; datasheet KDC_MEV recommended footprint, holes 1.00-1.15mm dia, 2.54mm pitch")
+	(tags "Murata MEV DC-DC converter isolated DIP single")
+	(property "Reference" "PS**"
+		(at 7.620 -2.790 0)
+		(layer "F.SilkS")
+		(uuid "0819e46b-2df7-436a-9977-abee928577d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MEV1S1205DC"
+		(at 7.620 10.410 0)
+		(layer "F.Fab")
+		(uuid "58bd504c-5150-4ea7-9c76-91c0334de0d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_MEV_PDF_ISOLATEDDCDCCONVERTER"
+		(at 7.620 3.810 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb9003df-9fd4-4764-afb1-97e2a5bacffb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Murata MEV series 1W single-output isolated DC-DC converter, DIP package (Murata 19.50 x 9.80 x 6.8 mm), pin 1 = -VIN, 7 = NC, 8 = +VOUT, 10 = -VOUT, 14 = +VIN; datasheet KDC_MEV recommended footprint, holes 1.00-1.15mm dia, 2.54mm pitch"
+		(at 7.620 3.810 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43d443a0-6b18-44d4-bd26-a74145668399")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.330 -0.290)
+		(end -2.330 -1.290)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "474ba00e-63a1-4b8a-b6d8-76dd04f0b5e7")
+	)
+	(fp_line
+		(start -2.330 -1.290)
+		(end -1.330 -1.290)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "025dab4d-5d95-4b15-a2ec-bb0cc9141857")
+	)
+	(fp_line
+		(start -1.330 -1.290)
+		(end 17.570 -1.290)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ec2b9c1-3be2-465c-8fda-099527fac90b")
+	)
+	(fp_line
+		(start 17.570 -1.290)
+		(end 17.570 8.910)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b10d28a-2686-4e46-9f4f-7b2f1fc56c7b")
+	)
+	(fp_line
+		(start 17.570 8.910)
+		(end -2.330 8.910)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf8ab8a9-8e4e-42bb-ab1f-fa212659ffa5")
+	)
+	(fp_line
+		(start -2.330 8.910)
+		(end -2.330 -0.290)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cc36da7-5585-4c07-bf99-dee5c66b8575")
+	)
+	(fp_circle
+		(center -2.880 -1.840)
+		(end -2.730 -1.840)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "296a865e-ba78-4458-a2ae-8baaea8dd0dc")
+	)
+	(fp_line
+		(start -2.130 -0.090)
+		(end -2.130 -1.090)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bdd6dadd-d7c3-40f7-b6c5-cf2acb56d746")
+	)
+	(fp_line
+		(start -2.130 -1.090)
+		(end -1.130 -1.090)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cc3ac876-d67d-4b0e-9d09-3a196a3f2b57")
+	)
+	(fp_line
+		(start -1.130 -1.090)
+		(end 17.370 -1.090)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0172eecf-50cc-4c5e-bde4-ef769000d227")
+	)
+	(fp_line
+		(start 17.370 -1.090)
+		(end 17.370 8.710)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9101138e-74dc-49ea-b123-fdd0a771ff27")
+	)
+	(fp_line
+		(start 17.370 8.710)
+		(end -2.130 8.710)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "02402f8e-26e3-4a18-8e62-e9b43f731ad6")
+	)
+	(fp_line
+		(start -2.130 8.710)
+		(end -2.130 -0.090)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55c875a2-241c-41ae-845a-12e0cc1c51fa")
+	)
+	(fp_line
+		(start -2.380 -1.340)
+		(end -2.380 -1.340)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "29efae74-0750-4f90-805c-522ce6effce7")
+	)
+	(fp_line
+		(start -2.380 -1.340)
+		(end -2.380 -1.340)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "16d45ecd-b0be-40c2-8c8b-3025f4cbce6d")
+	)
+	(fp_line
+		(start -2.380 -1.340)
+		(end 17.620 -1.340)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ea9471fc-1bb6-45f8-b416-157a68f3b079")
+	)
+	(fp_line
+		(start 17.620 -1.340)
+		(end 17.620 8.960)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6fd2a1b6-fff4-49df-a1bc-9f2d0e8dd9da")
+	)
+	(fp_line
+		(start 17.620 8.960)
+		(end -2.380 8.960)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "901a3861-54e2-4a39-9151-9900a28fced1")
+	)
+	(fp_line
+		(start -2.380 8.960)
+		(end -2.380 -1.340)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ad947941-a10a-46c0-ae36-1f848beb6a7c")
+	)
+	(fp_text user "%R"
+		(at 7.620 3.810 0)
+		(layer "F.Fab")
+		(uuid "503c0403-c3af-45ed-bb86-f47b0f345f46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0.000 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1283a6d4-0b19-4867-9ab1-72cdc2f30dd0")
+	)
+	(pad "7" thru_hole circle
+		(at 15.240 0.000)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "bb3a8497-39f6-4539-bf0d-bd30756d3147")
+	)
+	(pad "8" thru_hole circle
+		(at 15.240 7.620)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5d823519-6a17-4259-9c93-34afc7d9f662")
+	)
+	(pad "10" thru_hole circle
+		(at 10.160 7.620)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d276f799-7559-43a6-bb08-1eb0750f9ae4")
+	)
+	(pad "14" thru_hole circle
+		(at 0.000 7.620)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "36b1888c-1e66-4a8f-9887-9dcc5368ff30")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MEV1S1205DC.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

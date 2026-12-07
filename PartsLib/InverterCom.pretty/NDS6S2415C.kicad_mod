@@ -1,0 +1,250 @@
+	(footprint "NDS6S2415C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata NDS6 series 6W isolated single-output DC-DC converter, pins 2/3=-VIN, 22/23=+VIN, 16=-VOUT, 14=+VOUT, 11=NC; 24-pin DIP grid, 7 leads (32.0 x 20.0 x 10.0 mm); datasheet recommended footprint, 7 holes 1.0mm dia, 2.54mm pitch, rows 15.24mm apart")
+		(tags "Murata NDS6 DC-DC converter isolated DIP power module")
+	(property "Reference" "PS**"
+		(at 11.43 -3.48 0)
+		(layer "F.SilkS")
+		(uuid "e8821825-f2dc-44af-a878-93b63ab008de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NDS6S2415C"
+		(at 11.43 18.72 0)
+		(layer "F.Fab")
+		(uuid "c8c6adf5-95bf-40dd-bb8c-1c911ffa6c7d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NDS6C_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f57d6a3-04a0-4308-9619-ec90c00298bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata NDS6 series 6W isolated single-output DC-DC converter, pins 2/3=-VIN, 22/23=+VIN, 16=-VOUT, 14=+VOUT, 11=NC; 24-pin DIP grid, 7 leads (32.0 x 20.0 x 10.0 mm); datasheet recommended footprint, 7 holes 1.0mm dia, 2.54mm pitch, rows 15.24mm apart"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4df108d0-0cca-431c-bc64-0958d4a0b09a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.57 -2.38)
+		(end 27.43 -2.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7cd1bc9c-c19c-4125-bef3-ce6980782108")
+	)
+	(fp_line
+		(start 27.43 -2.38)
+		(end 27.43 17.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "46b8eae9-a2e5-4edb-a261-ae01312bbd80")
+	)
+	(fp_line
+		(start 27.43 17.62)
+		(end -4.57 17.62)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eef2352e-6c57-4a76-9fb5-6607bbcdbec7")
+	)
+	(fp_line
+		(start -4.57 17.62)
+		(end -4.57 -1.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f161a368-5960-4594-bcf6-3a9712125ca3")
+	)
+	(fp_line
+		(start -4.57 -1.38)
+		(end -3.57 -2.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b7bf09f-7325-40f2-a09d-c260d2401f5a")
+	)
+	(fp_line
+		(start -3.77 -2.58)
+		(end 27.63 -2.58)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59350a4a-70d7-4fb3-865f-885bd899fc79")
+	)
+	(fp_line
+		(start 27.63 -2.58)
+		(end 27.63 17.82)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a99c2607-f95d-4388-88c0-7c6ab3132cc0")
+	)
+	(fp_line
+		(start 27.63 17.82)
+		(end -4.77 17.82)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51a490ca-b1fc-495a-a464-fdcb76d736fc")
+	)
+	(fp_line
+		(start -4.77 17.82)
+		(end -4.77 -1.58)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04def199-ea7b-4684-b127-d1f24330632f")
+	)
+	(fp_line
+		(start -4.77 -1.58)
+		(end -3.77 -2.58)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59d69b3f-c9f2-4a0b-a1cd-8d1c61a5768f")
+	)
+	(fp_circle
+		(center -5.32 -3.13)
+		(end -5.17 -3.13)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "b32a24d7-dcea-48b4-9d57-3c1a37a21e1c")
+	)
+	(fp_rect
+		(start -4.82 -2.63)
+		(end 27.68 17.87)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "19d10dfc-8764-4349-ae0f-d8539478fabc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 11.43 7.62 0)
+		(layer "F.Fab")
+		(uuid "3f321693-9a1b-4803-b0f4-63a030f4ed43")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "2" thru_hole rect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "655a5740-f36b-4ca4-abde-1af30276f084")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "553da5f7-b255-47fd-92bc-bab168b84800")
+	)
+	(pad "11" thru_hole circle
+		(at 22.86 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "68e87a7f-4476-43aa-a398-e84cb13b70f3")
+	)
+	(pad "23" thru_hole circle
+		(at 0 15.24)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d7a3199e-2954-4f1e-8439-289ddb0489c1")
+	)
+	(pad "22" thru_hole circle
+		(at 2.54 15.24)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c4e2d924-92f0-4f61-8490-4c5a0b979f19")
+	)
+	(pad "16" thru_hole circle
+		(at 17.78 15.24)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7ece1518-18bc-4c56-a48a-11c2b4e791ab")
+	)
+	(pad "14" thru_hole circle
+		(at 22.86 15.24)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8526c8bc-d2f4-4ccb-aab1-bd1d2ae0699b")
+	)
+	(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/NDS6S2415C.stp"
+			(offset
+				(xyz 0 0 0.0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

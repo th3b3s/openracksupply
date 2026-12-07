@@ -1,0 +1,253 @@
+(footprint "MYBSP00502ABFT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata MYBSP00502ABFT isolated DC-DC converter, 3.84W, 5V 0.8A output, 37-57V input, 2250VDC isolation, 26.0 x 14.8 x 6.0mm, PoE PD module, through-hole pin type (pins phi1.6 x 2.6), 4 leads. Copper keepout under body per datasheet (hatched area: no pattern beneath the module to insulate between pattern and converter). Stencil (metal mask) aperture phi2.0mm over the phi2.4mm holes.")
+	(tags "power supply DC-DC converter isolated Murata MYB SMD")
+	(property "Reference" "PS**"
+		(at 5.500 -26.200 0)
+		(layer "F.SilkS")
+		(uuid "c8bc5700-2f5b-538b-25b0-6b93cc39cf70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MYBSP00502ABFT"
+		(at 5.500 3.200 0)
+		(layer "F.Fab")
+		(uuid "a1c9fc1d-f187-b00a-3833-bd3f38980502")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/MYBSP00502ABFS_AF_PDF_ISOLATEDDCDCCONVERTER"
+		(at 5.500 -11.500 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f43957f-0302-e8e4-7dfe-245d879cf763")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Murata MYBSP00502ABFT isolated DC-DC converter, 3.84W, 5V 0.8A output, 37-57V input, 2250VDC isolation, 26.0 x 14.8 x 6.0mm, PoE PD module, through-hole pin type (pins phi1.6 x 2.6), 4 leads. Copper keepout under body per datasheet (hatched area: no pattern beneath the module to insulate between pattern and converter). Stencil (metal mask) aperture phi2.0mm over the phi2.4mm holes."
+		(at 5.500 -11.500 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "340b7dd8-4735-2aed-5d05-193e76a5a5ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.010 -24.610)
+		(end 13.010 -24.610)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d6a347a-51ea-ca70-6570-2e623166c6da")
+	)
+	(fp_line
+		(start 13.010 -24.610)
+		(end 13.010 1.610)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71c2aa4a-0a7f-84d3-170b-49d4698441e2")
+	)
+	(fp_line
+		(start 13.010 1.610)
+		(end -2.010 1.610)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23b4b767-a7a6-667a-eedf-2b88f9da8aca")
+	)
+	(fp_line
+		(start -2.010 1.610)
+		(end -2.010 -24.610)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a8a8f2ee-6bb6-4e86-2e7b-78f2ab94cd99")
+	)
+	(fp_circle
+		(center 2.200 -2.200)
+		(end 2.350 -2.200)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "d5f2a769-3e9e-79fa-c6e7-be86d73b6c1b")
+	)
+	(fp_line
+		(start -1.900 -24.500)
+		(end 12.900 -24.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54932a13-c731-f4a7-f4cd-5a138da4b090")
+	)
+	(fp_line
+		(start 12.900 -24.500)
+		(end 12.900 1.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e09824ff-8ca4-01b0-2c1f-aa91c4a23f0c")
+	)
+	(fp_line
+		(start 12.900 1.500)
+		(end -0.900 1.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "714f718a-15f2-e17c-ee6a-8e724dbc339a")
+	)
+	(fp_line
+		(start -0.900 1.500)
+		(end -1.900 0.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "38bf9367-d35c-77c5-d103-31bc244cb2b5")
+	)
+	(fp_line
+		(start -1.900 0.500)
+		(end -1.900 -24.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "17d95ea5-366b-1d22-b2d5-c647d30646a9")
+	)
+	(fp_line
+		(start -2.150 -24.750)
+		(end 13.150 -24.750)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ca260d42-3074-00f3-a3cb-06dfc8f502fb")
+	)
+	(fp_line
+		(start 13.150 -24.750)
+		(end 13.150 1.750)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "17d24424-7965-9358-cf08-81669d4b52fd")
+	)
+	(fp_line
+		(start 13.150 1.750)
+		(end -2.150 1.750)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3574dffb-cf68-894e-c043-c853964b5af8")
+	)
+	(fp_line
+		(start -2.150 1.750)
+		(end -2.150 -24.750)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "361c4985-66a5-1524-8c15-b55855cc0556")
+	)
+	(fp_text user "%R"
+		(at 5.500 -11.500 0)
+		(layer "F.Fab")
+		(uuid "7beb3e22-bd94-61ad-7dbe-08481328e0bd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0.000 0.000)
+		(size 3.2 3.2)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "b3d66e91-5881-a83a-64ef-467ec6008f60")
+	)
+	(pad "2" thru_hole circle
+		(at 11.000 0.000)
+		(size 3.2 3.2)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "54c56324-4357-bc50-e131-088972999a56")
+	)
+	(pad "3" thru_hole circle
+		(at 11.000 -23.000)
+		(size 3.2 3.2)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "beb88e0f-897d-2fa3-58ef-2c5493ff9d70")
+	)
+	(pad "4" thru_hole circle
+		(at 0.000 -23.000)
+		(size 3.2 3.2)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "15646e4a-25e1-24d1-a813-e8e9449e668c")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MYBSP00502ABFT.stp"
+		(offset
+			(xyz -1.9 -1.5 1.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

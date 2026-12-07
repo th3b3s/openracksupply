@@ -1,0 +1,438 @@
+	(footprint "MYRGC075060B31RB"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Non-isolated 36 V 0.6 A inductor built-in step-down DC-DC converter (Murata PicoBK), 3.0-36 V input, 2.8-6.0 V output set by divider (FB 0.750 V), 1.2 MHz, PWM/PFM control, 11 uA quiescent, 3.0x3.0x1.7 mm, pins 1 Lx, 2 GND, 3 NC, 4 FB, 5 PG, 6 EN/SS, 7 NC, 8 VIN, 9 L1, 10 L2, 11 EP")
+		(tags "DC-DC converter non-isolated buck step-down Murata MYRGC PicoBK SMD inductor built-in")
+		(attr smd)
+		(property "Reference" "PS**"
+			(at 0 -2.8 0)
+			(layer "F.SilkS")
+			(uuid "2a545c9d-1e7e-4e9a-90dd-7585d75fec4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MYRGC075060B31RB"
+			(at 0 2.8 0)
+			(layer "F.Fab")
+			(uuid "628c5fa0-b5ec-4ace-88a8-45c57126d6ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/MYRGC-B-W_PDF_NONISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24649054-0576-4ef0-bae4-8abcb9172d3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Non-isolated 36 V 0.6 A inductor built-in step-down DC-DC converter (Murata PicoBK), 3.0-36 V input, 2.8-6.0 V output set by divider (FB 0.750 V), 1.2 MHz, PWM/PFM control, 11 uA quiescent, 3.0x3.0x1.7 mm, pins 1 Lx, 2 GND, 3 NC, 4 FB, 5 PG, 6 EN/SS, 7 NC, 8 VIN, 9 L1, 10 L2, 11 EP"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04d704f4-d547-4ef3-868f-c58f3c24e556")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60ceb13a-8791-4f53-bf38-af27a65adfd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MYRGC075060B31RB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b4dff83-d29b-430d-9133-b189a04f1f2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Series" "MYRGC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13274338-3a7a-4935-a99f-a58b6da1a3b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "3.0x3.0x1.7 mm PicoBK, 8 leads + L1/L2 inductor electrodes + exposed pad"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9669a37f-e816-4e7a-92c0-e4d1b8fc8be5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Input Voltage" "3.0-36 V (36 V operating, 40 V abs max, 46 V surge <=400 ms)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0be341d-4f54-4384-b4a2-e6db913e5533")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Voltage" "2.8-6.0 V set by external divider (FB 0.750 V +/-1.5 %)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c10a65d0-2d72-48ec-a92f-fafea4eae8b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Current" "600 mA"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6179f543-a0e1-4b30-bf73-05a91fbcdde8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Output Power" "3.6 W max (6 V out)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "747d8fc8-0a39-4da0-8d4a-d0d052abce6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Control Method" "PWM/PFM control (auto PFM at light load)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6781ffb0-0d14-4acf-b5a5-168c4ad54133")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.75 -1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "04b64f85-5ff7-4a2e-9677-73f17c2aa48e")
+		)
+		(pad "2" smd rect
+			(at -0.25 -1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "84376b51-0a9f-4999-a069-c7cc75efe232")
+		)
+		(pad "3" smd rect
+			(at 0.25 -1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "3b33aab7-3672-4501-9c73-95ee434d5f83")
+		)
+		(pad "4" smd rect
+			(at 0.75 -1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "24d179de-4c1b-4bec-9e0b-aff9c5776130")
+		)
+		(pad "5" smd rect
+			(at 0.75 1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "27e08c4a-0f59-4661-933e-57854ae27130")
+		)
+		(pad "6" smd rect
+			(at 0.25 1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "ac632e12-3466-4c82-9295-e1e2da6983df")
+		)
+		(pad "7" smd rect
+			(at -0.25 1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "9c5bfe9f-5e6e-4c4d-af78-a282f9c44d4a")
+		)
+		(pad "8" smd rect
+			(at -0.75 1.45)
+			(size 0.25 0.7)
+			(layers "F.Cu" "F.Mask")
+			(uuid "a0c6a10b-0cf1-4e71-a6bc-0261ceded042")
+		)
+		(pad "9" smd rect
+			(at -1.11 0.0)
+			(size 0.48 1.35)
+			(layers "F.Cu" "F.Mask")
+			(uuid "425e2c8e-d880-40df-bfa6-70a5768aeff5")
+		)
+		(pad "10" smd rect
+			(at 1.11 0.0)
+			(size 0.48 1.35)
+			(layers "F.Cu" "F.Mask")
+			(uuid "7fa6980e-cf16-4efd-83c1-3eb2a4e0d331")
+		)
+		(pad "11" smd rect
+			(at 0.0 0.0)
+			(size 1.34 1.6)
+			(layers "F.Cu" "F.Mask")
+			(uuid "4dd9e031-d456-4e6f-818b-21277d20cab2")
+		)
+		(pad "" smd rect
+			(at -0.75 -1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "17dfda7d-c2ea-4ff2-a561-cdacfc46b6ad")
+		)
+		(pad "" smd rect
+			(at -0.25 -1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "4f6f0c35-27fa-4724-b8b4-31cf190b0be3")
+		)
+		(pad "" smd rect
+			(at 0.25 -1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "4d87a127-433e-4935-91eb-172cf0157ea2")
+		)
+		(pad "" smd rect
+			(at 0.75 -1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "2f617941-c759-48c4-ad8b-37a92d09354a")
+		)
+		(pad "" smd rect
+			(at 0.75 1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "c9496a9e-cfed-44d2-99a2-8d2c25b0b81f")
+		)
+		(pad "" smd rect
+			(at 0.25 1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "0b940381-6b85-445d-8e7b-08b98cac85d9")
+		)
+		(pad "" smd rect
+			(at -0.25 1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "c4930353-3e26-4a07-b921-a3370d0fff70")
+		)
+		(pad "" smd rect
+			(at -0.75 1.45)
+			(size 0.22 0.55)
+			(layers "F.Paste")
+			(uuid "63e0a7a5-201c-4fb2-bfef-cb1e0362ca97")
+		)
+		(pad "" smd rect
+			(at -1.11 0.0)
+			(size 0.25 0.95)
+			(layers "F.Paste")
+			(uuid "55a533b2-08cd-4dc1-9fa2-a276176eaee9")
+		)
+		(pad "" smd rect
+			(at 1.11 0.0)
+			(size 0.25 0.95)
+			(layers "F.Paste")
+			(uuid "7026e573-4713-4bd6-9656-0a838064a928")
+		)
+		(pad "" smd rect
+			(at 0.0 0.0)
+			(size 0.84 1.1)
+			(layers "F.Paste")
+			(uuid "eb35ac37-5c5e-45e6-b5b3-a384d38124ee")
+		)
+		(fp_line
+			(start -1.2 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cc46807d-debd-49c0-a9b5-c1226e2b775f")
+		)
+		(fp_line
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ef7a625a-f1de-4baf-910a-5845d0405c2c")
+		)
+		(fp_line
+			(start 1.5 1.5)
+			(end -1.5 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e2464706-00c1-4388-8b2f-88936bdbd006")
+		)
+		(fp_line
+			(start -1.5 1.5)
+			(end -1.5 -1.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a8d61ef5-f096-4df3-9a7c-3fd50dcd5d1d")
+		)
+		(fp_line
+			(start -1.5 -1.2)
+			(end -1.2 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fa60bd2b-7650-4d39-b784-3f65a8bd4bc9")
+		)
+		(fp_line
+			(start -1.5 -1.5)
+			(end -1.5 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6e483869-13fd-465f-a0c4-18334eae6099")
+		)
+		(fp_line
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c42ef61c-2e73-411e-ba00-2b75e819cb9f")
+		)
+		(fp_line
+			(start -1.5 -1.5)
+			(end -0.995 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14b4724f-54e7-41c6-9337-465e9fb7fe0a")
+		)
+		(fp_line
+			(start 0.995 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6d8500f7-01a7-4cbe-9757-21243b783415")
+		)
+		(fp_line
+			(start -1.5 1.5)
+			(end -0.995 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ebbbe3e-9f64-438e-8d76-9d807013583e")
+		)
+		(fp_line
+			(start 0.995 1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d7cb197b-f443-44c1-b194-2782cb57a865")
+		)
+		(fp_circle
+			(center -0.75 -1.95)
+			(end -0.67 -1.95)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "626478c3-34f1-410a-904f-84ce99d66c28")
+		)
+		(fp_rect
+			(start -1.6 -2.05)
+			(end 1.6 2.05)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "e651fd1e-731d-42e8-92bd-bdf4825cae65")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/MYRGC075060B31RB.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

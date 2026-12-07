@@ -1,0 +1,256 @@
+(footprint "MTU1S1205MC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Isolated 1W single-output unregulated DC-DC converter, 12V input (10.8-13.2V), 5V 200mA output, 1000VDC isolation, SMD 8.2x8.4x8.5mm, -40 to +85C")
+	(tags "power supply DC-DC converter isolated SMD Murata MTU1 MTU1S1205MC")
+	(property "Reference" "PS**"
+		(at 0 5.35 0)
+		(layer "F.SilkS")
+		(uuid "f17812ab-d840-5b75-b07f-0d2779707a26")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MTU1S1205MC"
+		(at 0 -5.35 0)
+		(layer "F.Fab")
+		(uuid "801ea5ec-83e2-55d3-811a-38d40ee64255")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_MTU1_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a170c61d-ace1-5678-b555-bc5ba8a7cb81")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Isolated 1W single-output unregulated DC-DC converter, 12V input (10.8-13.2V), 5V 200mA output, 1000VDC isolation, SMD 8.2x8.4x8.5mm, -40 to +85C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3818f319-75af-54bc-9154-f22d4ea5af43")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.200 4.100)
+		(end 4.200 4.100)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1e44f75a-310e-5bd5-95cd-e7e148cec09b")
+	)
+	(fp_line
+		(start -4.200 -4.100)
+		(end 4.200 -4.100)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2e846c5f-9206-55ec-91d0-0ca35a3fdccd")
+	)
+	(fp_line
+		(start -4.200 3.300)
+		(end -4.200 4.100)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23c75f09-7af9-51c4-9861-3b45b906ec69")
+	)
+	(fp_line
+		(start -4.200 -4.100)
+		(end -4.200 -3.300)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc6031f7-4393-5dbb-9bf7-7bba6cc3a5d3")
+	)
+	(fp_line
+		(start 4.200 3.300)
+		(end 4.200 4.100)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f5dfe6e8-3977-5c90-aa90-20c71c26b4af")
+	)
+	(fp_line
+		(start 4.200 -4.100)
+		(end 4.200 -3.300)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a33778e5-88a5-5914-9e53-79dd7b2f90ac")
+	)
+	(fp_circle
+		(center -3.55 -3.55)
+		(end -3.40 -3.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f9f18228-1ea3-50f9-8de7-f70e6ffafdd3")
+	)
+	(fp_line
+		(start -3.600 -4.100)
+		(end 4.200 -4.100)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ffb142e-f39c-5d62-9f6a-18d882ebacf6")
+	)
+	(fp_line
+		(start 4.200 -4.100)
+		(end 4.200 4.100)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4470ad38-27a5-5caf-a8d8-2b2eb337d5a4")
+	)
+	(fp_line
+		(start 4.200 4.100)
+		(end -4.200 4.100)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7792014c-6b4b-5446-848e-a2287c7fd1c9")
+	)
+	(fp_line
+		(start -4.200 4.100)
+		(end -4.200 -3.500)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55489bb6-a86a-592d-be23-c8ab7e174780")
+	)
+	(fp_line
+		(start -4.200 -3.500)
+		(end -3.600 -4.100)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "942f86a9-2add-59c7-b3d7-66ead5fc51dd")
+	)
+	(fp_line
+		(start -4.800 -4.350)
+		(end 4.800 -4.350)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fec2c2bf-85bf-56f8-b5bc-d3aae644fae3")
+	)
+	(fp_line
+		(start 4.800 -4.350)
+		(end 4.800 4.350)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a11d9375-49b2-531c-b33c-1b6ca87c89da")
+	)
+	(fp_line
+		(start 4.800 4.350)
+		(end -4.800 4.350)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "95e23fd1-dc48-549b-a89d-a0c7a1cd30bd")
+	)
+	(fp_line
+		(start -4.800 4.350)
+		(end -4.800 -4.350)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "97894390-e0a1-5412-b29b-1f14f46a38aa")
+	)
+	(pad "1" smd rect
+		(at -3.250 -2.540)
+		(size 2.6 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1c4e3abf-adc6-581f-89b1-ad550667cf88")
+	)
+	(pad "3" smd rect
+		(at -3.250 2.540)
+		(size 2.6 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "8b638bd5-bdc9-5fb1-89d9-223df3af4ebc")
+	)
+	(pad "4" smd rect
+		(at 3.250 2.540)
+		(size 2.6 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0a05a818-efaa-54ce-a615-c715971aeaec")
+	)
+	(pad "5" smd rect
+		(at 3.250 0.000)
+		(size 2.6 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0c46bcc3-b263-5d05-9c20-749e9b896312")
+	)
+	(pad "6" smd rect
+		(at 3.250 -2.540)
+		(size 2.6 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b6a371ec-3550-577a-9a18-d50d8ef9adc6")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/MTU1S1205MC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)
