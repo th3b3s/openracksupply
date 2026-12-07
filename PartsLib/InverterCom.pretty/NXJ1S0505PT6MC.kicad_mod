@@ -1,0 +1,306 @@
+	(footprint "NXJ1S0505PT6MC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions NXJ1S0505PT6MC, NXJ1T series isolated 1W single output SM DC-DC converter, SMD 13.7x10.55x4.04mm, 6-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows, pins 1=-Vin 3=+Vin 7=-Vout 8=+Vout 12=NC 14=NC")
+		(tags "DC-DC converter isolated SMD power module Murata NXJ1T")
+		(property "Reference" "PS**"
+			(at 0 -7.2 0)
+			(layer "F.SilkS")
+			(uuid "897ef5c9-ba3e-49e9-91a5-35d35396857e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "NXJ1S0505PT6MC"
+			(at 0 7.2 0)
+			(layer "F.Fab")
+			(uuid "cb7a0d98-aa40-4ab8-8a1e-2ef53ea89a39")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NXJ1T_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3f9d8e0-fa27-48c8-931e-84836ac0dba6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions NXJ1S0505PT6MC, NXJ1T series isolated 1W single output SM DC-DC converter, SMD 13.7x10.55x4.04mm, 6-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows, pins 1=-Vin 3=+Vin 7=-Vout 8=+Vout 12=NC 14=NC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed343ac3-f638-4be8-850b-e8c518f40f40")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a4abb38-81fe-4c6e-aa7b-1b31f67a984d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NXJ1S0505PT6MC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e92e5a97-9947-40c2-95f7-b34f2c51afbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -6.85 -3.35)
+			(end -6.85 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3187fea7-ca4b-4f5e-ae54-14ce8079ced8")
+		)
+		(fp_line
+			(start 6.85 -3.35)
+			(end 6.85 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7eb42f87-c365-4df6-951c-67a11f61403c")
+		)
+		(fp_line
+			(start -6.85 -5.275)
+			(end -4.51 -5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "563ed825-06dd-4ce6-bb31-ec2ad8648be0")
+		)
+		(fp_line
+			(start 4.51 -5.275)
+			(end 6.85 -5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9e4971c4-67eb-4860-9d1a-4d5dc2e63139")
+		)
+		(fp_line
+			(start -6.85 5.275)
+			(end -4.51 5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8e3af311-c136-4249-8a04-cce10a11758d")
+		)
+		(fp_line
+			(start 4.51 5.275)
+			(end 6.85 5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8e91b4a7-3b3f-4c36-86fd-2c511889b5ef")
+		)
+		(fp_circle
+			(center -5.75 4.7)
+			(end -5.55 4.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "29ab5808-8f8a-41d3-84d8-8cdc77aefb14")
+		)
+		(fp_line
+			(start -5.85 5.275)
+			(end 6.85 5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "db86398d-d5a2-419b-ae00-f5b68301fd3d")
+		)
+		(fp_line
+			(start 6.85 5.275)
+			(end 6.85 -5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f85b8457-14de-413c-97ec-5b763ffddaa1")
+		)
+		(fp_line
+			(start 6.85 -5.275)
+			(end -6.85 -5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6ba087a4-1504-4c9b-ae36-abee32dc1731")
+		)
+		(fp_line
+			(start -6.85 -5.275)
+			(end -6.85 4.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d8b62961-db67-4eed-b297-e0baca057ce1")
+		)
+		(fp_line
+			(start -6.85 4.275)
+			(end -5.85 5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ce685696-e7dd-42b8-8296-5a695e6c0f1a")
+		)
+		(fp_line
+			(start -7.1 -6.1)
+			(end 7.1 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5c795069-44a9-460a-b706-366e0661f7e2")
+		)
+		(fp_line
+			(start 7.1 -6.1)
+			(end 7.1 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e11c2efc-3ed1-460d-b6e3-acaf832724fa")
+		)
+		(fp_line
+			(start 7.1 6.1)
+			(end -7.1 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "89c79a4c-5dd2-499f-bff7-e8952c1adcd4")
+		)
+		(fp_line
+			(start -7.1 6.1)
+			(end -7.1 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d552d100-b56e-480a-8a04-17010faaa82c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "32fbe882-db92-4b75-b856-d2de0c38dc93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.81 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "3a0b1a66-6908-4aaf-b9b1-c8f3921b74d4")
+		)
+		(pad "3" smd rect
+			(at -1.27 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "f33b3f56-f97d-4caf-b9ca-e2c197f5c7c6")
+		)
+		(pad "7" smd rect
+			(at 3.81 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ec3aaeba-bcc9-4210-8e76-de9db31537e8")
+		)
+		(pad "14" smd rect
+			(at -3.81 -4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "9012c6c2-2b16-4132-8fd4-49a4322efbbe")
+		)
+		(pad "8" smd rect
+			(at 3.81 -4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "f121e9b0-f66f-4057-8105-869aa63eec33")
+		)
+		(pad "12" smd rect
+			(at -1.27 -4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "767efe21-649f-4f72-8647-dca50383434b")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/NXJ1S0505PT6MC.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

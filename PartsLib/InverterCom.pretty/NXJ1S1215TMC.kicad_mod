@@ -1,0 +1,299 @@
+	(footprint "NXJ1S1215TMC"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata Power Solutions NXJ1S1215TMC, NXJ1T series isolated 1W single output SM DC-DC converter, SMD 13.7x10.55x4.04mm, 5-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows, pins 1=-Vin 3=+Vin 7=-Vout 8=+Vout 14=NC")
+		(tags "DC-DC converter isolated SMD power module Murata NXJ1T")
+		(property "Reference" "PS**"
+			(at 0 -7.2 0)
+			(layer "F.SilkS")
+			(uuid "ca0d942d-3c60-4b5b-b263-e0a9c780b09c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "NXJ1S1215TMC"
+			(at 0 7.2 0)
+			(layer "F.Fab")
+			(uuid "400bcbff-d18d-4432-9c57-5813e2dea487")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/KDC_NXJ1T_PDF_ISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52809513-474e-419e-bacc-3628a2f6339b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Murata Power Solutions NXJ1S1215TMC, NXJ1T series isolated 1W single output SM DC-DC converter, SMD 13.7x10.55x4.04mm, 5-pad land pattern 1.00x2.30mm pads, 2.54mm pitch, 9.40mm rows, pins 1=-Vin 3=+Vin 7=-Vout 8=+Vout 14=NC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34272b2b-6210-49da-8f10-18221e8cdd8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "945067bc-99f8-4d52-bef5-c9464b6e003c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NXJ1S1215TMC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9368af4c-4a8f-46f2-91ba-13c7d0463acb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -6.85 -3.35)
+			(end -6.85 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "19cf9ff0-75fd-4ee1-8346-7b4d83f20552")
+		)
+		(fp_line
+			(start 6.85 -3.35)
+			(end 6.85 3.35)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f64d7c2c-e3ae-48c7-849b-4d87bb426241")
+		)
+		(fp_line
+			(start -6.85 -5.275)
+			(end -4.51 -5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fb73ddd9-6a73-4eea-b3f3-53ffedd84b1f")
+		)
+		(fp_line
+			(start 4.51 -5.275)
+			(end 6.85 -5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "727591c1-2f4a-4249-88c6-6464095022b7")
+		)
+		(fp_line
+			(start -6.85 5.275)
+			(end -4.51 5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1c5f493d-f4b0-4778-91c6-480f83ec5f8b")
+		)
+		(fp_line
+			(start 4.51 5.275)
+			(end 6.85 5.275)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4095304d-1f49-4459-a0f8-889d393cabca")
+		)
+		(fp_circle
+			(center -5.75 4.7)
+			(end -5.55 4.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "c7aa385a-bee6-41a6-97b8-4261c3e21fe8")
+		)
+		(fp_line
+			(start -5.85 5.275)
+			(end 6.85 5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6a69aeef-7bf2-485a-b82d-0d73c34ec19f")
+		)
+		(fp_line
+			(start 6.85 5.275)
+			(end 6.85 -5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c639241-1473-4383-ac13-f83637d69111")
+		)
+		(fp_line
+			(start 6.85 -5.275)
+			(end -6.85 -5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "11ba93b3-8a19-4d83-be92-b9b466e6eecb")
+		)
+		(fp_line
+			(start -6.85 -5.275)
+			(end -6.85 4.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "86565b71-d0af-43ef-b89e-f99738559a29")
+		)
+		(fp_line
+			(start -6.85 4.275)
+			(end -5.85 5.275)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "90c9d0b7-b675-404a-9515-860266480e48")
+		)
+		(fp_line
+			(start -7.1 -6.1)
+			(end 7.1 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4bde70ea-7a67-497a-b71b-86b387815fe1")
+		)
+		(fp_line
+			(start 7.1 -6.1)
+			(end 7.1 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bdc9c9ee-77f1-47d3-98d0-4392a194df8d")
+		)
+		(fp_line
+			(start 7.1 6.1)
+			(end -7.1 6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "62503d79-33ac-40a3-bbd4-f41a737300f0")
+		)
+		(fp_line
+			(start -7.1 6.1)
+			(end -7.1 -6.1)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "25813471-35c0-4cf2-b758-e58a627c853f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1115b345-e11e-4ab6-8983-a6f5353c6e1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.81 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "ce1146a9-67b7-4272-99f7-e13a569b9164")
+		)
+		(pad "3" smd rect
+			(at -1.27 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "fd31ea6f-00fb-492f-8cae-38fb24949e89")
+		)
+		(pad "7" smd rect
+			(at 3.81 4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "01acc111-490d-4d7c-960e-2d92a4ecd99c")
+		)
+		(pad "14" smd rect
+			(at -3.81 -4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "c90e3a7f-85d0-4a59-b9d7-9e3d6ff547c7")
+		)
+		(pad "8" smd rect
+			(at 3.81 -4.7)
+			(size 1 2.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(thermal_bridge_angle 45)
+			(uuid "e22f4a00-98d8-4871-abfd-269b0cd4184e")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/PartsLib/3D/NXJ1S1215TMC.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)

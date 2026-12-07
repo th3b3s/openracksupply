@@ -1,0 +1,289 @@
+	(footprint "ULS-5_20-D48N-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Isolated 100 W single output 1/16-brick DC-DC converter, 36-75 V (48 V nominal) input, 5 V output 20 A, regulated, 2250 VDC basic isolation, 91 % typ efficiency, through-hole DOSA, -40 to +85 C")
+		(tags "Murata ULS DC-DC converter isolated 1/16 brick DOSA THT")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 -12.4 0)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ULS-5_20-D48N-C"
+		(at 0 12.4 0)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/ULS-100_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00000000-0000-4000-8000-000000000003")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Isolated 100 W single output 1/16-brick DC-DC converter, 36-75 V (48 V nominal) input, 5 V output 20 A, regulated, 2250 VDC basic isolation, 91 % typ efficiency, through-hole DOSA, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00000000-0000-4000-8000-000000000004")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00000000-0000-4000-8000-000000000005")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "ULS-5/20-D48N-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00000000-0000-4000-8000-000000000006")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -14.0 -11.45)
+		(end 16.5 -11.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000007")
+	)
+	(fp_line
+		(start 16.5 -11.45)
+		(end 16.5 11.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000008")
+	)
+	(fp_line
+		(start 16.5 11.45)
+		(end -16.5 11.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000009")
+	)
+	(fp_line
+		(start -16.5 11.45)
+		(end -16.5 -8.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000010")
+	)
+	(fp_line
+		(start -16.5 -8.95)
+		(end -14.0 -11.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "00000000-0000-4000-8000-000000000011")
+	)
+	(fp_line
+		(start -16.61 -11.56)
+		(end 16.61 -11.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000012")
+	)
+	(fp_line
+		(start 16.61 -11.56)
+		(end 16.61 11.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000013")
+	)
+	(fp_line
+		(start 16.61 11.56)
+		(end -16.61 11.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000014")
+	)
+	(fp_line
+		(start -16.61 11.56)
+		(end -16.61 -11.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000015")
+	)
+	(fp_circle
+		(center -15.2 -10.1)
+		(end -14.95 -10.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "00000000-0000-4000-8000-000000000016")
+	)
+	(fp_line
+		(start -16.75 -11.7)
+		(end 16.75 -11.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00000000-0000-4000-8000-000000000017")
+	)
+	(fp_line
+		(start 16.75 -11.7)
+		(end 16.75 11.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00000000-0000-4000-8000-000000000018")
+	)
+	(fp_line
+		(start 16.75 11.7)
+		(end -16.75 11.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00000000-0000-4000-8000-000000000019")
+	)
+	(fp_line
+		(start -16.75 11.7)
+		(end -16.75 -11.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00000000-0000-4000-8000-000000000020")
+	)
+	(pad "1" thru_hole rect
+		(at -13.97 -7.62)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000021")
+	)
+	(pad "2" thru_hole circle
+		(at -13.97 0.0)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000022")
+	)
+	(pad "3" thru_hole circle
+		(at -13.97 7.62)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000023")
+	)
+	(pad "4" thru_hole circle
+		(at 13.97 7.62)
+		(size 3.2 3.2)
+		(drill 2.0)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000024")
+	)
+	(pad "5" thru_hole circle
+		(at 13.97 3.81)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000025")
+	)
+	(pad "6" thru_hole circle
+		(at 13.97 0.0)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000026")
+	)
+	(pad "7" thru_hole circle
+		(at 13.97 -3.81)
+		(size 2.6 2.6)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000027")
+	)
+	(pad "8" thru_hole circle
+		(at 13.97 -7.62)
+		(size 3.2 3.2)
+		(drill 2.0)
+		(layers "*.Cu" "*.Mask")
+		(uuid "00000000-0000-4000-8000-000000000028")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/ULS-5_20-D48N-C.step"
+		(offset
+			(xyz -4.694 -4.174 5.276)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+	(embedded_fonts no)
+	)

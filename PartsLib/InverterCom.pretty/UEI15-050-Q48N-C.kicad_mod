@@ -1,0 +1,293 @@
+	(footprint "UEI15-050-Q48N-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "15 W isolated regulated DC-DC converter, 18-75 V input, 5 V 3 A single output, 2250 VDC isolation (basic), 86 % typ efficiency, 6-pin through-hole open frame (case C75), 27.9x24.4x8.4 mm, negative On/Off logic, -40 to +85 C")
+		(tags "Murata UEI DC-DC converter isolated THT open frame")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 13.39 0)
+		(layer "F.SilkS")
+		(uuid "4b94159a-8581-409d-a3bb-6b53414ec0b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "UEI15-050-Q48N-C"
+		(at 0 -13.39 0)
+		(layer "F.Fab")
+		(uuid "511a34b1-ff36-46f2-9e0f-030dde27bd2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/MDC_UEI-15W_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e94ec5cb-7069-4794-b843-a584973b1e82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "15 W isolated regulated DC-DC converter, 18-75 V input, 5 V 3 A single output, 2250 VDC isolation (basic), 86 % typ efficiency, 6-pin through-hole open frame (case C75), 27.9x24.4x8.4 mm, negative On/Off logic, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b661ff18-c514-406e-ad49-a83382971058")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47d59198-2b7a-4417-8adf-e26bda354059")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "UEI15-050-Q48N-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afa64b6d-7d99-497c-accf-72ee66d413e0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "UEI"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81ef77c7-21f2-457b-b079-776326e57ec8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "6-pin through-hole open frame (case C75), 27.9x24.4x8.4 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8cada81e-9c31-4755-aa40-76bf531e30c9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_poly
+		(pts
+				(xy -13.97 -12.19)
+				(xy 13.97 -12.19)
+				(xy 13.97 12.19)
+				(xy -13.97 12.19)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "a6770aaf-a892-43d4-a8fa-9ce7ae010934")
+	)
+	(fp_line
+		(start -14.08 -12.3)
+		(end -11.27 -12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "378bddb1-9fc5-4f07-a99c-3192b8aa2483")
+	)
+	(fp_line
+		(start -9.05 -12.3)
+		(end 9.05 -12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "608613db-c091-4795-8c32-9cbebf28b6b8")
+	)
+	(fp_line
+		(start 11.27 -12.3)
+		(end 14.08 -12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "75de7d47-b0d5-41f1-a58a-3495089f3009")
+	)
+	(fp_line
+		(start -14.08 12.3)
+		(end -11.27 12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4a0390f-b2f0-4cc2-837d-828ec7678caf")
+	)
+	(fp_line
+		(start -9.05 12.3)
+		(end 14.08 12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9d8965c4-c25f-41ad-b965-bc33c3ddc5aa")
+	)
+	(fp_line
+		(start -14.08 -12.3)
+		(end -14.08 12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cda1d386-fbbc-4886-8a82-6335a43e862d")
+	)
+	(fp_line
+		(start 14.08 -12.3)
+		(end 14.08 12.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38926ded-f3c8-4e88-a9e7-caf208185c66")
+	)
+	(fp_circle
+		(center 11.76 4.24)
+		(end 12.01 4.24)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "b216999a-e9cd-4b50-9783-fdc652393b92")
+	)
+	(fp_line
+		(start -14.22 -12.44)
+		(end 14.22 -12.44)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "15cc7ff6-2b00-41d7-9e04-758d81e3f1c6")
+	)
+	(fp_line
+		(start -14.22 12.44)
+		(end 14.22 12.44)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "10251c9b-beeb-4667-bb5a-b4a4578931ed")
+	)
+	(fp_line
+		(start -14.22 -12.44)
+		(end -14.22 12.44)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62c0eaef-ceb1-4c6e-9432-e10b473c2be5")
+	)
+	(fp_line
+		(start 14.22 -12.44)
+		(end 14.22 12.44)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a632d575-a5ca-45bd-8b65-e08886b60d0b")
+	)
+	(pad "1" thru_hole rect
+		(at 10.16 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "38f69e1f-b93c-4ba5-b089-76299806c0ad")
+	)
+	(pad "2" thru_hole circle
+		(at 10.16 -2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1d8c91d8-ce51-4fad-a8cd-5104d12dd0c2")
+	)
+	(pad "6" thru_hole circle
+		(at 10.16 -10.16)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d7546d75-05a3-47c6-8e4e-c841fa02b942")
+	)
+	(pad "3" thru_hole circle
+		(at -10.16 10.16)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "63302e0d-514b-4b64-a78e-4f4cbb3bb0a2")
+	)
+	(pad "4" thru_hole circle
+		(at -10.16 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "106c1988-b7de-4231-8adb-22d601c56d01")
+	)
+	(pad "5" thru_hole circle
+		(at -10.16 -10.16)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6b64be40-22fa-4a71-86ef-7712c0e63c25")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/UEI15-050-Q48N-C.step"
+		(offset
+			(xyz 13.97 -12.192 0)
+		)
+		(scale
+			(xyz -1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	)

@@ -1,0 +1,303 @@
+	(footprint "UWS-5_10-Q48NM-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "50 W isolated regulated 1/16-brick DC-DC converter, 18-75 VDC (48 V nom.) input, 5 V 10 A single output, 2250 VDC isolation, 91 % typ efficiency, 8-pin 1/16 brick open-frame SMT, 33.02x22.86x9.14 mm, Negative-logic remote on/off, -40 to +85 C")
+		(tags "Murata UWS DC-DC converter isolated 1/16 brick SMT")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 13.2 0)
+		(layer "F.SilkS")
+		(uuid "3fffbf74-ff60-4e1b-804c-6013e1db389c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "UWS-5/10-Q48NM-C"
+		(at 0 -13.2 0)
+		(layer "F.Fab")
+		(uuid "86ee4de9-a2d6-42de-b567-92c1cbe91920")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/UWS_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "546d28a2-f914-49dc-b6f9-1bc7b3cf03c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "50 W isolated regulated 1/16-brick DC-DC converter, 18-75 VDC (48 V nom.) input, 5 V 10 A single output, 2250 VDC isolation, 91 % typ efficiency, 8-pin 1/16 brick open-frame SMT, 33.02x22.86x9.14 mm, Negative-logic remote on/off, -40 to +85 C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a9d5722-0c37-42b3-919b-fddbe8cc6286")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9a2f5d3e-185e-41d0-913c-6cd82103de35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "UWS-5/10-Q48NM-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a25d273-73e1-4f6d-a546-eda6e7df5b61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "UWS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6fc9c9f6-0d61-4c64-8037-9ea50bf9491f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "1/16 brick open-frame SMT, 33.02x22.86x9.14 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccf42265-c2df-4c3f-843a-9ff90375ca2e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -16.51 9.43)
+		(end -14.510000000000002 11.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b7d31158-e43e-4585-a8ba-2108262f0469")
+	)
+	(fp_line
+		(start -14.510000000000002 11.43)
+		(end 16.51 11.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a324aa5-fdb1-4989-8f58-e4e83064d824")
+	)
+	(fp_line
+		(start 16.51 11.43)
+		(end 16.51 -11.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df720664-5435-4c82-a209-4820aba61d37")
+	)
+	(fp_line
+		(start 16.51 -11.43)
+		(end -16.51 -11.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f17c888-feb8-4763-9d9e-db55e30c5a3e")
+	)
+	(fp_line
+		(start -16.51 -11.43)
+		(end -16.51 9.43)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d69bf070-b12e-4b62-8a8b-42cebbdcb7ab")
+	)
+	(fp_line
+		(start -16.51 9.43)
+		(end -14.510000000000002 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "786572b1-7799-42c3-b9ea-269b1e89ae39")
+	)
+	(fp_line
+		(start -14.510000000000002 11.43)
+		(end 16.51 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "67cd86d3-35b6-4255-aa4b-271ef5e98124")
+	)
+	(fp_line
+		(start 16.51 11.43)
+		(end 16.51 -11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad3e6e1c-8639-439d-9e51-be2c9ddf0a42")
+	)
+	(fp_line
+		(start 16.51 -11.43)
+		(end -16.51 -11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c4444aa-654e-4d59-8b6f-5a03d76d5db0")
+	)
+	(fp_line
+		(start -16.51 -11.43)
+		(end -16.51 9.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a4ea5050-1282-458e-9bd9-2ffd831198e5")
+	)
+	(fp_line
+		(start -16.76 11.68)
+		(end 16.76 11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "48f15257-ad5d-412d-ac16-9b91ce9b5a2e")
+	)
+	(fp_line
+		(start 16.76 11.68)
+		(end 16.76 -11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0fbbf122-7442-47d7-b708-715b6547c0cd")
+	)
+	(fp_line
+		(start 16.76 -11.68)
+		(end -16.76 -11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e5c7014-1924-4ef8-a9d1-db55e4daa1eb")
+	)
+	(fp_line
+		(start -16.76 -11.68)
+		(end -16.76 11.68)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ee853010-86d7-4dc1-a5b1-b4d185dffd85")
+	)
+	(pad "1" smd rect
+		(at -13.97 7.62)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1cb862c2-aa81-459b-9107-02f9ed3a8917")
+	)
+	(pad "2" smd circle
+		(at -13.97 0.0)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "ab1ed210-4154-4b97-8f9f-f1c09588011a")
+	)
+	(pad "3" smd circle
+		(at -13.97 -7.62)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e6a21d03-50a4-4584-ac24-d66f90845c2d")
+	)
+	(pad "8" smd circle
+		(at 13.97 7.62)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e5a1c862-a16c-42f7-9341-5ded085af6db")
+	)
+	(pad "7" smd circle
+		(at 13.97 3.81)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "96c8442c-ba4e-4ca8-8d1a-89d353e148e1")
+	)
+	(pad "6" smd circle
+		(at 13.97 0.0)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d1f35818-08e6-4d70-97f5-7f26ece35433")
+	)
+	(pad "5" smd circle
+		(at 13.97 -3.81)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "955c1fab-c640-4fa3-8c78-212f973ce666")
+	)
+	(pad "4" smd circle
+		(at 13.97 -7.62)
+		(size 2 2)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b0361074-b97d-4765-8788-96f70a6bb142")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/UWS-5_10-Q48NM-C.step"
+		(offset
+			(xyz -16.51 11.43 6.17)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+	)
