@@ -1,0 +1,292 @@
+	(footprint "OKL-T_6-W12P-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "6 A non-isolated adjustable-output DC-DC PoL converter, 4.5-14 VDC (12 V nominal), 0.591-5.5 VDC adjustable (set by Rtrim), 30 W, positive-logic remote On/Off, iLGA-12 SMT, 12.2 x 12.2 x 7.2 mm, -40 to +85 C")
+		(tags "Murata OKL DC-DC converter PoL non-isolated iLGA SMT power module")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(property "Reference" "PS**"
+			(at 0 -7.796 0)
+			(layer "F.SilkS")
+
+			(uuid "aef0ad31-1fd7-de7e-a927-78bdb165fcc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "OKL-T/6-W12P-C"
+			(at 0 7.796 0)
+			(layer "F.Fab")
+
+			(uuid "ded3fb51-36b7-1bc1-bd74-05e905858864")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/nonIsolatedDCDCconverter/OKL-T6-W12_PDF_NONISOLATEDDCDCCONVERTER"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15cf0495-b6d7-c791-7af1-a71f0ee547ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "6 A non-isolated adjustable-output DC-DC PoL converter, 4.5-14 VDC (12 V nominal), 0.591-5.5 VDC adjustable (set by Rtrim), 30 W, positive-logic remote On/Off, iLGA-12 SMT, 12.2 x 12.2 x 7.2 mm, -40 to +85 C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa50bb93-82cf-8295-022f-0890bc23941a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Power Solutions"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "474d9e66-d2b6-f827-d1eb-62fa40198a9a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "OKL-T/6-W12P-C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e4c26bd-6d3a-d859-0257-abddae51a4fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Series" "OKL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f85a88de-aecc-1ebd-fe45-6b04796c6876")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "iLGA-12 SMT, 12.2 x 12.2 x 7.2 mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf331d32-adad-5b4c-00e2-49cee49966eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_poly
+			(pts
+				(xy -5.096 -6.096) (xy 6.096 -6.096) (xy 6.096 6.096) (xy -6.096 6.096) (xy -6.096 -5.096)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill none)
+			(layer "F.Fab")
+			(uuid "c568dbdb-4b83-ef39-acfc-d5d149d6487b")
+		)
+		(fp_line
+			(start -6.216 -6.216)
+			(end 6.216 -6.216)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9c965568-7514-e2ca-dbf7-7aa5208fca65")
+		)
+		(fp_line
+			(start 6.216 -6.216)
+			(end 6.216 6.216)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b5b40e49-995b-e593-88bc-e103e5890571")
+		)
+		(fp_line
+			(start 6.216 6.216)
+			(end -6.216 6.216)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1451b4a7-1256-41e5-87b5-515eec548daa")
+		)
+		(fp_line
+			(start -6.216 6.216)
+			(end -6.216 -6.216)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "98c6433c-bfc8-aa08-3578-7597651eb611")
+		)
+		(fp_circle
+			(center -5.742 0.0)
+			(end -5.592 0.0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill solid)
+			(layer "F.SilkS")
+			(uuid "f3007daa-6a30-04c1-00c6-088b00f91562")
+		)
+		(fp_line
+			(start -6.346 -6.346)
+			(end 6.346 -6.346)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ac3bec55-f3c4-fce7-016a-b9288bda389a")
+		)
+		(fp_line
+			(start 6.346 -6.346)
+			(end 6.346 6.346)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "96a95841-2f49-6726-07bb-dfaf20cab8af")
+		)
+		(fp_line
+			(start 6.346 6.346)
+			(end -6.346 6.346)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4850b877-e35d-0bbd-20fc-4d6491744bc1")
+		)
+		(fp_line
+			(start -6.346 6.346)
+			(end -6.346 -6.346)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "94c13531-a18c-e98c-47d7-9ba2b28a3f67")
+		)
+		(pad "1" smd rect
+			(at -4.572 0.0)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "473b9beb-34f5-092a-3701-4e6341517928")
+		)
+		(pad "2" smd rect
+			(at -3.429 4.572)
+			(size 4.2 1.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "141a15da-7cd8-183f-3b2b-4c6555e4a405")
+		)
+		(pad "3" smd rect
+			(at 1.143 4.572)
+			(size 4.2 1.9)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "694572e1-decf-f8d9-774f-f6e720567102")
+		)
+		(pad "4" smd rect
+			(at 4.572 3.429)
+			(size 1.9 4.2)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "960ebc21-0085-dc1c-7955-8521ed785c12")
+		)
+		(pad "5" smd rect
+			(at 4.572 0.0)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "2c044b10-8bb3-0637-a9fd-192049f992d8")
+		)
+		(pad "6" smd rect
+			(at 4.572 -4.572)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "e9ccc944-20c3-80bd-38b4-766e51590576")
+		)
+		(pad "7" smd rect
+			(at 0.0 -4.572)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "53672d7a-155d-7102-8e37-c38492bb2562")
+		)
+		(pad "8" smd rect
+			(at -2.286 -4.572)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "945b9c71-e149-8f66-edad-6a288c8e9b5f")
+		)
+		(pad "9" smd rect
+			(at -4.572 -4.572)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "cf21ffd3-4bec-6c57-ec25-e9b53000803b")
+		)
+		(pad "10" smd rect
+			(at -4.572 -2.286)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "fb9cb994-8f78-597e-2ed5-da8828a6f6bd")
+		)
+		(pad "11" smd rect
+			(at 4.572 -2.286)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "d6482840-f754-98e1-41fa-937726f62ef8")
+		)
+		(pad "12" smd rect
+			(at 2.286 -4.572)
+			(size 1.15 1.15)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "8af5d7df-49a1-3952-1e0a-40df79fa28a3")
+		)
+		(model "${KIPRJMOD}/PartsLib/3D/OKL-T_6-W12P-C.step"
+			(offset
+				(xyz 0 0 1.128)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 0 0)
+			)
+		)
+	)

@@ -10,7 +10,7 @@
 	(property "Reference" "PS**"
 		(at 0 -6.74 0)
 		(layer "F.SilkS")
-		(uuid "3071c402-e824-48e4-bfbe-a6f15b4a2c2b")
+		(uuid "70dad53d-93d6-4058-ac97-22927d1b49e7")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 	(property "Value" "OKI-78SR-3.3/1.5-W36-C"
 		(at 0 4.7 0)
 		(layer "F.Fab")
-		(uuid "3534fbc0-faae-419e-96f4-6f6696572ab1")
+		(uuid "50946eec-37ff-40b1-a4d0-a07e12e8cbc0")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "15f444d6-32f0-4394-b721-dbb2dd06da8c")
+		(uuid "e71dd8ba-2879-4931-a25b-b6cad3cbb968")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2c9a48bb-89a7-465e-b084-1cba8a6a1742")
+		(uuid "18064592-4301-4867-83fc-9565fc74ceea")
 		(effects
 			(font
 				(size 1 1)
@@ -57,7 +57,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c643b941-d861-4db2-9fb7-fe6fcc50e872")
+		(uuid "8f7f3977-abb3-4c5f-bec5-79b40ed0a953")
 		(effects
 			(font
 				(size 1 1)
@@ -69,7 +69,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7b0d0218-1e81-4c02-9473-3334ebab1583")
+		(uuid "1b513f7b-f0e8-4369-bef0-40156ba8b713")
 		(effects
 			(font
 				(size 1 1)
@@ -81,7 +81,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4021c56b-0d4f-46c3-b747-db5dbf09f74c")
+		(uuid "5823eb06-1c2c-4f1c-94f2-de9b9ba5a2e1")
 		(effects
 			(font
 				(size 1 1)
@@ -93,7 +93,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5d7e7d8f-0616-48b5-87f5-9e167025cd94")
+		(uuid "dee23d31-26a6-4a5d-8d3c-6ae618fc1e31")
 		(effects
 			(font
 				(size 1 1)
@@ -103,43 +103,43 @@
 	)
 	(fp_line
 		(start -4.2 3.3)
-		(end -5.2 -5.34)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "af5adfd0-e21d-4dd7-a15d-1f83706c50b5")
-	)
-	(fp_line
-		(start -5.2 -5.34)
-		(end 5.2 -5.34)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "c3ba2f6d-bc50-4085-bb9a-6ff186501a96")
-	)
-	(fp_line
-		(start 5.2 -5.34)
 		(end 5.2 3.3)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "cfefd601-0c5f-4f9f-b27b-fa10657d4ed2")
+		(uuid "403f1a7a-0300-408c-b420-a59e3e4f3527")
 	)
 	(fp_line
 		(start 5.2 3.3)
+		(end 5.2 -5.34)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2b5c7fe3-7287-44af-82d1-559d40eb38b1")
+	)
+	(fp_line
+		(start 5.2 -5.34)
+		(end -5.2 -5.34)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56f3adaf-509b-46ab-8e61-5e891eb1808e")
+	)
+	(fp_line
+		(start -5.2 -5.34)
 		(end -5.2 2.3)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "5867c365-247e-45f1-9b07-e96e47e4f652")
+		(uuid "e3b03867-1ca2-4a38-a136-81f39625aeac")
 	)
 	(fp_line
 		(start -5.2 2.3)
@@ -149,7 +149,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4aa6035c-8fc5-450c-b157-328238f797f6")
+		(uuid "74a70a99-2122-487e-8394-9add653c23f2")
 	)
 	(fp_line
 		(start -5.31 -5.45)
@@ -159,7 +159,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "19c9ceb1-9ea7-4d31-9c2a-75985fdf7000")
+		(uuid "f805e5d0-ae65-4b79-bea8-f281731e72ac")
 	)
 	(fp_line
 		(start 5.31 -5.45)
@@ -169,7 +169,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a5416a7d-3090-4ff9-b17f-61359e21da42")
+		(uuid "6ec3bf5b-7277-41c9-8cc3-e36958072418")
 	)
 	(fp_line
 		(start 5.31 3.41)
@@ -179,7 +179,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "94a9ede0-3e61-4c5d-aa20-3a3115986984")
+		(uuid "0168d067-621a-41e5-b2c9-84a86e3df5f2")
 	)
 	(fp_line
 		(start -5.31 3.41)
@@ -189,7 +189,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "304d6ad6-e99a-4159-978d-ee38183bfe29")
+		(uuid "96be04f3-bec6-4ac8-a71d-82a0669e0a07")
 	)
 	(fp_circle
 		(center -3.84 0)
@@ -200,7 +200,7 @@
 		)
 		(fill solid)
 		(layer "F.SilkS")
-		(uuid "50cb8332-dd3c-4c88-929d-08a4bb6b0d51")
+		(uuid "e17b008b-58f7-4051-ad4d-7a00ab5d6583")
 	)
 	(fp_line
 		(start -5.46 -5.59)
@@ -210,7 +210,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "5ae80662-a1de-451e-9a1e-173c9b8f19d3")
+		(uuid "4210e89d-9e19-4776-bc67-5d9a1eb5ed09")
 	)
 	(fp_line
 		(start 5.46 -5.59)
@@ -220,7 +220,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "3f9988cd-f596-4484-a5b0-697754c67bb0")
+		(uuid "13f25045-4cbf-4372-8276-da21b136a3bf")
 	)
 	(fp_line
 		(start 5.46 3.81)
@@ -230,7 +230,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "09806552-40b2-4b70-bb34-b05ddab9c8c6")
+		(uuid "b89323d1-0993-4293-b493-eda3dac1f853")
 	)
 	(fp_line
 		(start -5.46 3.81)
@@ -240,28 +240,28 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "030fa554-87a6-4517-a57a-b8d1b12ad405")
+		(uuid "19381973-a581-49d6-882d-513b14dce51f")
 	)
 	(pad "1" thru_hole rect
 		(at -2.54 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
-		(uuid "7a5617a9-d1df-4056-9ed9-9c7b2864308e")
+		(uuid "677449ea-5069-47b4-8381-60f158f09fa4")
 	)
 	(pad "2" thru_hole circle
 		(at 0 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
-		(uuid "734976ed-3643-466b-ad06-d296721c9e8a")
+		(uuid "c076d562-b9e4-4bf2-9430-1cbc0a554a24")
 	)
 	(pad "3" thru_hole circle
 		(at 2.54 0)
 		(size 2 2)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
-		(uuid "8ded245f-7b02-49e4-883c-592af711a016")
+		(uuid "03f31c17-074f-4cf8-aba0-3d0a24be9e16")
 	)
 	(model "${KIPRJMOD}/PartsLib/3D/OKI-78SR-3.3_1.5-W36-C.step"
 		(offset

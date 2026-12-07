@@ -1,0 +1,208 @@
+(footprint "UWE-24_3-Q12NB-C"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata Power Solutions UWE-24/3-Q12NB-C, UWE series isolated 72 W single output 1/8 brick DC-DC converter, 9-36 V input, 24 V 3 A, baseplate, 58.4 x 22.9 x 12.2 mm; DOSA land pattern: dia 1.40 mm holes at pins 1-3/5-7, dia 1.91 mm at pins 4 & 8")
+	(tags "Murata UWE DC-DC converter isolated 1/8 brick 72W")
+	(property "Reference" "PS**"
+		(at 0 -6.35 0)
+		(layer "F.SilkS")
+		(uuid "6cdeb101-17a6-45b1-ac37-30a1fd0d6aef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "UWE-24/3-Q12NB-C"
+		(at 0 21.59 0)
+		(layer "F.Fab")
+		(uuid "376b4d19-20e5-4b5d-83af-22628e6ebe63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/UWE_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "acd384a3-60f1-488b-8354-b7de893bb0ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Murata Power Solutions UWE-24/3-Q12NB-C, UWE series isolated 72 W single output 1/8 brick DC-DC converter, 9-36 V input, 24 V 3 A, baseplate, 58.4 x 22.9 x 12.2 mm; DOSA land pattern: dia 1.40 mm holes at pins 1-3/5-7, dia 1.91 mm at pins 4 & 8"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b0007ce-e797-4573-901f-4f80d39bf865")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba98aab3-af88-4be5-87de-86b4f006f8ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "UWE-24/3-Q12NB-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d4c1ccfe-d20c-417a-8e49-70072a09c748")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "UWE"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b3cf3278-be76-4bb7-abd4-e4c4545a4ebd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -3.8 -3.83)
+		(end 54.6 19.07)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "566e5ba2-a1f6-4089-8f6f-2ca700047103")
+	)
+	(fp_rect
+		(start -3.9099999999999997 -3.94)
+		(end 54.71 19.18)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2fe97b88-051c-4b6c-85f1-e4c2eb73f3a5")
+	)
+	(fp_rect
+		(start -4.05 -4.08)
+		(end 54.85 19.32)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ca3071cb-9690-44e3-99c5-2d3f8ad5f443")
+	)
+	(fp_line
+		(start -3.9099999999999997 16.18)
+		(end -0.9099999999999997 19.18)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6f42ce42-be15-43e1-968f-6372441c89e3")
+	)
+	(pad "1" thru_hole rect
+		(at 0.0 15.24)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "95ac0022-0c76-46a6-a901-6b5af7e0538a")
+	)
+	(pad "2" thru_hole circle
+		(at 0.0 7.62)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dcaf46f1-575b-4196-a257-6f9106d3f188")
+	)
+	(pad "3" thru_hole circle
+		(at 0.0 0.0)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "071b0e97-a66f-4edb-9a43-e15becc8c1c9")
+	)
+	(pad "4" thru_hole circle
+		(at 50.8 0.0)
+		(size 3.2 3.2)
+		(drill 1.91)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b9354b0a-94fb-4a70-bcdc-95f564f08ad4")
+	)
+	(pad "5" thru_hole circle
+		(at 50.8 3.81)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b3b09fa5-6fe7-4c5f-83b0-7f9d0ace9c5c")
+	)
+	(pad "6" thru_hole circle
+		(at 50.8 7.62)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3ddf55b7-8472-4a95-8ec3-c0e31b289690")
+	)
+	(pad "7" thru_hole circle
+		(at 50.8 11.43)
+		(size 2.4 2.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3274bb4f-939a-4261-abf8-d43a93b933c7")
+	)
+	(pad "8" thru_hole circle
+		(at 50.8 15.24)
+		(size 3.2 3.2)
+		(drill 1.91)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ea3038bc-3718-437f-9a2e-23f1d9a973f3")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/UWE-24_3-Q12NB-C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

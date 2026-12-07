@@ -1,0 +1,347 @@
+	(footprint "PAH-28_16-D48PBH-C"
+		(version 20260206)
+		(generator "pcbnew")
+		(generator_version "10.0")
+		(layer "F.Cu")
+		(descr "Murata PAH series isolated 450W half-brick DC-DC converter, 28V 16A, 36-75V input, baseplate THT, 58.42x60.96x12.7 mm, pins 1.016/2.083 mm dia, 4x dia 3.2 mm M3 mounting holes")
+		(tags "Murata PAH DC-DC converter isolated half-brick THT baseplate")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+	(property "Reference" "PS**"
+		(at 0 -32.48 0)
+		(layer "F.SilkS")
+		(uuid "7981f3e9-2782-4379-b3e8-df93a53daa55")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PAH-28/16-D48PBH-C"
+		(at 0 32.48 0)
+		(layer "F.Fab")
+		(uuid "cb065f73-a432-4b5c-a07a-edd9691c6705")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://pim.murata.com/asset/pim4/isolatedDCDCconverter/PAH-28-450_PDF_ISOLATEDDCDCCONVERTER"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f374719-f8a5-47df-b9e9-f2d0b0416002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Isolated 450W single-output regulated DC-DC converter, 36-75VDC input (48V nominal), 28V 16A output, 2250VDC basic isolation, 1/2 brick baseplate package, positive-logic remote on/off, remote sense, output trim, conformal coating"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17267cd5-eab0-42e8-a2ef-9b13944ebd76")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Murata Power Solutions"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33955f5b-c6df-44c5-b555-c28847b223de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "PAH-28/16-D48PBH-C"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7763ab07-17eb-4881-a18d-ebc174c8b03a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Series" "PAH"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ebe52588-7d7a-41fe-ad1a-780527d5a9b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "1/2 Brick (DIP, through-hole, baseplate, conformal coating)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2235b8cd-c006-40ae-90b7-a2aae7195a0f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -27.21 30.48)
+		(end 29.21 30.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "13734155-05ef-440f-83bb-c9366be068aa")
+	)
+	(fp_line
+		(start 29.21 30.48)
+		(end 29.21 -30.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d43964e4-0652-48de-b271-70d390a59f1d")
+	)
+	(fp_line
+		(start 29.21 -30.48)
+		(end -29.21 -30.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "020efc57-abf7-4eab-a245-83b26ac2dc8f")
+	)
+	(fp_line
+		(start -29.21 -30.48)
+		(end -29.21 28.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43449384-b183-49eb-a696-9e2ffb7de77a")
+	)
+	(fp_line
+		(start -29.21 28.48)
+		(end -27.21 30.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bdf1f0b-2933-49f6-a3f7-559dfc8fe0fa")
+	)
+	(fp_line
+		(start -29.32 -30.59)
+		(end 29.32 -30.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90abfcef-28d5-4a00-bacb-b6a927a141a4")
+	)
+	(fp_line
+		(start 29.32 -30.59)
+		(end 29.32 30.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a38056a-33f7-4a9a-9d76-a5bc18671a75")
+	)
+	(fp_line
+		(start 29.32 30.59)
+		(end -29.32 30.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a850314a-ce2d-49dd-a92b-d012dc1c33db")
+	)
+	(fp_line
+		(start -29.32 30.59)
+		(end -29.32 -30.59)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "15a454ba-a2fe-433b-8993-f309c70edb8d")
+	)
+	(fp_circle
+		(center -26.01 27.28)
+		(end -25.76 27.28)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "8d7ea81e-a237-4e13-8dc9-74cdbd26ef37")
+	)
+	(fp_line
+		(start -29.46 -30.73)
+		(end 29.46 -30.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "53f42229-b356-41a1-a3f5-2edc4cf4fe1a")
+	)
+	(fp_line
+		(start 29.46 -30.73)
+		(end 29.46 30.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4030c058-9025-454f-a235-635936c6ead6")
+	)
+	(fp_line
+		(start 29.46 30.73)
+		(end -29.46 30.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c8087f66-0717-4a57-bfd7-404f699f0440")
+	)
+	(fp_line
+		(start -29.46 30.73)
+		(end -29.46 -30.73)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "86f51c5e-ce90-4385-aed4-31ecff8c9c82")
+	)
+	(pad "4" thru_hole circle
+		(at -24.13 -17.78)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "68e0c67b-e530-4911-bfc0-ff9b4c01938c")
+	)
+	(pad "3" thru_hole circle
+		(at -24.13 -7.62)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8311b873-eb37-48d0-9303-66eadd4271a2")
+	)
+	(pad "2" thru_hole circle
+		(at -24.13 7.62)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2dc11bb3-fa02-41e3-b510-3e8fe6e9cf6e")
+	)
+	(pad "1" thru_hole rect
+		(at -24.13 17.78)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a3508210-41d2-42d2-b6bf-c8d6fa5c9e7c")
+	)
+	(pad "5" thru_hole circle
+		(at 24.13 -17.78)
+		(size 3.6 3.6)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e7a0c8fa-51cd-49a8-96b6-303b5b39be43")
+	)
+	(pad "6" thru_hole circle
+		(at 24.13 -7.62)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1743fbc9-8b6c-44e0-bd9f-af66d6950943")
+	)
+	(pad "7" thru_hole circle
+		(at 24.13 0)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3d3f32cb-3d79-4430-9be4-9add2be6119f")
+	)
+	(pad "8" thru_hole circle
+		(at 24.13 7.62)
+		(size 2.2 2.2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "33737097-1042-47b7-9129-fc3a8f308767")
+	)
+	(pad "9" thru_hole circle
+		(at 24.13 17.78)
+		(size 3.6 3.6)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b7be83aa-ce68-4f3e-b0ba-d147709576d3")
+	)
+	(pad "" np_thru_hole circle
+		(at -24.13 -25.4)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "f0eee0c0-2d60-473f-b07b-9cf1cecff51a")
+	)
+	(pad "" np_thru_hole circle
+		(at 24.13 -25.4)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "917af05c-d481-484c-a657-731890399a47")
+	)
+	(pad "" np_thru_hole circle
+		(at -24.13 25.4)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "41e802a1-34db-4a4a-9809-f1d6c198e7a5")
+	)
+	(pad "" np_thru_hole circle
+		(at 24.13 25.4)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "870de0ea-648f-47d2-b45d-8fbd19f086d3")
+	)
+	(model "${KIPRJMOD}/PartsLib/3D/PAH-28_16-D48PBH-C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	)
