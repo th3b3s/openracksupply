@@ -6,10 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-11-29")
+		(date "2026-12-09")
 		(rev "A")
-		(company "Corzine Lab, University of California, Santa Cruz")
-		(comment 1 "Prepared by Kon")
+		(comment 1 "Prepared by Kon L.")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
