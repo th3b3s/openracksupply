@@ -818,6 +818,30 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 168.91 81.28)
+		(uuid "0d0fe441-502f-4911-a929-51fadefaf0c8")
+	)
+	(no_connect
+		(at 168.91 91.44)
+		(uuid "3ae07d7e-ea8f-47ca-88f9-0b554f2195a4")
+	)
+	(no_connect
+		(at 168.91 86.36)
+		(uuid "5186258e-483e-4401-9bfb-20ab7d8366e9")
+	)
+	(no_connect
+		(at 168.91 83.82)
+		(uuid "8979c1e0-889b-4146-b509-5a8dd459c2c0")
+	)
+	(no_connect
+		(at 168.91 88.9)
+		(uuid "e195fb26-43ad-4028-97ae-980fef05a4df")
+	)
+	(no_connect
+		(at 168.91 93.98)
+		(uuid "f2d830ef-372e-42fd-9694-d124c318714a")
+	)
 	(hierarchical_label "ADDR_1"
 		(shape input)
 		(at 133.35 81.28 180)

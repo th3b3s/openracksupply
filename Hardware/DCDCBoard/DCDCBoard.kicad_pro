@@ -742,7 +742,7 @@
         "uuid": "d09017b7-9bb2-4a32-a451-ba266d3392f7"
       }
     ],
-    "used_designators": "AT1-2,C1-225,D1-42,FL1,H1-8,IC1-15,J1-4,LED1-4,PS1-15,Q1-14,R1-82,TP1-32,U1-7,Y1",
+    "used_designators": "FL1,PS1-15,Y1,TP1-3,TP5-32,R1-62,R70,LED1-4,IC1-15,D1-42,C1-225,Q1-14,U1-4",
     "variants": []
   },
   "sheets": [
@@ -797,22 +797,6 @@
     [
       "8799d432-6dd1-41f5-bc83-f33c9196764b",
       "SingleChannelDriver1"
-    ],
-    [
-      "be8cd5bc-9712-43f0-a704-106d154fc472",
-      "Temp Sense"
-    ],
-    [
-      "324b3720-8264-46e6-ad34-ce546f20cfb6",
-      "Voltage Sense"
-    ],
-    [
-      "cec7aba6-e775-4e16-b780-872e8398d4a9",
-      "Power"
-    ],
-    [
-      "b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3",
-      "Backplane Connector"
     ]
   ],
   "text_variables": {},
