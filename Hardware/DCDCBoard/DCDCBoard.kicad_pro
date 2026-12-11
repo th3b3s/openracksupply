@@ -742,7 +742,7 @@
         "uuid": "d09017b7-9bb2-4a32-a451-ba266d3392f7"
       }
     ],
-    "used_designators": "FL1,PS1-15,Y1,TP1-3,TP5-32,R1-62,R70,LED1-4,IC1-15,D1-42,C1-225,Q1-14,U1-4",
+    "used_designators": "C1-225,D1-42,FL1,IC1-15,LED1-4,PS1-15,Q1-14,R1-62,R70,TP1-3,TP5-32,U1-4,Y1",
     "variants": []
   },
   "sheets": [
