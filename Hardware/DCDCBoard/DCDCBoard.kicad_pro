@@ -797,6 +797,22 @@
     [
       "8799d432-6dd1-41f5-bc83-f33c9196764b",
       "SingleChannelDriver1"
+    ],
+    [
+      "be8cd5bc-9712-43f0-a704-106d154fc472",
+      "Temp Sense"
+    ],
+    [
+      "324b3720-8264-46e6-ad34-ce546f20cfb6",
+      "Voltage Sense"
+    ],
+    [
+      "cec7aba6-e775-4e16-b780-872e8398d4a9",
+      "Power"
+    ],
+    [
+      "b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3",
+      "Backplane Connector"
     ]
   ],
   "text_variables": {},

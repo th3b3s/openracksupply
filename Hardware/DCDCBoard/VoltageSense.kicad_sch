@@ -3167,7 +3167,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOIC127P1030X265-16N"
+		(property "Footprint" "InverterCom:SOIC127P1030X265-16N"
 			(at 117.17 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4318,7 +4318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOIC127P1030X265-16N"
+		(property "Footprint" "InverterCom:SOIC127P1030X265-16N"
 			(at 14.3 111.76 0)
 			(hide yes)
 			(show_name no)
