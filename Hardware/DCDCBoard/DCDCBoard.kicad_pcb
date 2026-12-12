@@ -651,7 +651,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "020e01ad-e3ed-483c-8426-05b8b8a0473e")
-		(at 14.4475 133.75)
+		(at 115.5525 138.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C183"
@@ -1160,13 +1160,13 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "03246f7f-ae6d-403e-9df6-27a1c88b5b2a")
-		(at 90 35 90)
+		(at 80 38 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C34"
 			(at 3.75 -9.2 90)
 			(layer "F.SilkS")
-			(uuid "5d9a299d-3cec-45b9-93ab-c464dca22c56")
+			(uuid "4d3543f9-47b8-4ecd-988d-bcd0fe8b8091")
 			(effects
 				(font
 					(size 1 1)
@@ -1177,7 +1177,7 @@
 		(property "Value" "200BXW270MEFR16X30"
 			(at 3.75 9.2 90)
 			(layer "F.Fab")
-			(uuid "d4dd8881-94ea-4dc5-819e-92322721fe28")
+			(uuid "16555200-4f24-4397-9cb5-566a8c3d0ae8")
 			(effects
 				(font
 					(size 1 1)
@@ -1189,7 +1189,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8dd50f4d-05e5-4f93-a765-46c171de9789")
+			(uuid "865f97fa-4d0f-456d-a4be-582ea55b253b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1201,7 +1201,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6f208c6-c48b-4390-b1f0-0d9126029ffd")
+			(uuid "a5ee6f6d-9d4a-4212-88d6-7af7dbf0c18b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1980,7 +1980,7 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "045987fd-1fe6-4125-a04c-a57416688fa5")
-		(at 211.5 34.4 90)
+		(at 220 38 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C38"
@@ -3819,7 +3819,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0a1c9b2a-4b23-423d-a6b5-6052a2882230")
-		(at 20.4575 133.75)
+		(at 121.5625 138.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C189"
@@ -4151,7 +4151,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0b302d99-196b-42f1-8093-a822f30bd2b3")
-		(at 8.4375 129.5)
+		(at 109.5425 134.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C134"
@@ -4309,7 +4309,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0bd3c2f1-2b2e-44e2-a404-0137208ea07d")
-		(at 20.4575 116.75)
+		(at 121.5625 121.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C185"
@@ -4467,7 +4467,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0c3b0966-97f6-4618-8add-c0adfa6ca88b")
-		(at 14.4475 121)
+		(at 115.5525 125.75)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C138"
@@ -8216,13 +8216,13 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "1cfcea33-9ed7-4bc3-8e83-f8317329d12b")
-		(at 211.5 15.65 90)
+		(at 220 19 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C39"
 			(at 3.75 -9.2 90)
 			(layer "F.SilkS")
-			(uuid "943f2b0c-511b-43fd-9b01-0cf0004ff45c")
+			(uuid "da09fcd0-da3f-48fb-9d07-092e08bff4e0")
 			(effects
 				(font
 					(size 1 1)
@@ -8233,7 +8233,7 @@
 		(property "Value" "200BXW270MEFR16X30"
 			(at 3.75 9.2 90)
 			(layer "F.Fab")
-			(uuid "56fb4d91-16c6-452c-8947-73c44a65cb31")
+			(uuid "d0deffa4-3074-4a2b-903e-52ca00f3b075")
 			(effects
 				(font
 					(size 1 1)
@@ -8245,7 +8245,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ae9f5e8-a45f-4065-86c7-5b747f2a843a")
+			(uuid "6a356e60-7c48-48a9-b92d-b69f6d6036e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8257,7 +8257,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "31ca407d-1672-4133-b122-3a490b2f41d0")
+			(uuid "a774e511-5e15-4207-8f75-05efa681fafa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9368,7 +9368,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "21422359-4f4c-4b77-bdbf-31643c88f5f5")
-		(at 26.4675 121)
+		(at 127.5725 125.75)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C192"
@@ -9684,7 +9684,7 @@
 	(footprint "InverterCom:SOIC127P1030X265-16N"
 		(layer "F.Cu")
 		(uuid "21ed753a-6c5a-4d8d-8671-95dc9ce09626")
-		(at 113.805 79.475 -90)
+		(at 112 78 -90)
 		(descr "16-SOIC")
 		(tags "Attenuator or Isolator")
 		(property "Reference" "IC12"
@@ -12064,7 +12064,7 @@
 	(footprint "InverterCom:74437636351012"
 		(layer "F.Cu")
 		(uuid "2915979a-4f0c-4cb9-92f4-ddb8529d14a7")
-		(at 184 23.25 90)
+		(at 190 25 90)
 		(descr "Wurth Elektronik eiSos WE-HCFT 74437636351012 110 uH +/-20% flat-wire shielded THT high-current inductor, size 3635; blade terminals 8.0 x 0.7 mm on 11.5 x 24.3 mm staggered centers, recommended slots 9.5 x 1.7 mm per Wurth datasheet 2024-11-06")
 		(tags "inductor power through-hole shielded flat wire wurth WE-HCFT 74437636351012")
 		(property "Reference" "L3"
@@ -12602,11 +12602,11 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "F.Cu")
 		(uuid "2a4fd7f8-5b15-46d6-a9df-2e14fe8f1041")
-		(at 226.9 35.55)
+		(at 227 59 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R17"
-			(at 0 -2.2 0)
+			(at 0 -2.2 90)
 			(layer "F.SilkS")
 			(uuid "6c1dd87e-580f-4798-b876-511b033b5b4e")
 			(effects
@@ -12617,7 +12617,7 @@
 			)
 		)
 		(property "Value" "MSMA2512R0080FEN"
-			(at 0 2.2 0)
+			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "e496466a-99ce-4f09-b8ea-b6422ce72002")
 			(effects
@@ -12628,7 +12628,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-msma-automotive-smd-current-sense-resistor-metal-strip-data-sheet-elx1179.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0aa3b56a-b403-4b2a-8c52-07bd40d52ce9")
@@ -12640,7 +12640,7 @@
 			)
 		)
 		(property "Description" "Eaton MSMA 8 mOhm 2 W +/-1% NiCu metal-strip current-sense resistor, 2512 (6432), AEC-Q200"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e93036c-3318-40d9-afa1-b817c59189b6")
@@ -12651,7 +12651,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Eaton"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12664,7 +12664,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MSMA2512R0080FEN"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12677,7 +12677,7 @@
 			)
 		)
 		(property "Resistance" "0.008 ohm"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12690,7 +12690,7 @@
 			)
 		)
 		(property "Series" "MSMA"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12703,7 +12703,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12716,7 +12716,7 @@
 			)
 		)
 		(property "Power Rating" "2 W"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12729,7 +12729,7 @@
 			)
 		)
 		(property "TCR" "±50 ppm/°C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12742,7 +12742,7 @@
 			)
 		)
 		(property "Temperature Range" "-55 °C to +170 °C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12755,7 +12755,7 @@
 			)
 		)
 		(property "Package" "2512 (6432 Metric)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -12811,26 +12811,6 @@
 			(uuid "9db5fd7a-70fa-4bf6-b0d3-6189c555aca0")
 		)
 		(fp_line
-			(start -3.175 -1.55)
-			(end 3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "99e246c6-65ab-4e01-b0a8-d0eedb341006")
-		)
-		(fp_line
-			(start -3.175 1.55)
-			(end -3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a77c92e0-68d2-4ca2-a65b-415644196e26")
-		)
-		(fp_line
 			(start 3.175 -1.55)
 			(end 3.175 1.55)
 			(stroke
@@ -12839,6 +12819,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "e54cc84d-54ee-41d3-96fc-db407efb1381")
+		)
+		(fp_line
+			(start -3.175 -1.55)
+			(end 3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "99e246c6-65ab-4e01-b0a8-d0eedb341006")
 		)
 		(fp_line
 			(start 3.175 1.55)
@@ -12850,8 +12840,18 @@
 			(layer "F.Fab")
 			(uuid "988ad9c2-61a3-49f1-acc6-b00e71ff26df")
 		)
+		(fp_line
+			(start -3.175 1.55)
+			(end -3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a77c92e0-68d2-4ca2-a65b-415644196e26")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "caa74342-4b02-4ea2-bdbe-b007d0db5990")
 			(effects
@@ -12862,7 +12862,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3.1 0)
+			(at -3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VOUT+_Z")
@@ -12870,7 +12870,7 @@
 			(uuid "94361838-ddb1-4f7b-b75f-22e02202688f")
 		)
 		(pad "2" smd rect
-			(at 3.1 0)
+			(at 3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/PowerStage/HalfBridge/PHASE_Z")
@@ -13051,7 +13051,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2e591885-b91e-4865-b856-5b2f0e18625b")
-		(at 8.4375 116.75)
+		(at 109.5425 121.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C75"
@@ -13209,7 +13209,7 @@
 	(footprint "InverterCom:SOIC127P1030X265-16N"
 		(layer "F.Cu")
 		(uuid "2e6b2788-df9b-4ea8-aae7-da79338f60c7")
-		(at 188.555 79.2 -90)
+		(at 199 79 -90)
 		(descr "16-SOIC")
 		(tags "Attenuator or Isolator")
 		(property "Reference" "IC9"
@@ -14891,7 +14891,7 @@
 	(footprint "InverterCom:IPF067N20NM6ATMA1"
 		(layer "F.Cu")
 		(uuid "31d1cec9-ae23-4e8a-bb15-2fc1128af5b3")
-		(at 53.9 55.975)
+		(at 43.4 55.975)
 		(descr "Infineon IPF067N20NM6ATMA1, N-Channel MOSFET, 200 V, RDS(on) max 6.7 mΩ, ID 138 A, OptiMOS™ 6, D²PAK 7pin (PG-TO263-7)")
 		(tags "MOSFET N-Channel D2PAK PG-TO263-7 TO-263")
 		(property "Reference" "Q1"
@@ -16063,11 +16063,11 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "F.Cu")
 		(uuid "34141726-bba5-4718-91ee-0a006db0d6f9")
-		(at 226.9 41.1)
+		(at 232.55 59 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R18"
-			(at 0 -2.2 0)
+			(at 0 -2.2 90)
 			(layer "F.SilkS")
 			(uuid "95ff599e-ee9a-44a1-90a7-75f51fa83356")
 			(effects
@@ -16078,7 +16078,7 @@
 			)
 		)
 		(property "Value" "MSMA2512R0080FEN"
-			(at 0 2.2 0)
+			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "fb2b4fca-03a7-426d-9652-73ae9254e1d2")
 			(effects
@@ -16089,7 +16089,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-msma-automotive-smd-current-sense-resistor-metal-strip-data-sheet-elx1179.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c819e9c-917f-4d04-9755-d76f1f0f311d")
@@ -16101,7 +16101,7 @@
 			)
 		)
 		(property "Description" "Eaton MSMA 8 mOhm 2 W +/-1% NiCu metal-strip current-sense resistor, 2512 (6432), AEC-Q200"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19470647-2e26-4997-ae1f-cacb0d9a3c54")
@@ -16112,7 +16112,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Eaton"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16125,7 +16125,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MSMA2512R0080FEN"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16138,7 +16138,7 @@
 			)
 		)
 		(property "Resistance" "0.008 ohm"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16151,7 +16151,7 @@
 			)
 		)
 		(property "Series" "MSMA"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16164,7 +16164,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16177,7 +16177,7 @@
 			)
 		)
 		(property "Power Rating" "2 W"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16190,7 +16190,7 @@
 			)
 		)
 		(property "TCR" "±50 ppm/°C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16203,7 +16203,7 @@
 			)
 		)
 		(property "Temperature Range" "-55 °C to +170 °C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16216,7 +16216,7 @@
 			)
 		)
 		(property "Package" "2512 (6432 Metric)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16272,26 +16272,6 @@
 			(uuid "b98d688e-ed47-4a91-aaa9-74601457113a")
 		)
 		(fp_line
-			(start -3.175 -1.55)
-			(end 3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "dd6989cb-9ed0-409c-8cb3-d61ff9087513")
-		)
-		(fp_line
-			(start -3.175 1.55)
-			(end -3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "af42ada5-b621-4cf1-835a-e09a05a5aef6")
-		)
-		(fp_line
 			(start 3.175 -1.55)
 			(end 3.175 1.55)
 			(stroke
@@ -16300,6 +16280,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "3312d4ed-47e8-4fa1-92eb-41bc71f6dc0b")
+		)
+		(fp_line
+			(start -3.175 -1.55)
+			(end 3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "dd6989cb-9ed0-409c-8cb3-d61ff9087513")
 		)
 		(fp_line
 			(start 3.175 1.55)
@@ -16311,8 +16301,18 @@
 			(layer "F.Fab")
 			(uuid "fb610260-ca34-4f30-905a-374419de2603")
 		)
+		(fp_line
+			(start -3.175 1.55)
+			(end -3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "af42ada5-b621-4cf1-835a-e09a05a5aef6")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e6d1689f-ccd6-48e4-90a9-ea2d6d817b92")
 			(effects
@@ -16323,7 +16323,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3.1 0)
+			(at -3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VOUT+_Z")
@@ -16331,7 +16331,7 @@
 			(uuid "fd5b6249-4714-4502-880f-c8d8df4cad46")
 		)
 		(pad "2" smd rect
-			(at 3.1 0)
+			(at 3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/PowerStage/HalfBridge/PHASE_Z")
@@ -17953,7 +17953,7 @@
 	(footprint "InverterCom:IPF067N20NM6ATMA1"
 		(layer "F.Cu")
 		(uuid "3a119df8-beb0-4b9a-b50a-d3b4e523a284")
-		(at 66.25 55.975)
+		(at 55.75 55.975)
 		(descr "Infineon IPF067N20NM6ATMA1, N-Channel MOSFET, 200 V, RDS(on) max 6.7 mΩ, ID 138 A, OptiMOS™ 6, D²PAK 7pin (PG-TO263-7)")
 		(tags "MOSFET N-Channel D2PAK PG-TO263-7 TO-263")
 		(property "Reference" "Q4"
@@ -20977,7 +20977,7 @@
 	(footprint "InverterCom:74437636351012"
 		(layer "F.Cu")
 		(uuid "3f6f11e7-12c5-4a07-b987-a2f26a77aace")
-		(at 62.5 23.75 90)
+		(at 50 25 90)
 		(descr "Wurth Elektronik eiSos WE-HCFT 74437636351012 110 uH +/-20% flat-wire shielded THT high-current inductor, size 3635; blade terminals 8.0 x 0.7 mm on 11.5 x 24.3 mm staggered centers, recommended slots 9.5 x 1.7 mm per Wurth datasheet 2024-11-06")
 		(tags "inductor power through-hole shielded flat wire wurth WE-HCFT 74437636351012")
 		(property "Reference" "L1"
@@ -21687,7 +21687,7 @@
 	(footprint "InverterCom:SOIC127P1030X265-16N"
 		(layer "F.Cu")
 		(uuid "41730fbe-bf19-4446-987f-dec54a8b80ed")
-		(at 53.325 78.425 -90)
+		(at 51 78 -90)
 		(descr "16-SOIC")
 		(tags "Attenuator or Isolator")
 		(property "Reference" "IC10"
@@ -22774,13 +22774,13 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "46f7c39f-8531-4922-a555-d75a4abbfdd4")
-		(at 90 16.25 90)
+		(at 80 19 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C35"
 			(at 3.75 -9.2 90)
 			(layer "F.SilkS")
-			(uuid "2245491a-aa58-40cd-9981-a8cf326d71e7")
+			(uuid "5cfdc673-6937-4e92-8558-1d8d06331f32")
 			(effects
 				(font
 					(size 1 1)
@@ -22791,7 +22791,7 @@
 		(property "Value" "200BXW270MEFR16X30"
 			(at 3.75 9.2 90)
 			(layer "F.Fab")
-			(uuid "fc711674-86ae-4e58-8999-f0aaf5185e5f")
+			(uuid "a6878abd-e47f-44a5-94fa-bf0ea312e04c")
 			(effects
 				(font
 					(size 1 1)
@@ -22803,7 +22803,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab112f6a-fde6-499a-b515-2d38a0f3c33b")
+			(uuid "e7ce7b1f-4a42-44bf-acef-269e3f15edbc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22815,7 +22815,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5142c31b-8050-40d5-bbf4-c6e8bb48e713")
+			(uuid "5aa20e58-4a7f-4e0e-aec4-2d97fd55d403")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23880,7 +23880,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "4a720533-62ae-4e59-bb0c-8e438f6ac9a0")
-		(at 20.4575 129.5)
+		(at 121.5625 134.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C188"
@@ -25267,11 +25267,11 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "F.Cu")
 		(uuid "513aef25-40b6-44ac-aba8-d03706357394")
-		(at 226.9 24.45)
+		(at 215.9 59 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R15"
-			(at 0 -2.2 0)
+			(at 0 -2.2 90)
 			(layer "F.SilkS")
 			(uuid "fdd7a2d8-4d48-4484-bbb7-9b53d98ab8eb")
 			(effects
@@ -25282,7 +25282,7 @@
 			)
 		)
 		(property "Value" "MSMA2512R0080FEN"
-			(at 0 2.2 0)
+			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "cb45635b-b4e1-4cd0-ab54-d7fd3c64685e")
 			(effects
@@ -25293,7 +25293,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-msma-automotive-smd-current-sense-resistor-metal-strip-data-sheet-elx1179.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ef7f8a23-af94-4590-a685-5917acf3f6ab")
@@ -25305,7 +25305,7 @@
 			)
 		)
 		(property "Description" "Eaton MSMA 8 mOhm 2 W +/-1% NiCu metal-strip current-sense resistor, 2512 (6432), AEC-Q200"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1162097c-2d70-4992-8b3f-ca80d42a15a6")
@@ -25316,7 +25316,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Eaton"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25329,7 +25329,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MSMA2512R0080FEN"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25342,7 +25342,7 @@
 			)
 		)
 		(property "Resistance" "0.008 ohm"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25355,7 +25355,7 @@
 			)
 		)
 		(property "Series" "MSMA"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25368,7 +25368,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25381,7 +25381,7 @@
 			)
 		)
 		(property "Power Rating" "2 W"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25394,7 +25394,7 @@
 			)
 		)
 		(property "TCR" "±50 ppm/°C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25407,7 +25407,7 @@
 			)
 		)
 		(property "Temperature Range" "-55 °C to +170 °C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25420,7 +25420,7 @@
 			)
 		)
 		(property "Package" "2512 (6432 Metric)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25476,26 +25476,6 @@
 			(uuid "b850cc1f-dfc3-4d99-b889-fbb826b6d2a0")
 		)
 		(fp_line
-			(start -3.175 -1.55)
-			(end 3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "5d116be1-e268-492e-81d2-895774dc2c8e")
-		)
-		(fp_line
-			(start -3.175 1.55)
-			(end -3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "2e762ae6-a9eb-436a-85ec-00fc88eb5cb2")
-		)
-		(fp_line
 			(start 3.175 -1.55)
 			(end 3.175 1.55)
 			(stroke
@@ -25504,6 +25484,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "7cb738cc-a334-497d-8138-df8cf1c1577d")
+		)
+		(fp_line
+			(start -3.175 -1.55)
+			(end 3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5d116be1-e268-492e-81d2-895774dc2c8e")
 		)
 		(fp_line
 			(start 3.175 1.55)
@@ -25515,8 +25505,18 @@
 			(layer "F.Fab")
 			(uuid "305030d4-832a-46f8-b706-007d50e6d8ca")
 		)
+		(fp_line
+			(start -3.175 1.55)
+			(end -3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2e762ae6-a9eb-436a-85ec-00fc88eb5cb2")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1fb043d1-757b-486e-aa9f-edd0d56061b9")
 			(effects
@@ -25527,7 +25527,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3.1 0)
+			(at -3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VOUT+_Z")
@@ -25535,7 +25535,7 @@
 			(uuid "cdad5a33-67bc-467c-818a-c0b0d7f1b17e")
 		)
 		(pad "2" smd rect
-			(at 3.1 0)
+			(at 3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/PowerStage/HalfBridge/PHASE_Z")
@@ -27769,7 +27769,7 @@
 	(footprint "InverterCom:SOIC127P1030X265-16N"
 		(layer "F.Cu")
 		(uuid "5a13555c-022a-4899-a6d0-46c3a98ee516")
-		(at 66.5 78.425 -90)
+		(at 75 78 -90)
 		(descr "16-SOIC")
 		(tags "Attenuator or Isolator")
 		(property "Reference" "IC11"
@@ -28524,13 +28524,13 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "5b998930-c822-4f1e-b680-03f3de3bf4f8")
-		(at 149.4 18.325 90)
+		(at 150 19 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C37"
 			(at 3.75 -9.2 90)
 			(layer "F.SilkS")
-			(uuid "ad8d5895-0fef-4864-b7fd-8e25fd243608")
+			(uuid "498ec681-f4e8-4f75-a37b-8bfd0bdaf62a")
 			(effects
 				(font
 					(size 1 1)
@@ -28541,7 +28541,7 @@
 		(property "Value" "200BXW270MEFR16X30"
 			(at 3.75 9.2 90)
 			(layer "F.Fab")
-			(uuid "14de768c-a247-4d95-93f9-dbd889f68914")
+			(uuid "27c9a52b-c684-4de8-b9d8-9f98e4efab72")
 			(effects
 				(font
 					(size 1 1)
@@ -28553,7 +28553,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cb0a3d5a-3016-48c7-85ca-a4237f307f04")
+			(uuid "57b5ea8a-111d-4780-997f-b7cb86f56001")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28565,7 +28565,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e537bbc-f65a-4eca-b57b-2d1283a6a28d")
+			(uuid "09798376-7517-4877-b7ef-24a459204756")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29216,7 +29216,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5c89bbfd-90fe-462f-b996-b9cfc09c1e82")
-		(at 14.4475 112.5)
+		(at 115.5525 117.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C136"
@@ -30651,13 +30651,13 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "65b469c8-8995-4a3e-a16c-4489984b68f3")
-		(at 36 55)
+		(at 25.5 55)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C30"
 			(at 3.75 -9.2 0)
 			(layer "F.SilkS")
-			(uuid "33726d6b-67f4-4695-9d3e-2a265c0469ec")
+			(uuid "0d160ae0-0640-4f4d-a824-2fd92a57eb56")
 			(effects
 				(font
 					(size 1 1)
@@ -30668,7 +30668,7 @@
 		(property "Value" "200BXW270MEFR16X30"
 			(at 3.75 9.2 0)
 			(layer "F.Fab")
-			(uuid "ca2b8d4c-574a-4e2b-b952-84a11f9ef23d")
+			(uuid "07f18e76-46ab-43b3-96a1-c1fd5a4368dd")
 			(effects
 				(font
 					(size 1 1)
@@ -30680,7 +30680,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb355dfb-bde9-47eb-b20e-82bcfb82eeb8")
+			(uuid "1fdbe2c6-2870-4410-98d3-f36ff66af302")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30692,7 +30692,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "77a774cb-13f7-4baa-8b8c-16854ce5956f")
+			(uuid "f37975c5-c862-4ae8-8de3-536664af0902")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30997,7 +30997,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "6840bac1-14a1-4ef9-99ca-50fc9a9244c3")
-		(at 26.4675 125.25)
+		(at 127.5725 130)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C193"
@@ -31155,7 +31155,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "68429af8-5637-4387-8a6d-6d2162efc667")
-		(at 26.4675 112.5)
+		(at 127.5725 117.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C190"
@@ -34064,7 +34064,7 @@
 	(footprint "Package_QFP:LQFP-176_24x24mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "761ce660-2591-43bd-ac05-bce9d75d6f55")
-		(at 49.235 128.955)
+		(at 150.34 133.705)
 		(descr "LQFP, 176 Pin (https://www.st.com/resource/en/datasheet/stm32f207vg.pdf#page=163)")
 		(tags "LQFP QFP")
 		(property "Reference" "U1"
@@ -38589,7 +38589,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "829bcf90-3c9f-406e-bc05-8e048ec8879f")
-		(at 26.4675 116.75)
+		(at 127.5725 121.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C191"
@@ -39063,7 +39063,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "84094db3-1a4c-47e3-b8c2-df3e36390a3c")
-		(at 8.4375 125.25)
+		(at 109.5425 130)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C77"
@@ -39988,7 +39988,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "89ac9f6a-8ac0-472d-ab47-29e860e268ee")
-		(at 14.4475 125.25)
+		(at 115.5525 130)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C139"
@@ -41507,7 +41507,7 @@
 	(footprint "InverterCom:74437636351012"
 		(layer "F.Cu")
 		(uuid "907e3ab5-e084-4726-8dbf-712619cccebf")
-		(at 121.9 24.575 90)
+		(at 120 25 90)
 		(descr "Wurth Elektronik eiSos WE-HCFT 74437636351012 110 uH +/-20% flat-wire shielded THT high-current inductor, size 3635; blade terminals 8.0 x 0.7 mm on 11.5 x 24.3 mm staggered centers, recommended slots 9.5 x 1.7 mm per Wurth datasheet 2024-11-06")
 		(tags "inductor power through-hole shielded flat wire wurth WE-HCFT 74437636351012")
 		(property "Reference" "L2"
@@ -42993,7 +42993,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9a8b2dfb-514e-470d-a7da-3d2118d5c834")
-		(at 21.5175 137.98)
+		(at 122.6225 142.73)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R27"
@@ -45437,7 +45437,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a3bff365-888d-43d2-b7e6-2c6f3612d563")
-		(at 21.5175 142.19)
+		(at 122.6225 146.94)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R28"
@@ -49605,7 +49605,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "aef8b91f-3b54-4060-8228-8b85f70ff360")
-		(at 21.5175 146.4)
+		(at 122.6225 151.15)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R70"
@@ -50516,7 +50516,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b2715311-be6f-43e4-9ecd-afa3174ba83a")
-		(at 8.4375 112.5)
+		(at 109.5425 117.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C74"
@@ -51622,7 +51622,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b440f992-76e9-47c0-b5de-e68bc483c4d0")
-		(at 8.4375 121)
+		(at 109.5425 125.75)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C76"
@@ -51780,7 +51780,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b630fd1c-c7db-4824-acea-fb92b6f4e502")
-		(at 8.4375 133.75)
+		(at 109.5425 138.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C135"
@@ -53946,7 +53946,7 @@
 	(footprint "InverterCom:SOIC127P1030X265-16N"
 		(layer "F.Cu")
 		(uuid "bcb886cb-4f81-45c2-83eb-ec624fb46060")
-		(at 126.9 79.75 -90)
+		(at 132 78 -90)
 		(descr "16-SOIC")
 		(tags "Attenuator or Isolator")
 		(property "Reference" "IC13"
@@ -54701,7 +54701,7 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "bdc3e17f-5e99-4f59-a014-2652ad032af9")
-		(at 77.25 55)
+		(at 66.75 55)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C32"
@@ -55363,11 +55363,11 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "F.Cu")
 		(uuid "bf4e1d70-bebc-4a44-bd90-2b0944615525")
-		(at 226.9 30)
+		(at 221.45 59 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R16"
-			(at 0 -2.2 0)
+			(at 0 -2.2 90)
 			(layer "F.SilkS")
 			(uuid "af2aeca1-1865-4898-b370-e7c0eeb9f61c")
 			(effects
@@ -55378,7 +55378,7 @@
 			)
 		)
 		(property "Value" "MSMA2512R0080FEN"
-			(at 0 2.2 0)
+			(at 0 2.2 90)
 			(layer "F.Fab")
 			(uuid "52d64362-e4c4-4b79-bac7-e6aae5bd5b3c")
 			(effects
@@ -55389,7 +55389,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-msma-automotive-smd-current-sense-resistor-metal-strip-data-sheet-elx1179.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d64f299-cbca-442b-9a2c-d8d7a2530249")
@@ -55401,7 +55401,7 @@
 			)
 		)
 		(property "Description" "Eaton MSMA 8 mOhm 2 W +/-1% NiCu metal-strip current-sense resistor, 2512 (6432), AEC-Q200"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "641230b1-1db9-4d9a-840d-74c523b76d43")
@@ -55412,7 +55412,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Eaton"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55425,7 +55425,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "MSMA2512R0080FEN"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55438,7 +55438,7 @@
 			)
 		)
 		(property "Resistance" "0.008 ohm"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55451,7 +55451,7 @@
 			)
 		)
 		(property "Series" "MSMA"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55464,7 +55464,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55477,7 +55477,7 @@
 			)
 		)
 		(property "Power Rating" "2 W"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55490,7 +55490,7 @@
 			)
 		)
 		(property "TCR" "±50 ppm/°C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55503,7 +55503,7 @@
 			)
 		)
 		(property "Temperature Range" "-55 °C to +170 °C"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55516,7 +55516,7 @@
 			)
 		)
 		(property "Package" "2512 (6432 Metric)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55572,26 +55572,6 @@
 			(uuid "a58a5a7a-1477-4868-895d-32ce1f7a8223")
 		)
 		(fp_line
-			(start -3.175 -1.55)
-			(end 3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a3470806-12ec-4516-a60b-f8d819d0d558")
-		)
-		(fp_line
-			(start -3.175 1.55)
-			(end -3.175 -1.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "56507bcd-ed2f-4915-81d4-59aa1a877edb")
-		)
-		(fp_line
 			(start 3.175 -1.55)
 			(end 3.175 1.55)
 			(stroke
@@ -55600,6 +55580,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "d11144b5-291c-4426-9808-4f4d8e074987")
+		)
+		(fp_line
+			(start -3.175 -1.55)
+			(end 3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a3470806-12ec-4516-a60b-f8d819d0d558")
 		)
 		(fp_line
 			(start 3.175 1.55)
@@ -55611,8 +55601,18 @@
 			(layer "F.Fab")
 			(uuid "3df64461-8e49-4be9-9300-f813da5246b4")
 		)
+		(fp_line
+			(start -3.175 1.55)
+			(end -3.175 -1.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "56507bcd-ed2f-4915-81d4-59aa1a877edb")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "08b3eeb9-6733-49a0-9a27-496ab137829f")
 			(effects
@@ -55623,7 +55623,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -3.1 0)
+			(at -3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VOUT+_Z")
@@ -55631,7 +55631,7 @@
 			(uuid "d9e051a7-83cf-46c3-8b3b-f6e147c4aa61")
 		)
 		(pad "2" smd rect
-			(at 3.1 0)
+			(at 3.1 0 90)
 			(size 2.1 4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/PowerStage/HalfBridge/PHASE_Z")
@@ -56128,7 +56128,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c0556055-6019-4216-8ed1-3305f5259e06")
-		(at 14.4475 116.75)
+		(at 115.5525 121.5)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C137"
@@ -58322,7 +58322,7 @@
 	(footprint "Crystal:Crystal_HC49-4H_Vertical"
 		(layer "F.Cu")
 		(uuid "c6034043-151a-4d7e-b712-555b80727778")
-		(at 9.5475 139.23)
+		(at 110.6525 143.98)
 		(descr "HC-49-4H, Crystal, http://5hertz.com/pdfs/04404_D.pdf")
 		(property "Reference" "Y1"
 			(at 2.44 -3.52 0)
@@ -59357,7 +59357,7 @@
 	(footprint "InverterCom:200BXW270MEFR16X30"
 		(layer "F.Cu")
 		(uuid "c875b93e-a661-4a96-9aca-0ab463198239")
-		(at 149.4 35.825 90)
+		(at 150 38 90)
 		(descr "Rubycon BXW radial aluminum electrolytic capacitor, 270 uF 200 VDC, +/-20%, case 16x30 mm (DxL), lead pitch 7.5 mm, lead dia 0.8 mm, 12000 h @ 105 C")
 		(tags "capacitor electrolytic radial THT Rubycon BXW")
 		(property "Reference" "C36"
@@ -62115,7 +62115,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d639cb6e-4efd-4ff5-b00a-ee2cfaca1bfe")
-		(at 20.4575 121)
+		(at 121.5625 125.75)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C186"
@@ -68429,7 +68429,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "ee1cdf2f-c0b3-4854-8df3-8564751e1aa6")
-		(at 14.4475 129.5)
+		(at 115.5525 134.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C182"
@@ -69377,7 +69377,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "f1579089-f6fe-4fc3-a67c-b92908f7998b")
-		(at 20.4575 125.25)
+		(at 121.5625 130)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C187"
@@ -72785,7 +72785,7 @@
 	(footprint "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "fea698d0-1b2a-45a9-aaae-44d9d0458cb1")
-		(at 20.4575 112.5)
+		(at 121.5625 117.25)
 		(descr "Capacitor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C184"
@@ -72943,13 +72943,13 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "10029143-0f19-474e-8282-c5305987ba40")
-		(at 114.95 42.075 90)
+		(at 110.55 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R10"
 			(at 0 2.2 90)
 			(layer "B.SilkS")
-			(uuid "a5a3cfdb-5b1b-463a-b790-429694b1a8b8")
+			(uuid "1ef8fc12-7ec0-4bd0-aa05-0ad655743a10")
 			(effects
 				(font
 					(size 1 1)
@@ -72961,7 +72961,7 @@
 		(property "Value" "MSMA2512R0080FEN"
 			(at 0 -2.2 90)
 			(layer "B.Fab")
-			(uuid "804cb984-86d7-40d0-ba3d-7299c23972dd")
+			(uuid "1e80c33b-9b0e-4be9-864d-05cfe3ef79f1")
 			(effects
 				(font
 					(size 1 1)
@@ -72974,7 +72974,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "54a02763-c228-4941-8e00-e1881fb478ca")
+			(uuid "93b332b1-2664-4ea0-8e1e-0b29aa8f75c6")
 			(effects
 				(font
 					(size 1 1)
@@ -72987,7 +72987,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "862d4146-e1fb-4ed2-a3f3-446434c2c2fa")
+			(uuid "14239e0a-407a-41c3-8195-78b37cd632c7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73248,7 +73248,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "1578c8ac-9221-41f8-924c-6eb55e99c0d3")
-		(at 184 41.25 90)
+		(at 186.1 42 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R8"
@@ -73553,7 +73553,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "1c773814-2a10-469b-8c76-96bc526451c3")
-		(at 50.85 41.25 90)
+		(at 35 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R12"
@@ -73858,13 +73858,13 @@
 	(footprint "InverterCom:MGJ2D121509MPCR7"
 		(layer "B.Cu")
 		(uuid "319af6ed-c7c5-4b58-b729-690144e13fcb")
-		(at 69 77.995 90)
+		(at 75 78 90)
 		(descr "MGJ2D121509MPC-R7-1")
 		(tags "Power Supply")
 		(property "Reference" "PS10"
 			(at 13.5 -0.0025 90)
 			(layer "B.SilkS")
-			(uuid "3a498bf1-dc4b-498d-8bb7-33da8d489d63")
+			(uuid "5546598e-ad9e-4885-80bd-cdfb96e56669")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73877,7 +73877,7 @@
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "5397c206-4974-472d-a4de-5f72ddf840f6")
+			(uuid "9b8db0ef-d912-40d7-8324-e0b1cc193b91")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73890,7 +73890,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1d0b9090-5f6e-4731-9076-ebd039fb72eb")
+			(uuid "974d31a0-61c7-40fd-b57b-006a7b1277bd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73903,7 +73903,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c54b2242-f2bd-4ae2-9900-f5573b20c609")
+			(uuid "9792fd4f-a24b-4d59-ab32-d299e6a1b713")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -74282,7 +74282,7 @@
 	(footprint "InverterCom:MGJ2D121509MPCR7"
 		(layer "B.Cu")
 		(uuid "3a2826ab-e331-44dd-add5-d09f5cee1113")
-		(at 195.5 78.925 90)
+		(at 200 78 90)
 		(descr "MGJ2D121509MPC-R7-1")
 		(tags "Power Supply")
 		(property "Reference" "PS9"
@@ -74706,7 +74706,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "5079a4bf-5585-4b81-81b9-6a0d606c8072")
-		(at 172.9 41.25 90)
+		(at 175 42 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R14"
@@ -75011,13 +75011,13 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "5f91ae7c-5584-4cba-88e4-f725a8a9c658")
-		(at 126.05 42.075 90)
+		(at 121.65 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R4"
 			(at 0 2.2 90)
 			(layer "B.SilkS")
-			(uuid "825b2d72-c52d-4a40-b70f-d814728c054f")
+			(uuid "0e4fe384-297e-4daf-9d9d-61c0e8800cb1")
 			(effects
 				(font
 					(size 1 1)
@@ -75029,7 +75029,7 @@
 		(property "Value" "MSMA2512R0080FEN"
 			(at 0 -2.2 90)
 			(layer "B.Fab")
-			(uuid "30caf339-9467-4418-b095-390def8fa4c5")
+			(uuid "d8148be5-6e93-4ac5-a325-a1f42b001ed7")
 			(effects
 				(font
 					(size 1 1)
@@ -75042,7 +75042,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f503680e-ab3a-4421-a3d2-ea83a39fa15b")
+			(uuid "26114549-51c6-4f21-8e8f-500d1125261b")
 			(effects
 				(font
 					(size 1 1)
@@ -75055,7 +75055,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5faec8e9-21be-45c5-a981-2d343bdba217")
+			(uuid "94ccc643-c882-439d-9285-6d51dd697cf8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -75316,7 +75316,7 @@
 	(footprint "InverterCom:MGJ2D121509MPCR7"
 		(layer "B.Cu")
 		(uuid "6afcdf6f-a4be-4eea-98c7-cd5be5a7ab8c")
-		(at 111.9 79.475 90)
+		(at 112 78 90)
 		(descr "MGJ2D121509MPC-R7-1")
 		(tags "Power Supply")
 		(property "Reference" "PS13"
@@ -75740,13 +75740,13 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "73f1acae-6d51-43c9-aa8a-3a8c595035aa")
-		(at 120.5 42.075 90)
+		(at 116.1 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R7"
 			(at 0 2.2 90)
 			(layer "B.SilkS")
-			(uuid "417e1cad-a7db-4c7a-86c1-7925e0882c77")
+			(uuid "6da0f2af-c090-4f12-bc57-78807c4ec776")
 			(effects
 				(font
 					(size 1 1)
@@ -75758,7 +75758,7 @@
 		(property "Value" "MSMA2512R0080FEN"
 			(at 0 -2.2 90)
 			(layer "B.Fab")
-			(uuid "a3e1088d-00e7-4733-a9ad-30fed4df8dbd")
+			(uuid "7ecd5244-ba0d-4556-b766-e76eb6bf4962")
 			(effects
 				(font
 					(size 1 1)
@@ -75771,7 +75771,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d9aba35c-44e2-4928-b8fe-49259f39ea57")
+			(uuid "9407ef92-7029-4571-96d5-0d53066e8899")
 			(effects
 				(font
 					(size 1 1)
@@ -75784,7 +75784,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "dd346f2a-bcd9-4303-9c23-7d0161d58677")
+			(uuid "adc2d21a-0e90-467e-b836-ad3939f51517")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -76045,7 +76045,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "7c0deb11-4bf1-4113-8449-6102045799d4")
-		(at 189.55 41.25 90)
+		(at 191.65 42 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R5"
@@ -76350,7 +76350,7 @@
 	(footprint "InverterCom:MGJ2D121509MPCR7"
 		(layer "B.Cu")
 		(uuid "8e933287-1001-498b-9271-bb4036ea2098")
-		(at 131.9 79.75 90)
+		(at 132 78 90)
 		(descr "MGJ2D121509MPC-R7-1")
 		(tags "Power Supply")
 		(property "Reference" "PS12"
@@ -76774,7 +76774,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "92500aa1-e971-4798-b76a-64a74923879f")
-		(at 61.95 41.25 90)
+		(at 46.1 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R6"
@@ -77079,13 +77079,13 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "a54d3e4c-a30a-48d9-b795-d18d96b2a0d3")
-		(at 109.4 42.075 90)
+		(at 105 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R13"
 			(at 0 2.2 90)
 			(layer "B.SilkS")
-			(uuid "2793cb6c-4cd5-4a88-9cdb-a43f66c4c7cd")
+			(uuid "cf4d498d-01a2-4d20-b82e-33b602b1a636")
 			(effects
 				(font
 					(size 1 1)
@@ -77097,7 +77097,7 @@
 		(property "Value" "MSMA2512R0080FEN"
 			(at 0 -2.2 90)
 			(layer "B.Fab")
-			(uuid "ba8a4ddf-f8d7-4e74-90f8-91cdcea6d6db")
+			(uuid "dc354efd-9cd0-47ce-8109-cdd55f65e779")
 			(effects
 				(font
 					(size 1 1)
@@ -77110,7 +77110,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0346f2df-64a2-48b7-9b1a-3c1507753626")
+			(uuid "9758dfe1-a1a0-4013-a912-c7f496beaa1e")
 			(effects
 				(font
 					(size 1 1)
@@ -77123,7 +77123,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2f963c53-b78b-473c-835f-f6776df3f005")
+			(uuid "0dd30439-2b99-46ca-83f9-7f9b5ad2fe24")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77384,7 +77384,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "b2c756ad-6c1d-4464-a7f2-a88767381c01")
-		(at 178.45 41.25 90)
+		(at 180.55 42 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R11"
@@ -77689,7 +77689,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "d5893001-86c3-445f-8940-8a45457504a7")
-		(at 67.5 41.25 90)
+		(at 51.65 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R3"
@@ -77994,7 +77994,7 @@
 	(footprint "InverterCom:MSMA2512R0080FEN"
 		(layer "B.Cu")
 		(uuid "dd02e9e9-8615-4ef1-858e-6dccdd379b57")
-		(at 56.4 41.25 90)
+		(at 40.55 41.9 90)
 		(descr "Eaton MSMA2512R0080FEN 8 mOhm 2 W NiCu metal-strip current-sense resistor, 2512 (6432 metric), Eaton ELX1179 recommended land pattern 2.1 x 4.0 mm pads, 4.1 mm gap")
 		(tags "resistor shunt current sense metal strip Eaton MSMA 2512 6432")
 		(property "Reference" "R9"
@@ -78723,7 +78723,7 @@
 	(footprint "InverterCom:MGJ2D121509MPCR7"
 		(layer "B.Cu")
 		(uuid "e463bd98-9b18-4af6-8a82-9fa663b26a12")
-		(at 51.5 78.425 90)
+		(at 51 78 90)
 		(descr "MGJ2D121509MPC-R7-1")
 		(tags "Power Supply")
 		(property "Reference" "PS11"
