@@ -864,6 +864,28 @@
 		)
 		(uuid "1da44173-ee56-4c24-8fcb-10d54ff03cf2")
 	)
+	(hierarchical_label "PHASE_W_AC"
+		(shape input)
+		(at 143.51 73.66 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2136e9a7-3995-4945-bd47-eece0aad05c4")
+	)
+	(hierarchical_label "CHASSIS_GND"
+		(shape input)
+		(at 158.75 73.66 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "26e5163a-6b36-4576-bfe6-e3068a09d972")
+	)
 	(hierarchical_label "ADDR_4"
 		(shape input)
 		(at 133.35 88.9 180)
@@ -940,17 +962,6 @@
 			(justify left)
 		)
 		(uuid "474ec544-2314-4cb1-b9a4-4045da09510f")
-	)
-	(hierarchical_label "PHASE_W_AC"
-		(shape input)
-		(at 158.75 73.66 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "56ff79c9-2f45-4cf4-84b4-892987037313")
 	)
 	(hierarchical_label "CAN_GND"
 		(shape input)
@@ -1050,17 +1061,6 @@
 			(justify left)
 		)
 		(uuid "931342e2-2031-4fbc-bcd8-d44cd1ab88c3")
-	)
-	(hierarchical_label "CHASSIS_GND"
-		(shape input)
-		(at 143.51 73.66 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9d02c86b-7e28-484e-84e0-1e20585fcb9b")
 	)
 	(hierarchical_label "ADDR_7"
 		(shape input)
