@@ -669,6 +669,268 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "InverterCom:LTST-C230GKT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LED"
+				(at 12.7 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "LTST-C230GKT"
+				(at 12.7 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LEDC3216X120N"
+				(at 12.7 -93.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 12.7 -193.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Description" "Lite-On LTST-C230GKT Green LED, 569 nm, 3016 (1206), Rectangle Lens SMD Package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.2"
+				(at 12.7 -393.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Mouser Part Number" "859-LTST-C230GKT"
+				(at 12.7 -493.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lite-On/LTST-C230GKT?qs=7ZnIBiPc9DrbEstVFO1DAg%3D%3D"
+				(at 12.7 -593.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Manufacturer_Name" "Lite-On"
+				(at 12.7 -693.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Manufacturer_Part_Number" "LTST-C230GKT"
+				(at 12.7 -793.65 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(symbol "LTST-C230GKT_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 10.16 2.54) (xy 10.16 -2.54) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.334 4.318) (xy 4.572 3.556) (xy 3.81 5.08) (xy 5.334 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 2.54) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.874 4.318) (xy 7.112 3.556) (xy 6.35 5.08) (xy 7.874 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 2.54) (xy 6.35 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 12.7 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "InverterCom:MGJ2D121509MPC-R7"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1860,6 +2122,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 39.37) (xy 212.09 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6bf3cf-3971-4567-95c8-1ee744e1400d")
+	)
+	(wire
+		(pts
 			(xy 204.47 116.84) (xy 204.47 119.38)
 		)
 		(stroke
@@ -2340,6 +2612,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 39.37) (xy 242.57 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe98ca8-139d-4a58-8041-e0096f649d43")
+	)
+	(wire
+		(pts
 			(xy 152.4 72.39) (xy 152.4 78.74)
 		)
 		(stroke
@@ -2397,6 +2679,16 @@
 			(type default)
 		)
 		(uuid "c4cb875f-58ac-40d2-b2ce-11137803f910")
+	)
+	(wire
+		(pts
+			(xy 214.63 39.37) (xy 212.09 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c66ac8c0-2bf2-4787-862b-6638f1108e70")
 	)
 	(wire
 		(pts
@@ -2530,6 +2822,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 39.37) (xy 242.57 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a889fa-c6f0-44cf-b3b4-bbc9b97faeda")
+	)
+	(wire
+		(pts
 			(xy 120.65 67.31) (xy 120.65 68.58)
 		)
 		(stroke
@@ -2608,6 +2910,16 @@
 		)
 		(uuid "09b3706d-4842-432b-9633-8933b2e57fa1")
 	)
+	(label "+15V_B"
+		(at 212.09 43.18 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "262800c2-7681-4602-8db6-cf9d1691b6eb")
+	)
 	(label "-9V_B"
 		(at 137.16 114.3 0)
 		(effects
@@ -2637,6 +2949,16 @@
 			(justify right bottom)
 		)
 		(uuid "8a331717-010d-4580-a780-3292599c73a7")
+	)
+	(label "GND_B"
+		(at 242.57 44.45 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a8080e8-b819-4919-8eef-509a134d5537")
 	)
 	(label "GND_B"
 		(at 180.34 144.78 0)
@@ -3201,6 +3523,168 @@
 				)
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
 					(reference "C121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:LTST-C230GKT")
+		(at 237.49 39.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08a70658-50be-4072-b0c9-dc31a6bf5ce5")
+		(property "Reference" "LED1"
+			(at 229.87 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LTST-C230GKT"
+			(at 229.87 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LEDC3216X120N"
+			(at 224.79 -54.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 -154.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Description" "Lite-On LTST-C230GKT Green LED, 569 nm, 3016 (1206), Rectangle Lens SMD Package"
+			(at 237.49 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.2"
+			(at 224.79 -354.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Mouser Part Number" "859-LTST-C230GKT"
+			(at 224.79 -454.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Lite-On/LTST-C230GKT?qs=7ZnIBiPc9DrbEstVFO1DAg%3D%3D"
+			(at 224.79 -554.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer_Name" "Lite-On"
+			(at 224.79 -654.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LTST-C230GKT"
+			(at 224.79 -754.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "1"
+			(uuid "e2331271-2601-4e6f-a25e-31f3db9f973b")
+		)
+		(pin "2"
+			(uuid "8318ee93-8f2d-4e98-9b43-623c008a8c29")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "LED3")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "LED4")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "LED1")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "LED2")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "LED5")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "LED6")
 					(unit 1)
 				)
 			)
@@ -4611,6 +5095,105 @@
 				)
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85111f53-d3d3-49e0-b72a-c08165f4c3bc")
+		(property "Reference" "R83"
+			(at 213.868 36.576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7"
+			(at 213.868 38.354 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
+			(at 218.44 37.592 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "77d60c28-bd00-475b-b6ae-7065c398bb2e")
+		)
+		(pin "1"
+			(uuid "ce6afc3d-a18c-4312-9e9f-c041cc61174c")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "R85")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "R86")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "R83")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "R84")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
+					(reference "R87")
+					(unit 1)
+				)
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
+					(reference "R88")
 					(unit 1)
 				)
 			)
