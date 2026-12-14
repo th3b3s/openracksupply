@@ -178319,7 +178319,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LEDC3216X120N"
+		(property "Footprint" "InverterCom:LEDC3216X120N"
 			(at 12.7 -93.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -178581,7 +178581,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LEDC3216X120N"
+		(property "Footprint" "InverterCom:LEDC3216X120N"
 			(at 12.7 -93.65 0)
 			(show_name no)
 			(do_not_autoplace no)
