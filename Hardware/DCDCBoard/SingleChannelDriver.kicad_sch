@@ -3520,7 +3520,7 @@
 				)
 			)
 		)
-		(property "Footprint" "InverterCom:LEDC3216X120N"
+		(property "Footprint" "LEDC3216X120N"
 			(at 224.79 -54.28 0)
 			(hide yes)
 			(show_name no)

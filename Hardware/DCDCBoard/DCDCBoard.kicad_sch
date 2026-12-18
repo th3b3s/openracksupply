@@ -1654,6 +1654,17 @@
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
+		(at 180.34 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1ec3b024-f2bb-4ac7-a830-56cdc2b4c548")
+	)
+	(hierarchical_label "GND_A"
+		(shape input)
 		(at 180.34 82.55 180)
 		(effects
 			(font
@@ -1687,7 +1698,7 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 180.34 33.02 180)
+		(at 173.99 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1728,17 +1739,6 @@
 			(justify right)
 		)
 		(uuid "428be50c-fdbd-45d4-8c4d-ab85d6be9e13")
-	)
-	(hierarchical_label "GND_A"
-		(shape input)
-		(at 180.34 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "51a66037-0432-465a-a086-7039233b92e1")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
