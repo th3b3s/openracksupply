@@ -2871,7 +2871,7 @@
 		(uuid "09b3706d-4842-432b-9633-8933b2e57fa1")
 	)
 	(label "+15V_B"
-		(at 207.01 54.61 270)
+		(at 214.63 39.37 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2911,7 +2911,7 @@
 		(uuid "8a331717-010d-4580-a780-3292599c73a7")
 	)
 	(label "GND_B"
-		(at 207.01 46.99 0)
+		(at 237.49 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3520,7 +3520,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LEDC3216X120N"
+		(property "Footprint" "InverterCom:LEDC3216X120N"
 			(at 224.79 -54.28 0)
 			(hide yes)
 			(show_name no)
