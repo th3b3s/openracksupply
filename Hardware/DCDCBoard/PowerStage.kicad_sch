@@ -1659,6 +1659,12 @@
 		(color 0 0 0 0)
 		(uuid "f66ec274-a2a4-4d07-b596-3e89d633a2fa")
 	)
+	(junction
+		(at 123.19 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9c0d0c8-633a-43c6-a561-1e7ba21148c7")
+	)
 	(no_connect
 		(at 191.77 129.54)
 		(uuid "3d0dcaea-012d-490b-8948-c88abb515ce8")
@@ -1963,6 +1969,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 124.46) (xy 110.49 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48b02696-4b6a-4f07-a9df-ca9325c1264c")
+	)
+	(wire
+		(pts
 			(xy 128.27 147.32) (xy 128.27 144.78)
 		)
 		(stroke
@@ -2213,6 +2229,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 116.84) (xy 123.19 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90620c8c-75ab-4e41-8b16-b87fd3a6dc70")
+	)
+	(wire
+		(pts
 			(xy 185.42 124.46) (xy 191.77 124.46)
 		)
 		(stroke
@@ -2260,6 +2286,16 @@
 			(type default)
 		)
 		(uuid "a814a72b-7aae-465d-a68a-0c9958548d54")
+	)
+	(wire
+		(pts
+			(xy 74.93 124.46) (xy 110.49 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9e6e60d-3dea-4387-a161-ea7f55a7942b")
 	)
 	(wire
 		(pts
@@ -2636,17 +2672,6 @@
 			(justify right)
 		)
 		(uuid "4552caf9-7712-471a-b456-5963ed69346d")
-	)
-	(hierarchical_label "V+_OUT_Z"
-		(shape input)
-		(at 74.93 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4a0c0873-4f70-4dbc-8a63-456428b1a7ea")
 	)
 	(hierarchical_label "SIGMA_DELTA_CLKIN_3"
 		(shape input)
