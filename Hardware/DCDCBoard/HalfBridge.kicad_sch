@@ -3866,6 +3866,17 @@
 		)
 		(uuid "648d3ee5-f7e8-4cb5-b5ca-4fc9f8f57830")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 139.7 163.83 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e76066e-143d-4593-b84e-126022c0e8a2")
+	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
 		(at 109.22 27.94 180)
@@ -4019,17 +4030,6 @@
 			(justify right)
 		)
 		(uuid "ef87a2dc-f79d-4295-bca2-cc0c196a08d4")
-	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
-		(shape input)
-		(at 139.7 163.83 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f0099fbe-0cc7-4e79-8e61-c62784fd63fe")
 	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)

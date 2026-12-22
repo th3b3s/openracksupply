@@ -1863,7 +1863,7 @@
 		)
 		(uuid "375e9cd6-282e-4720-8ef9-4fa04ceacd86")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+	(hierarchical_label "SIGMA_DELTA_CLKIN_2"
 		(shape input)
 		(at 96.52 115.57 270)
 		(effects
@@ -1907,7 +1907,7 @@
 		)
 		(uuid "4b61678d-d16a-4f34-ad1c-fb0bffb5c853")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+	(hierarchical_label "SIGMA_DELTA_CLKIN_1"
 		(shape input)
 		(at 199.39 116.84 270)
 		(effects

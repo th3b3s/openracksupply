@@ -1698,7 +1698,7 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 173.99 38.1 180)
+		(at 180.34 30.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -814,6 +814,427 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "InverterCom:LMK1C1108APWR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "LMK1C1108APWR"
+				(at 12.7 25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Footprint" "InverterCom:TSSOP-16_4.4x5mm_P0.65mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmk1c1108a.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1.8V, 2.5V and 3.3V low-noise asynchronous 1:8 LVCMOS clock buffer, 250 MHz, TSSOP-16 (PW)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Name" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "LMK1C1108APWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mouser Part Number" "595-LMK1C1108APWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "clock buffer fanout LVCMOS LMK1C1108"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSSOP*4.4x5mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LMK1C1108APWR_0_1"
+				(rectangle
+					(start -12.7 22.86)
+					(end 12.7 -20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LMK1C1108APWR_1_1"
+				(pin input line
+					(at -17.78 15.24 0)
+					(length 5.08)
+					(name "CLKIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 17.78 0)
+					(length 5.08)
+					(name "1G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 17.78 180)
+					(length 5.08)
+					(name "Y0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "Y4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -12.7 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "Y6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "Y7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "Y5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -15.24 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "Y2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "Y3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 15.24 180)
+					(length 5.08)
+					(name "Y1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "InverterCom:MSMA2512R0080FEN"
 			(pin_numbers
 				(hide yes)
@@ -1071,16 +1492,34 @@
 		(uuid "04502b7d-2dc0-40e7-b308-6488fa352f79")
 	)
 	(junction
+		(at 58.42 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1efe046c-f0be-47c5-a956-bfec82f60ec3")
+	)
+	(junction
 		(at 175.26 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "250aee5e-78f0-46da-abd5-1a9de048824d")
 	)
 	(junction
+		(at 50.8 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f8423ec-b140-41be-884e-9e5187ca55a3")
+	)
+	(junction
 		(at 166.37 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39664979-9164-4e78-aec9-e00d17e21338")
+	)
+	(junction
+		(at 40.64 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a621124-f18c-4c13-9b96-efde279894d9")
 	)
 	(junction
 		(at 133.35 113.03)
@@ -1111,6 +1550,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53c7bfd0-8d19-4dde-83dc-25ed9ec6f794")
+	)
+	(junction
+		(at 45.72 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "552bae01-6cbd-43d0-8ef0-4182b8f3ee1b")
+	)
+	(junction
+		(at 40.64 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63a2bd47-45f9-479a-94f0-93cff676c7b4")
+	)
+	(junction
+		(at 45.72 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68d23bed-197e-4397-9d1a-dba11da582a5")
 	)
 	(junction
 		(at 154.94 147.32)
@@ -1147,6 +1604,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "98d911db-2788-41ed-88a2-3baf835cb8b2")
+	)
+	(junction
+		(at 58.42 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99e70290-9f3d-474f-948f-ccdc7dabda48")
 	)
 	(junction
 		(at 185.42 119.38)
@@ -1199,6 +1662,14 @@
 	(no_connect
 		(at 191.77 129.54)
 		(uuid "3d0dcaea-012d-490b-8948-c88abb515ce8")
+	)
+	(no_connect
+		(at 93.98 176.53)
+		(uuid "ed1e0d14-6377-49b2-b160-bdee794634f5")
+	)
+	(no_connect
+		(at 93.98 173.99)
+		(uuid "ff258441-1d43-4a43-97a0-7fabb19e01d7")
 	)
 	(wire
 		(pts
@@ -1262,6 +1733,26 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 173.99) (xy 40.64 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10c2813a-ecc1-411a-811e-18ce5892b0ce")
+	)
+	(wire
+		(pts
+			(xy 58.42 173.99) (xy 58.42 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "145046cf-c869-4c16-9294-3aa6c7d8aea0")
+	)
+	(wire
+		(pts
 			(xy 152.4 142.24) (xy 154.94 142.24)
 		)
 		(stroke
@@ -1269,6 +1760,16 @@
 			(type default)
 		)
 		(uuid "1859b916-fc4f-4b09-81bd-672917a8c0a4")
+	)
+	(wire
+		(pts
+			(xy 58.42 176.53) (xy 58.42 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aa5d7ff-ff19-40c2-96fd-c4757c94cf52")
 	)
 	(wire
 		(pts
@@ -1312,6 +1813,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 173.99) (xy 45.72 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b4d9f8b-4713-47e3-ab96-19e47512dd8e")
+	)
+	(wire
+		(pts
 			(xy 128.27 116.84) (xy 128.27 137.16)
 		)
 		(stroke
@@ -1349,6 +1860,16 @@
 			(type default)
 		)
 		(uuid "309abf67-4eab-4695-8ec5-0d547fba0a0a")
+	)
+	(wire
+		(pts
+			(xy 45.72 173.99) (xy 50.8 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35962b8c-3a42-431e-baa3-20a962aa7552")
 	)
 	(wire
 		(pts
@@ -1412,6 +1933,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 179.07) (xy 40.64 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "445c59f0-7bd5-4c98-bc6e-a373834d04ff")
+	)
+	(wire
+		(pts
 			(xy 72.39 67.31) (xy 72.39 106.68)
 		)
 		(stroke
@@ -1459,6 +1990,16 @@
 			(type default)
 		)
 		(uuid "4f1a5239-4852-49cf-a79b-b841545c9196")
+	)
+	(wire
+		(pts
+			(xy 50.8 173.99) (xy 59.69 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f72c92e-502a-4119-9ae0-4a91ffb2451e")
 	)
 	(wire
 		(pts
@@ -1692,6 +2233,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 179.07) (xy 45.72 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d4e229-b81a-4c62-96b9-c1615c72c9b5")
+	)
+	(wire
+		(pts
 			(xy 123.19 147.32) (xy 128.27 147.32)
 		)
 		(stroke
@@ -1802,6 +2353,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 179.07) (xy 50.8 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bd44ac-6acb-495a-af34-13ca45e672a7")
+	)
+	(wire
+		(pts
 			(xy 166.37 135.89) (xy 167.64 135.89)
 		)
 		(stroke
@@ -1900,6 +2461,17 @@
 		)
 		(uuid "fe689f13-b351-43b9-9f03-4acd0503ff6f")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_2"
+		(shape input)
+		(at 36.83 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "06a5e700-796a-4ae5-abaa-5f8e1d2fcd68")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 232.41 132.08 0)
@@ -1924,7 +2496,7 @@
 	)
 	(hierarchical_label "SD_VSENSE_IN_A"
 		(shape input)
-		(at 39.37 166.37 180)
+		(at 36.83 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1977,9 +2549,20 @@
 		)
 		(uuid "24eb418a-ba6d-4d23-b5f2-0eebc20ecb4c")
 	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 58.42 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "254c4dba-9f33-4eef-ae58-0ecf8fbacdf3")
+	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 39.37 152.4 180)
+		(at 36.83 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2010,17 +2593,6 @@
 		)
 		(uuid "3287226b-b9be-4e74-8d59-bc98babc67ee")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
-		(shape input)
-		(at 190.5 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "353cdae0-03f7-464f-a12a-2f2a0c6bc553")
-	)
 	(hierarchical_label "PH_A_HIGH"
 		(shape input)
 		(at 38.1 66.04 180)
@@ -2034,7 +2606,7 @@
 	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
-		(at 77.47 154.94 0)
+		(at 74.93 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2054,9 +2626,20 @@
 		)
 		(uuid "40a097c5-0598-4692-8fb4-72061e4f281f")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+		(shape input)
+		(at 58.42 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4552caf9-7712-471a-b456-5963ed69346d")
+	)
 	(hierarchical_label "V+_OUT_Z"
 		(shape input)
-		(at 77.47 157.48 0)
+		(at 74.93 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2064,6 +2647,17 @@
 			(justify left)
 		)
 		(uuid "4a0c0873-4f70-4dbc-8a63-456428b1a7ea")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_3"
+		(shape input)
+		(at 93.98 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b12334d-8dbd-4f54-8f0e-9f2c02bdb22d")
 	)
 	(hierarchical_label "PH_B_FAULT"
 		(shape input)
@@ -2075,6 +2669,17 @@
 			(justify right)
 		)
 		(uuid "4ea1d4b4-d6e6-4a27-89fb-16a630cbd910")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_4"
+		(shape input)
+		(at 93.98 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51f382d5-7f71-40f0-bad6-de4504d55e72")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -2098,16 +2703,16 @@
 		)
 		(uuid "57c1aff7-59f5-4f4c-b9a0-4cef1a2a695e")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+	(hierarchical_label "GND_A"
 		(shape input)
-		(at 232.41 134.62 0)
+		(at 35.56 179.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "5b394756-7ddd-4189-a1f2-d8315019af02")
+		(uuid "63988ade-ac2b-4bb3-b8ca-a0a73d056b0a")
 	)
 	(hierarchical_label "+12V_A"
 		(shape input)
@@ -2120,9 +2725,20 @@
 		)
 		(uuid "64aa1c3e-33cc-4fbf-a848-6252b6a02ce4")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_3"
+		(shape input)
+		(at 114.3 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6530acd7-c9a5-42a2-a848-dbd103b34d65")
+	)
 	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
-		(at 100.33 191.77 0)
+		(at 246.38 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2144,7 +2760,7 @@
 	)
 	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
-		(at 77.47 152.4 0)
+		(at 74.93 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2166,7 +2782,7 @@
 	)
 	(hierarchical_label "V+_OUT_Z"
 		(shape input)
-		(at 100.33 179.07 0)
+		(at 246.38 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2208,17 +2824,6 @@
 		)
 		(uuid "7c5e1901-8fd3-48c5-abe6-c0fbde82f0cf")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
-		(shape input)
-		(at 39.37 168.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8338d824-5ac0-4a86-ac74-78e8282e1397")
-	)
 	(hierarchical_label "GND_A"
 		(shape input)
 		(at 232.41 139.7 0)
@@ -2243,7 +2848,7 @@
 	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
-		(at 100.33 185.42 0)
+		(at 246.38 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2263,9 +2868,42 @@
 		)
 		(uuid "902d1d63-2260-4b33-995b-3703cdd45583")
 	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 58.42 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90da3d60-6843-4e42-983f-691e5aafed0b")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_1"
+		(shape input)
+		(at 93.98 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "926f2c5d-77c9-407f-811e-4d6ffcb7c754")
+	)
+	(hierarchical_label "+3.3V_A"
+		(shape input)
+		(at 35.56 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "978687b1-15c3-4673-917d-0c397d29aca8")
+	)
 	(hierarchical_label "SD_VSENSE_OUT_A"
 		(shape input)
-		(at 39.37 163.83 180)
+		(at 36.83 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2307,6 +2945,17 @@
 		)
 		(uuid "a057f159-d864-4801-b8d5-a72862a1532d")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_5"
+		(shape input)
+		(at 38.1 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a15c9eaa-c13f-4321-8748-cf9800819e79")
+	)
 	(hierarchical_label "DC_LINK+_Z"
 		(shape input)
 		(at 204.47 50.8 90)
@@ -2318,9 +2967,20 @@
 		)
 		(uuid "a353d108-2a14-4eee-84fa-2d19d53f1843")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_4"
+		(shape input)
+		(at 190.5 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a5a9236d-d478-4d1b-8ecd-fc9c3a5877e3")
+	)
 	(hierarchical_label "GND_A"
 		(shape input)
-		(at 39.37 154.94 180)
+		(at 36.83 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2386,7 +3046,7 @@
 	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
-		(at 77.47 160.02 0)
+		(at 74.93 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2416,17 +3076,6 @@
 			(justify right)
 		)
 		(uuid "bcb3959e-6d98-4eae-a3b2-5a71428b562d")
-	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
-		(shape input)
-		(at 114.3 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c26cf597-317a-42ae-bdd9-a8a22b19294e")
 	)
 	(hierarchical_label "V+_OUT_Z"
 		(shape input)
@@ -2461,6 +3110,28 @@
 		)
 		(uuid "cbbaa680-8bf0-4154-902f-85e5476adc5e")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_2"
+		(shape input)
+		(at 93.98 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc9cdc8e-4d85-4c85-a709-fa149a3992e2")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_1"
+		(shape input)
+		(at 36.83 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cee96522-5532-4173-bd47-caabe414f496")
+	)
 	(hierarchical_label "DC_LINK-_Z"
 		(shape input)
 		(at 207.01 50.8 90)
@@ -2494,6 +3165,17 @@
 		)
 		(uuid "dd2d642b-bc29-4842-b8f1-8ba7cdd2b421")
 	)
+	(hierarchical_label "+3.3V_A"
+		(shape input)
+		(at 50.8 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e428604b-0848-46f1-a65c-3b555914eac1")
+	)
 	(hierarchical_label "PH_C_HIGH"
 		(shape input)
 		(at 190.5 66.04 180)
@@ -2516,6 +3198,17 @@
 		)
 		(uuid "ee0d07c8-50da-48e3-869b-2fd962e384ee")
 	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_5"
+		(shape input)
+		(at 93.98 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef236e6c-e9e6-4461-b9f5-cf9c72d7d705")
+	)
 	(hierarchical_label "GATE_DRIVE_RESET"
 		(shape input)
 		(at 114.3 77.47 180)
@@ -2526,6 +3219,28 @@
 			(justify right)
 		)
 		(uuid "f0666620-da77-4e0a-b279-c2ff4d77e5d1")
+	)
+	(hierarchical_label "SIGMA_DELTA_CLKIN_6"
+		(shape input)
+		(at 93.98 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5e1b2b6-ab4f-4124-8a8e-abfe1527958b")
+	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 58.42 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7774a25-7793-4861-abc4-e1241060efcb")
 	)
 	(hierarchical_label "PH_A_LOW"
 		(shape input)
@@ -2538,16 +3253,16 @@
 		)
 		(uuid "f8a93bb2-f502-4900-9df0-559e95df5f32")
 	)
-	(hierarchical_label "SIGMA_DELTA_CLKIN_A"
+	(hierarchical_label "SIGMA_DELTA_CLKIN_6"
 		(shape input)
-		(at 38.1 82.55 180)
+		(at 232.41 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "fa56eb6d-8bad-4370-9ba0-6495403e0f51")
+		(uuid "f9c1a3f0-726b-43d4-8138-666dab627759")
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2626,6 +3341,161 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:LMK1C1108APWR")
+		(at 76.2 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18eacbcf-b05b-4143-ad99-44815c1d3317")
+		(property "Reference" "U6"
+			(at 76.2 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMK1C1108APWR"
+			(at 76.2 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "InverterCom:TSSOP-16_4.4x5mm_P0.65mm"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmk1c1108a.pdf"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.8V, 2.5V and 3.3V low-noise asynchronous 1:8 LVCMOS clock buffer, 250 MHz, TSSOP-16 (PW)"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "LMK1C1108APWR"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "595-LMK1C1108APWR"
+			(at 76.2 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc342210-9139-4b82-a7db-455a313e271d")
+		)
+		(pin "2"
+			(uuid "e6912341-ce31-4225-808e-846bb2b709b5")
+		)
+		(pin "3"
+			(uuid "cb09a2f4-1e6f-42ce-adfe-320ad411f2c0")
+		)
+		(pin "4"
+			(uuid "d7aee7aa-1d8d-4173-8995-fe5218116ec5")
+		)
+		(pin "5"
+			(uuid "8e0f10f9-f3af-48e1-96f9-d7b7ead1949e")
+		)
+		(pin "6"
+			(uuid "ae6d995f-9d78-4585-a48c-2cabc9a9fb1c")
+		)
+		(pin "7"
+			(uuid "46f14dc5-2c77-41e6-9a9d-9389a1f20a0e")
+		)
+		(pin "8"
+			(uuid "b32c5f44-37c9-41f1-8564-55c496a938dc")
+		)
+		(pin "9"
+			(uuid "cecd6665-adb3-4a4c-b0ef-b2f728638382")
+		)
+		(pin "10"
+			(uuid "f66835f4-af35-4f98-892c-964f36878d5e")
+		)
+		(pin "11"
+			(uuid "21868f62-4c20-4edd-8b0d-b8515ef223c6")
+		)
+		(pin "12"
+			(uuid "96d74cea-7af5-4fe7-819b-9c4c2f6ab966")
+		)
+		(pin "13"
+			(uuid "6abf7c99-f65c-4a1a-9272-6ed220be4e9b")
+		)
+		(pin "14"
+			(uuid "34d8e8fa-159a-4930-8aa4-4398377da2c3")
+		)
+		(pin "15"
+			(uuid "9f334ad3-52cf-4d70-a593-d91622f50e37")
+		)
+		(pin "16"
+			(uuid "07b9c897-5a27-4e66-909c-93c89972c680")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -2791,7 +3661,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 100.33 179.07 90)
+		(at 246.38 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2802,7 +3672,7 @@
 		(fields_autoplaced yes)
 		(uuid "3daf5426-8269-45cf-b978-809676ee9e68")
 		(property "Reference" "TP10"
-			(at 97.028 176.53 90)
+			(at 243.078 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2812,7 +3682,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 98.2979 176.53 0)
+			(at 244.3479 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2824,7 +3694,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
-			(at 100.33 173.99 0)
+			(at 246.38 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2835,7 +3705,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 173.99 0)
+			(at 246.38 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2846,7 +3716,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 179.07 0)
+			(at 246.38 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3610,7 +4480,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 100.33 191.77 90)
+		(at 246.38 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3621,7 +4491,7 @@
 		(fields_autoplaced yes)
 		(uuid "6c895695-ab9b-434d-a010-21ff31d0761d")
 		(property "Reference" "TP12"
-			(at 97.028 189.23 90)
+			(at 243.078 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3631,7 +4501,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 98.2979 189.23 0)
+			(at 244.3479 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3643,7 +4513,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
-			(at 100.33 186.69 0)
+			(at 246.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3654,7 +4524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 186.69 0)
+			(at 246.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3665,7 +4535,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 191.77 0)
+			(at 246.38 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3682,6 +4552,85 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 50.8 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "795eb4b4-072b-473b-b4f2-0ec851b5c0af")
+		(property "Reference" "C113"
+			(at 52.07 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 49.53 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 50.8 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 50.8 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3582da44-d729-4934-aee0-c22225b46ee8")
+		)
+		(pin "2"
+			(uuid "3904bb87-911c-4f29-a810-0bb7970e5ca2")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "C113")
 					(unit 1)
 				)
 			)
@@ -4208,6 +5157,85 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 45.72 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "965c18cd-8ef4-47f4-a9a4-da4c929b0be1")
+		(property "Reference" "C118"
+			(at 46.99 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 44.45 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ef01635-e057-416d-9f18-3af70f72ccb4")
+		)
+		(pin "2"
+			(uuid "b288e81a-a38f-4be1-80c7-4486ca3dd85a")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "C118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 240.03 151.13 90)
 		(unit 1)
 		(body_style 1)
@@ -4288,7 +5316,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 100.33 185.42 90)
+		(at 246.38 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4299,7 +5327,7 @@
 		(fields_autoplaced yes)
 		(uuid "a333bc9b-2e9a-4da6-8f7c-aa48de651453")
 		(property "Reference" "TP11"
-			(at 97.028 182.88 90)
+			(at 243.078 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4309,7 +5337,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 98.2979 182.88 0)
+			(at 244.3479 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4321,7 +5349,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
-			(at 100.33 180.34 0)
+			(at 246.38 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,7 +5360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 180.34 0)
+			(at 246.38 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4343,7 +5371,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 100.33 185.42 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4442,6 +5470,85 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(reference "C90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 40.64 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9a5844f-6e4a-4971-8b7c-6124dab276fd")
+		(property "Reference" "C112"
+			(at 41.91 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 39.37 169.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 40.64 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 40.64 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f53f2d45-bd40-4da3-873f-ff3c9939b1fc")
+		)
+		(pin "2"
+			(uuid "81364bd3-dc56-440b-b396-c8f38ce540a9")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "C112")
 					(unit 1)
 				)
 			)
@@ -4601,6 +5708,85 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
 					(reference "C85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 54.61 158.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec08bc2b-5dbd-44e3-a24e-d434fc595187")
+		(property "Reference" "R89"
+			(at 54.61 156.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 54.61 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder"
+			(at 54.61 156.972 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 54.61 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "414a35e0-7f4f-4a5c-84ad-a40d5a46771f")
+		)
+		(pin "2"
+			(uuid "2471a251-7ede-4ad6-bf44-4d024ef2987d")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e"
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -4833,9 +6019,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_CLKIN_A" input
-			(at 190.5 82.55 180)
-			(uuid "df0c83e7-1be2-4541-8dd0-63c080bf4fb1")
+		(pin "SIGMA_DELTA_DOUT_A" input
+			(at 190.5 85.09 180)
+			(uuid "e68a2a37-ef4d-4c30-bbff-97d8532bdf4e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4843,9 +6029,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_DOUT_A" input
-			(at 190.5 85.09 180)
-			(uuid "e68a2a37-ef4d-4c30-bbff-97d8532bdf4e")
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 190.5 82.55 180)
+			(uuid "212008d2-808d-4dac-8a8f-1929c3665e88")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4862,7 +6048,7 @@
 		)
 	)
 	(sheet
-		(at 39.37 144.78)
+		(at 36.83 111.76)
 		(size 38.1 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4878,7 +6064,7 @@
 		)
 		(uuid "324b3720-8264-46e6-ad34-ce546f20cfb6")
 		(property "Sheetname" "Voltage Sense"
-			(at 39.37 144.0684 0)
+			(at 36.83 111.0484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4889,7 +6075,7 @@
 			)
 		)
 		(property "Sheetfile" "VoltageSense.kicad_sch"
-			(at 39.37 174.5746 0)
+			(at 36.83 141.5546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4900,7 +6086,7 @@
 			)
 		)
 		(pin "+3.3V_A" input
-			(at 39.37 152.4 180)
+			(at 36.83 119.38 180)
 			(uuid "d09a9988-2bab-450e-a30c-ef06a52e980b")
 			(effects
 				(font
@@ -4910,7 +6096,7 @@
 			)
 		)
 		(pin "DC_LINK+_Z" input
-			(at 77.47 152.4 0)
+			(at 74.93 119.38 0)
 			(uuid "d2b6796d-011f-4b23-ab56-be788a631d30")
 			(effects
 				(font
@@ -4920,7 +6106,7 @@
 			)
 		)
 		(pin "DC_LINK-_Z" input
-			(at 77.47 154.94 0)
+			(at 74.93 121.92 0)
 			(uuid "bb3251db-ef11-427c-9f50-c393169fd288")
 			(effects
 				(font
@@ -4930,7 +6116,7 @@
 			)
 		)
 		(pin "GND_A" input
-			(at 39.37 154.94 180)
+			(at 36.83 121.92 180)
 			(uuid "24ecb722-2d20-41a2-b24c-c310f79c6093")
 			(effects
 				(font
@@ -4939,18 +6125,8 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_CLKIN_A" input
-			(at 39.37 168.91 180)
-			(uuid "0c750a0e-6556-48ad-9f06-a1351fdd6e8d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "V+_OUT_Z" input
-			(at 77.47 157.48 0)
+			(at 74.93 124.46 0)
 			(uuid "611dc4db-e9c6-407c-8168-bb412c205869")
 			(effects
 				(font
@@ -4960,7 +6136,7 @@
 			)
 		)
 		(pin "V-_OUT_Z" input
-			(at 77.47 160.02 0)
+			(at 74.93 127 0)
 			(uuid "9e2c35ee-e38f-4b22-b5e5-65d39301445e")
 			(effects
 				(font
@@ -4970,7 +6146,7 @@
 			)
 		)
 		(pin "SD_VSENSE_IN_A" input
-			(at 39.37 166.37 180)
+			(at 36.83 133.35 180)
 			(uuid "16c33374-f5e8-45a5-b2d8-322f65424b13")
 			(effects
 				(font
@@ -4980,8 +6156,28 @@
 			)
 		)
 		(pin "SD_VSENSE_OUT_A" input
-			(at 39.37 163.83 180)
+			(at 36.83 130.81 180)
 			(uuid "da61be26-ddf3-4a3e-80b6-5a8a627f60b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_CLKIN_1" input
+			(at 36.83 135.89 180)
+			(uuid "bc8216fa-ff2d-41ef-ba57-2264ac30a1e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SIGMA_DELTA_CLKIN_2" input
+			(at 36.83 138.43 180)
+			(uuid "e21ad488-01bf-4923-a0c6-16da444511da")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5145,9 +6341,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_CLKIN_A" input
-			(at 114.3 82.55 180)
-			(uuid "c012d64a-248d-495e-a748-a7ab2b73c91e")
+		(pin "SIGMA_DELTA_DOUT_A" input
+			(at 114.3 85.09 180)
+			(uuid "7cdb25fe-72cf-4945-bc2c-3bb172055be0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5155,9 +6351,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_DOUT_A" input
-			(at 114.3 85.09 180)
-			(uuid "7cdb25fe-72cf-4945-bc2c-3bb172055be0")
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 114.3 82.55 180)
+			(uuid "9b21a7ae-f3c5-46fd-bdd0-ee832c30751e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5321,9 +6517,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_CLKIN_A" input
-			(at 38.1 82.55 180)
-			(uuid "b1f5ccc8-ef72-4a9b-8d97-cf2fc2e0a019")
+		(pin "SIGMA_DELTA_DOUT_A" input
+			(at 38.1 85.09 180)
+			(uuid "2019f4e7-01ba-49ad-ab57-9214c7d7f0f0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5331,9 +6527,9 @@
 				(justify left)
 			)
 		)
-		(pin "SIGMA_DELTA_DOUT_A" input
-			(at 38.1 85.09 180)
-			(uuid "2019f4e7-01ba-49ad-ab57-9214c7d7f0f0")
+		(pin "SIGMA_DELTA_CLKIN_A" input
+			(at 38.1 82.55 180)
+			(uuid "0195484e-c942-4d13-a34e-a2757bfe521d")
 			(effects
 				(font
 					(size 1.27 1.27)
