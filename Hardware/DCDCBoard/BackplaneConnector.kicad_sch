@@ -817,34 +817,306 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "InverterCom:UJ2-B-HR-G-V"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 21.59 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "UJ2-B-HR-G-V"
+				(at 21.59 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "UJ2BHRGV"
+				(at 21.59 -87.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.sameskydevices.com/product/resource/uj2-b-hr-g-v.pdf"
+				(at 21.59 -187.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Type B, USB 2.0, 480 Mbps, 5 Vdc, 1.5 A, Vertical, Through Hole Mounting Style, Through Hole Contact Pin Type. Gold Flash, Board Lock, 4 Pin, USB Receptacle"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "16.5"
+				(at 21.59 -387.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "179-UJ2-B-HR-G-V"
+				(at 21.59 -487.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/UJ2-B-HR-G-V?qs=HoCaDK9Nz5fUWn12FBL%2Fqw%3D%3D"
+				(at 21.59 -587.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "Same Sky"
+				(at 21.59 -687.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "UJ2-B-HR-G-V"
+				(at 21.59 -787.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "UJ2-B-HR-G-V_1_1"
+				(rectangle
+					(start 5.08 10.16)
+					(end 20.32 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 12.7 15.24 270)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 15.24 270)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -15.24 90)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -15.24 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(no_connect
-		(at 168.91 81.28)
+		(at 194.31 81.28)
 		(uuid "0d0fe441-502f-4911-a929-51fadefaf0c8")
 	)
 	(no_connect
-		(at 168.91 91.44)
+		(at 194.31 91.44)
 		(uuid "3ae07d7e-ea8f-47ca-88f9-0b554f2195a4")
 	)
 	(no_connect
-		(at 168.91 86.36)
+		(at 99.06 100.33)
+		(uuid "3be4a86f-afe7-49b6-b640-5a11f413d489")
+	)
+	(no_connect
+		(at 194.31 86.36)
 		(uuid "5186258e-483e-4401-9bfb-20ab7d8366e9")
 	)
 	(no_connect
-		(at 168.91 83.82)
+		(at 194.31 83.82)
 		(uuid "8979c1e0-889b-4146-b509-5a8dd459c2c0")
 	)
 	(no_connect
-		(at 168.91 88.9)
+		(at 194.31 88.9)
 		(uuid "e195fb26-43ad-4028-97ae-980fef05a4df")
 	)
 	(no_connect
-		(at 168.91 93.98)
+		(at 194.31 93.98)
 		(uuid "f2d830ef-372e-42fd-9694-d124c318714a")
+	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 68.58 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0bd33738-9be2-4e9e-b567-d0554b0d4e7c")
+	)
+	(hierarchical_label "USB_OTG_HS_DM"
+		(shape input)
+		(at 99.06 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10889fc7-099e-470e-b2ee-96a710f9011b")
 	)
 	(hierarchical_label "ADDR_1"
 		(shape input)
-		(at 133.35 81.28 180)
+		(at 158.75 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -855,7 +1127,7 @@
 	)
 	(hierarchical_label "VOUT-_Z"
 		(shape input)
-		(at 158.75 116.84 270)
+		(at 184.15 116.84 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -866,7 +1138,7 @@
 	)
 	(hierarchical_label "PHASE_W_AC"
 		(shape input)
-		(at 143.51 73.66 90)
+		(at 168.91 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -877,7 +1149,7 @@
 	)
 	(hierarchical_label "CHASSIS_GND"
 		(shape input)
-		(at 158.75 73.66 90)
+		(at 184.15 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -888,7 +1160,7 @@
 	)
 	(hierarchical_label "ADDR_4"
 		(shape input)
-		(at 133.35 88.9 180)
+		(at 158.75 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -899,7 +1171,7 @@
 	)
 	(hierarchical_label "VOUT-_Z"
 		(shape input)
-		(at 153.67 116.84 270)
+		(at 179.07 116.84 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -910,7 +1182,7 @@
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
-		(at 133.35 101.6 180)
+		(at 158.75 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -921,7 +1193,7 @@
 	)
 	(hierarchical_label "ADDR_3"
 		(shape input)
-		(at 133.35 86.36 180)
+		(at 158.75 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -932,7 +1204,7 @@
 	)
 	(hierarchical_label "CAN_JUMPER_A"
 		(shape input)
-		(at 168.91 96.52 0)
+		(at 194.31 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -943,7 +1215,7 @@
 	)
 	(hierarchical_label "CAN_H_B"
 		(shape input)
-		(at 168.91 101.6 0)
+		(at 194.31 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -954,7 +1226,7 @@
 	)
 	(hierarchical_label "CAN_L_B"
 		(shape input)
-		(at 168.91 104.14 0)
+		(at 194.31 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -965,7 +1237,7 @@
 	)
 	(hierarchical_label "CAN_GND"
 		(shape input)
-		(at 168.91 106.68 0)
+		(at 194.31 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -976,7 +1248,7 @@
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
-		(at 133.35 104.14 180)
+		(at 158.75 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -985,9 +1257,20 @@
 		)
 		(uuid "727a5141-7f4e-457a-9e25-6fcb5c2133c3")
 	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 83.82 113.03 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74f01da3-e3da-4869-a190-015a17b458a8")
+	)
 	(hierarchical_label "ADDR_2"
 		(shape input)
-		(at 133.35 83.82 180)
+		(at 158.75 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -998,7 +1281,7 @@
 	)
 	(hierarchical_label "ADDR_5"
 		(shape input)
-		(at 133.35 91.44 180)
+		(at 158.75 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1009,7 +1292,7 @@
 	)
 	(hierarchical_label "CAN_5V"
 		(shape input)
-		(at 168.91 109.22 0)
+		(at 194.31 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1020,7 +1303,7 @@
 	)
 	(hierarchical_label "+12V_A"
 		(shape input)
-		(at 133.35 99.06 180)
+		(at 158.75 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1031,7 +1314,7 @@
 	)
 	(hierarchical_label "PHASE_U_AC"
 		(shape input)
-		(at 148.59 73.66 90)
+		(at 173.99 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1042,7 +1325,7 @@
 	)
 	(hierarchical_label "USB_OTG_HS_DP"
 		(shape input)
-		(at 133.35 106.68 180)
+		(at 158.75 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1053,7 +1336,7 @@
 	)
 	(hierarchical_label "CAN_JUMPER_B"
 		(shape input)
-		(at 168.91 99.06 0)
+		(at 194.31 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1062,9 +1345,20 @@
 		)
 		(uuid "931342e2-2031-4fbc-bcd8-d44cd1ab88c3")
 	)
+	(hierarchical_label "GND_A"
+		(shape input)
+		(at 83.82 87.63 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5c838e9-2e88-444f-b2ff-e785038a3712")
+	)
 	(hierarchical_label "ADDR_7"
 		(shape input)
-		(at 133.35 96.52 180)
+		(at 158.75 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1075,7 +1369,7 @@
 	)
 	(hierarchical_label "VOUT+_Z"
 		(shape input)
-		(at 148.59 116.84 270)
+		(at 173.99 116.84 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1086,7 +1380,7 @@
 	)
 	(hierarchical_label "PHASE_V_AC"
 		(shape input)
-		(at 153.67 73.66 90)
+		(at 179.07 73.66 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1097,7 +1391,7 @@
 	)
 	(hierarchical_label "VOUT+_Z"
 		(shape input)
-		(at 143.51 116.84 270)
+		(at 168.91 116.84 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1106,9 +1400,20 @@
 		)
 		(uuid "c026e786-8661-477e-be50-08491537180b")
 	)
+	(hierarchical_label "USB_OTG_HS_DP"
+		(shape input)
+		(at 68.58 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d275c561-4ed3-4fec-aec1-444d6b203531")
+	)
 	(hierarchical_label "ADDR_6"
 		(shape input)
-		(at 133.35 93.98 180)
+		(at 158.75 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1119,7 +1424,7 @@
 	)
 	(hierarchical_label "USB_OTG_HS_DM"
 		(shape input)
-		(at 133.35 109.22 180)
+		(at 158.75 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1130,7 +1435,7 @@
 	)
 	(symbol
 		(lib_id "InverterCom:ET60T-D04-3-08-D04-L-R1-S")
-		(at 151.13 95.25 0)
+		(at 176.53 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1141,7 +1446,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d9447b7-4cd9-422c-bf08-a3fd21790e17")
 		(property "Reference" "J3"
-			(at 160.8933 73.66 0)
+			(at 186.2933 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1152,7 +1457,7 @@
 			)
 		)
 		(property "Value" "ET60T-D04-3-08-D04-L-R1-S"
-			(at 160.8933 76.2 0)
+			(at 186.2933 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1163,7 +1468,7 @@
 			)
 		)
 		(property "Footprint" "InverterCom:ET60T-D04-3-08-D04-L-R1-S"
-			(at 151.13 121.92 0)
+			(at 176.53 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1174,7 +1479,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.samtec.com/products/et60t-d04-3-08-d04-l-r1-s"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1185,7 +1490,7 @@
 			)
 		)
 		(property "Description" "EXTreme Ten60Power 60 Amp signal/power combo header, right-angle through-hole, 8 DC power blades + 24 signal pins, .062 in PCB tails"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1196,7 +1501,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Samtec"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1207,7 +1512,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ET60T-D04-3-08-D04-L-R1-S"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1218,7 +1523,7 @@
 			)
 		)
 		(property "Series" "EXTreme Ten60Power (ET60S/ET60T)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1229,7 +1534,7 @@
 			)
 		)
 		(property "Contact_Count" "32 (8 power blades + 24 signal pins)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1240,7 +1545,7 @@
 			)
 		)
 		(property "Pitch" "2.54 mm signal rows; 5.50 mm power blade positions"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,7 +1556,7 @@
 			)
 		)
 		(property "Current_Rating" "60 A max per power blade (30 A/30 A split), 3.3 A max per signal pin"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1262,7 +1567,7 @@
 			)
 		)
 		(property "Voltage_Rating" "300 VAC / 424 VDC max (power blade)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1273,7 +1578,7 @@
 			)
 		)
 		(property "Plating" "10 microinch selective gold in contact area, matte tin on tail (-L)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1284,7 +1589,7 @@
 			)
 		)
 		(property "Guide_Posts" "Side (-S)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1600,7 @@
 			)
 		)
 		(property "Mounting_Type" "Through hole, right angle (R1 tail, .062 in PCB)"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1306,7 +1611,7 @@
 			)
 		)
 		(property "Orientation" "Right angle, board edge"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1317,7 +1622,7 @@
 			)
 		)
 		(property "Mating_Connector" "ET60S-D04-3-08-D04-L-V1-S"
-			(at 151.13 95.25 0)
+			(at 176.53 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1427,6 +1732,162 @@
 			(project "DCDCBoard"
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "InverterCom:UJ2-B-HR-G-V")
+		(at 83.82 87.63 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b99958c2-90f4-48bb-aa32-a355da972ed6")
+		(property "Reference" "J4"
+			(at 86.9381 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "UJ2-B-HR-G-V"
+			(at 86.9381 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "UJ2BHRGV"
+			(at -3.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/uj2-b-hr-g-v.pdf"
+			(at -103.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Type B, USB 2.0, 480 Mbps, 5 Vdc, 1.5 A, Vertical, Through Hole Mounting Style, Through Hole Contact Pin Type. Gold Flash, Board Lock, 4 Pin, USB Receptacle"
+			(at 83.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "16.5"
+			(at -303.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "179-UJ2-B-HR-G-V"
+			(at -403.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/UJ2-B-HR-G-V?qs=HoCaDK9Nz5fUWn12FBL%2Fqw%3D%3D"
+			(at -503.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Same Sky"
+			(at -603.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "UJ2-B-HR-G-V"
+			(at -703.48 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "4"
+			(uuid "258d8a84-c304-43f2-b4de-7239e3484364")
+		)
+		(pin "MH1"
+			(uuid "7a6c9c9b-86d1-41fb-86c8-29a0a2396c48")
+		)
+		(pin "MH2"
+			(uuid "8f34004b-27fc-4db0-8155-cb0efc467e30")
+		)
+		(pin "1"
+			(uuid "0ea58126-197d-483f-add8-1d3546255f92")
+		)
+		(pin "3"
+			(uuid "abdb6ccd-1f53-4cae-9294-cb786ac422c9")
+		)
+		(pin "2"
+			(uuid "e2d68918-505b-4847-a6bd-3c5b8a6052df")
+		)
+		(instances
+			(project "DCDCBoard"
+				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/b762d1c4-9973-4bd2-b4a2-3bd0deafd6b3"
+					(reference "J4")
 					(unit 1)
 				)
 			)

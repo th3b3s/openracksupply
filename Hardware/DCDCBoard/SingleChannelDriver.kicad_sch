@@ -1895,12 +1895,6 @@
 		(uuid "02542887-574a-47e4-b69f-9a4b0dc722d3")
 	)
 	(junction
-		(at 161.29 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08f8d23b-a432-4518-b180-a4849835720f")
-	)
-	(junction
 		(at 73.66 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1919,12 +1913,6 @@
 		(uuid "22d797bf-29d0-44a4-aaf1-421092e660e9")
 	)
 	(junction
-		(at 135.89 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c5e57fc-fc0a-4d1c-a84f-41d44df8457b")
-	)
-	(junction
 		(at 83.82 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1941,12 +1929,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a59537d-4e03-419c-a160-cef62484e597")
-	)
-	(junction
-		(at 148.59 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b630da2-cb15-4317-afdf-545fa43da871")
 	)
 	(junction
 		(at 133.35 58.42)
@@ -1971,12 +1953,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "933594e3-3631-4bf8-bf7f-bd4bb3dca6d9")
-	)
-	(junction
-		(at 148.59 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a63d68f5-d409-4470-901a-c74a5f016327")
 	)
 	(junction
 		(at 152.4 111.76)
@@ -2027,12 +2003,6 @@
 		(uuid "d8d520e5-596e-4b52-8012-755b95d7cbd4")
 	)
 	(junction
-		(at 135.89 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e10e396b-3376-4056-88bb-4b9e532477ae")
-	)
-	(junction
 		(at 204.47 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2043,12 +2013,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4f24942-8c09-4124-840d-02ada0829cc2")
-	)
-	(junction
-		(at 161.29 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff6e47c0-9d60-49e6-8d4d-d333ead752fe")
 	)
 	(wire
 		(pts
@@ -2089,16 +2053,6 @@
 			(type default)
 		)
 		(uuid "24bbc17d-f13f-4682-b349-990a33bb49b5")
-	)
-	(wire
-		(pts
-			(xy 135.89 33.02) (xy 148.59 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25ee6a4e-f30d-4ea4-9762-6a9fa498be4a")
 	)
 	(wire
 		(pts
@@ -2352,16 +2306,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 25.4) (xy 148.59 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "689f1783-7844-46d6-b027-ecd0b5f207ce")
-	)
-	(wire
-		(pts
 			(xy 73.66 22.86) (xy 78.74 22.86)
 		)
 		(stroke
@@ -2412,16 +2356,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 33.02) (xy 161.29 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76e09f77-9b4e-448e-a9e2-2d3e1801c23e")
-	)
-	(wire
-		(pts
 			(xy 165.1 101.6) (xy 165.1 104.14)
 		)
 		(stroke
@@ -2452,16 +2386,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 33.02) (xy 173.99 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81bfe233-9dd5-44c3-8ec5-01f8bada8927")
-	)
-	(wire
-		(pts
 			(xy 78.74 55.88) (xy 91.44 55.88)
 		)
 		(stroke
@@ -2469,16 +2393,6 @@
 			(type default)
 		)
 		(uuid "829af273-b21b-4dd0-8ffd-77474c966d6c")
-	)
-	(wire
-		(pts
-			(xy 161.29 25.4) (xy 173.99 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89a87b30-f54c-4a6b-a8dd-75cf8bc3a625")
 	)
 	(wire
 		(pts
@@ -2499,16 +2413,6 @@
 			(type default)
 		)
 		(uuid "8bc537d8-d287-47dd-852f-c1149d026000")
-	)
-	(wire
-		(pts
-			(xy 148.59 25.4) (xy 161.29 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91f76c35-63b2-4bfd-aa45-131eb98b7dd3")
 	)
 	(wire
 		(pts
@@ -3381,108 +3285,6 @@
 				)
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
 					(reference "C116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 173.99 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "07fdf786-90f0-4621-a795-8bb1d5b77566")
-		(property "Reference" "C155"
-			(at 177.8 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 177.8 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 174.9552 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 173.99 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a3490343-f785-4bdf-b7c7-a5e1a8c6f0f8")
-		)
-		(pin "2"
-			(uuid "227c71d0-385d-4167-a0b4-e302f3b9d03c")
-		)
-		(instances
-			(project "DCDCBoard"
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C195")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C194")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C155")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C154")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C120")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C121")
 					(unit 1)
 				)
 			)
@@ -5654,210 +5456,6 @@
 				)
 				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
 					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 161.29 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "b990ecd5-2f4e-4f50-8f44-31a00dc2a072")
-		(property "Reference" "C153"
-			(at 165.1 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 165.1 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 162.2552 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 161.29 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b0d8ecb-dfd5-46ec-bfe6-c195049ef937")
-		)
-		(pin "2"
-			(uuid "130fd9ec-2bbc-43d8-850e-080429400f85")
-		)
-		(instances
-			(project "DCDCBoard"
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C181")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C180")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C153")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C152")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C119")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C118")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 148.59 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "cd5bcbe1-75c9-4c80-baa8-c96a2284fdcf")
-		(property "Reference" "C147"
-			(at 152.4 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 152.4 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 149.5552 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 148.59 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07eeb7d5-0d3d-4d49-975a-991232c854a7")
-		)
-		(pin "2"
-			(uuid "40defa29-bb5c-4d38-b447-d8d917941136")
-		)
-		(instances
-			(project "DCDCBoard"
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C175")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/219a5319-6e63-42a2-8e2a-37797eb72337/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C174")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C147")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/68f721a2-1917-4f08-986b-24bc512affdb/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C146")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/4e4844bf-f3fa-4a84-90c3-5b7e1b6a0651"
-					(reference "C113")
-					(unit 1)
-				)
-				(path "/d09017b7-9bb2-4a32-a451-ba266d3392f7/32162d60-2cf0-4871-a031-0a30745cc02e/f585d2ac-f31f-4be9-b63c-ac9971e3fd23/8799d432-6dd1-41f5-bc83-f33c9196764b"
-					(reference "C112")
 					(unit 1)
 				)
 			)
