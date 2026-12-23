@@ -1,0 +1,5 @@
+References,Value,Footprint,Manufacturer,MPN,Mouser Part Number,Quantity,DNP
+"D1,D2,D4",LED_3mm,LED_D3.0mm_THT,Kingbright,WP7104SGC,604-WP7104SGC,3,No
+D3,LED_3mm,LED_D3.0mm_THT,Kingbright,WP7104SYD,604-WP7104SYD,1,No
+D5,LED_3mm,LED_D3.0mm_THT,Kingbright,WP7104SRD,604-WP7104SRD,1,No
+J1,Conn_2x05,PinHeader_2x05_P2.54mm_Vertical,Samtec,SSW-105-01-F-D,200-SSW10501FD,1,No
