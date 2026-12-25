@@ -6,8 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-12-09")
+		(date "2026-12-25")
 		(rev "A")
+		(company "OPCS")
 		(comment 1 "Prepared by Kon L.")
 	)
 	(lib_symbols

@@ -6,8 +6,9 @@
 	(paper "USLetter")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-12-09")
+		(date "2026-12-25")
 		(rev "A")
+		(company "OPCS")
 		(comment 1 "Prepared by Kon L.")
 	)
 	(lib_symbols
@@ -6325,7 +6326,7 @@
 		)
 		(uuid "2eaca211-cda4-4ff1-bc4b-e41c05c053c4")
 	)
-	(hierarchical_label "LED_BOARD_5"
+	(hierarchical_label "LED_BOARD_3"
 		(shape input)
 		(at 196.85 58.42 90)
 		(effects
@@ -6334,7 +6335,7 @@
 			)
 			(justify left)
 		)
-		(uuid "3069b0bb-779c-4ecc-bf1c-aba30dc4e458")
+		(uuid "2fb3cc73-6055-4702-93b8-44a6446f6325")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -6357,17 +6358,6 @@
 			(justify right)
 		)
 		(uuid "3bc2ab2a-45a0-456d-a735-77373009fa09")
-	)
-	(hierarchical_label "LED_BOARD_4"
-		(shape input)
-		(at 194.31 58.42 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3f248a5a-4635-4480-bf13-f57a8565b4e6")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6424,6 +6414,17 @@
 		)
 		(uuid "6333aafc-544c-4a4e-b957-907e3635b43c")
 	)
+	(hierarchical_label "LED_BOARD_1"
+		(shape input)
+		(at 191.77 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66287972-991a-4b64-9853-2bc04c2247b7")
+	)
 	(hierarchical_label "I2C1_SCL"
 		(shape input)
 		(at 100.33 58.42 90)
@@ -6434,6 +6435,17 @@
 			(justify left)
 		)
 		(uuid "6a2d6665-f75d-40be-a14a-03595ba13e64")
+	)
+	(hierarchical_label "USART3_RX"
+		(shape input)
+		(at 189.23 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c626617-85b7-4308-8329-02019e5b8dc9")
 	)
 	(hierarchical_label "GD_RESET"
 		(shape input)
@@ -6459,14 +6471,14 @@
 	)
 	(hierarchical_label "LED_BOARD_2"
 		(shape input)
-		(at 189.23 58.42 90)
+		(at 194.31 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7c2a46a0-0927-47e6-84da-c4ffa57980dc")
+		(uuid "7d911757-c07c-4ce9-b1c4-55e144c21c0d")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6511,6 +6523,17 @@
 			(justify left)
 		)
 		(uuid "8682f5c1-345d-4f20-98dc-7591d70da300")
+	)
+	(hierarchical_label "USART3_TX"
+		(shape input)
+		(at 186.69 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8706f64b-1bd3-4497-bd75-f6a06a472f7c")
 	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
@@ -6577,17 +6600,6 @@
 			(justify right)
 		)
 		(uuid "a0abfd14-0868-43ee-8293-22b3e3fd951c")
-	)
-	(hierarchical_label "LED_BOARD_3"
-		(shape input)
-		(at 191.77 58.42 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a36a18fa-cade-4663-9f0d-b932069a0098")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -6819,17 +6831,6 @@
 			(justify left)
 		)
 		(uuid "fc63c9f0-69f1-4832-8907-d96c03653b0a")
-	)
-	(hierarchical_label "LED_BOARD_1"
-		(shape input)
-		(at 186.69 58.42 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fdbcea8c-875a-4bc4-985d-7947a6b084e2")
 	)
 	(hierarchical_label "PH_C_LOW_A"
 		(shape input)

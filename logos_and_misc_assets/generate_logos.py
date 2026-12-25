@@ -45,11 +45,13 @@ COLORS = (
     ("white", "#FFFFFF"),
     ("purple", "#81469e"),
 )
-# (internal logo style key, output filename stem)
+# (internal logo style key, text, output filename stem)
 LOGO_STYLES = (
-    ("ors", "openracksupply-logo-short"),
-    ("openracksupply", "openracksupply-logo"),
+    ("ors", "ORS", "openracksupply-logo-short"),
+    ("opcs", "OPCS", "opcs-logo"),
+    ("openracksupply", "OpenRackSupply", "openracksupply-logo"),
 )
+LOGO_TEXT = {style: text for style, text, _ in LOGO_STYLES}
 
 
 def format_number(value):
@@ -280,7 +282,7 @@ class LogoGenerator:
         top_y = bottom_y - self.underline_height
         left_end_x = layout.o_left_slope * bottom_y + layout.o_left_intercept
 
-        if style == "ors":
+        if style in ("ors", "opcs"):
             right_end_x = layout.rightmost_x - LEAN_SLOPE * (bottom_y - layout.rightmost_y)
             return [make_bar_polygon(left_end_x, right_end_x, top_y, bottom_y)]
 
@@ -296,9 +298,9 @@ class LogoGenerator:
         return bars
 
     def build_svg(self, style, color, width=DEFAULT_WIDTH_PX):
-        if style not in dict(LOGO_STYLES):
+        if style not in LOGO_TEXT:
             raise ValueError(f"unknown logo style: {style}")
-        text = "ORS" if style == "ors" else "OpenRackSupply"
+        text = LOGO_TEXT[style]
         layout = self.layout_text(text)
         bars = self.build_underline_bars(style, layout)
 
@@ -329,7 +331,7 @@ class LogoGenerator:
         outdir = Path(outdir)
         outdir.mkdir(parents=True, exist_ok=True)
         written = []
-        for style, filename_stem in LOGO_STYLES:
+        for style, _, filename_stem in LOGO_STYLES:
             for color_suffix, color_hex in COLORS:
                 path = outdir / f"{filename_stem}-{color_suffix}.svg"
                 path.write_text(self.build_svg(style, color_hex), encoding="utf-8")

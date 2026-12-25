@@ -6,8 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "DCDC Board")
-		(date "2026-12-09")
+		(date "2026-12-25")
 		(rev "A")
+		(company "OPCS")
 		(comment 1 "Prepared by Kon L.")
 	)
 	(lib_symbols
@@ -1069,10 +1070,6 @@
 		(uuid "0d0fe441-502f-4911-a929-51fadefaf0c8")
 	)
 	(no_connect
-		(at 194.31 91.44)
-		(uuid "3ae07d7e-ea8f-47ca-88f9-0b554f2195a4")
-	)
-	(no_connect
 		(at 99.06 100.33)
 		(uuid "3be4a86f-afe7-49b6-b640-5a11f413d489")
 	)
@@ -1087,10 +1084,6 @@
 	(no_connect
 		(at 194.31 88.9)
 		(uuid "e195fb26-43ad-4028-97ae-980fef05a4df")
-	)
-	(no_connect
-		(at 194.31 93.98)
-		(uuid "f2d830ef-372e-42fd-9694-d124c318714a")
 	)
 	(hierarchical_label "GND_A"
 		(shape input)
@@ -1235,6 +1228,17 @@
 		)
 		(uuid "474ec544-2314-4cb1-b9a4-4045da09510f")
 	)
+	(hierarchical_label "UART_RX"
+		(shape input)
+		(at 194.31 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a23d1b5-574c-40a2-8a02-6c910f9facde")
+	)
 	(hierarchical_label "CAN_GND"
 		(shape input)
 		(at 194.31 106.68 0)
@@ -1355,6 +1359,17 @@
 			(justify left)
 		)
 		(uuid "a5c838e9-2e88-444f-b2ff-e785038a3712")
+	)
+	(hierarchical_label "UART_TX"
+		(shape input)
+		(at 194.31 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "acf6f203-ae43-4585-9dcd-760fc4d041a5")
 	)
 	(hierarchical_label "ADDR_7"
 		(shape input)
