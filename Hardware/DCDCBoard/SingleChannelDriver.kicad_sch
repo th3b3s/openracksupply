@@ -4884,7 +4884,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "4.7k"
 			(at 213.868 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
