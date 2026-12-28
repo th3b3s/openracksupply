@@ -249,5 +249,16 @@
 		(thermal_bridge_angle 45)
 		(uuid "09a47d73-cd34-4a61-8bb6-6572482cbf00")
 	)
+	(model "${KIPRJMOD}/../../PartsLib/3D/ISO1042BDWVR.stp"
+		(offset
+			(xyz 0 0 0.066141730218422)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
 	(embedded_fonts no)
 )
