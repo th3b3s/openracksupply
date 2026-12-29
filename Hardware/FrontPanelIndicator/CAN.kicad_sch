@@ -5,129 +5,6 @@
 	(uuid "499593dc-b542-407d-89ba-8dbb96d5487a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1153,12 +1030,6 @@
 		(uuid "000a6823-31d5-42ef-8928-116f1e8a4ec4")
 	)
 	(junction
-		(at 175.26 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04d2b460-a708-4932-8db6-7ccf5621cafe")
-	)
-	(junction
 		(at 152.4 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1188,34 +1059,6 @@
 		(color 0 0 0 0)
 		(uuid "9ffb03a7-c70d-424e-9605-75cce98069cc")
 	)
-	(junction
-		(at 175.26 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a996f86b-6c75-4cea-bfbc-746a65cf5929")
-	)
-	(junction
-		(at 163.83 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b436eb3c-9219-47a6-9ae0-3eb2271f8cff")
-	)
-	(junction
-		(at 163.83 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fb4306cc-ca86-403f-8b02-b5e92e320031")
-	)
-	(wire
-		(pts
-			(xy 163.83 78.74) (xy 166.37 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0599017c-ca20-4ee0-b943-1129a858d853")
-	)
 	(wire
 		(pts
 			(xy 88.9 134.62) (xy 88.9 135.89)
@@ -1238,7 +1081,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 66.04) (xy 175.26 66.04)
+			(xy 172.72 66.04) (xy 179.07 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1298,16 +1141,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 71.12) (xy 172.72 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ff4a731-b377-4a3a-aa5d-278a81d20079")
-	)
-	(wire
-		(pts
 			(xy 69.85 135.89) (xy 88.9 135.89)
 		)
 		(stroke
@@ -1355,16 +1188,6 @@
 			(type default)
 		)
 		(uuid "6074b830-2c99-4bd3-b7dd-41828a499c39")
-	)
-	(wire
-		(pts
-			(xy 163.83 59.69) (xy 163.83 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61d72e62-2fac-4d24-8c50-8c927e62b95f")
 	)
 	(wire
 		(pts
@@ -1478,16 +1301,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 73.66) (xy 179.07 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ed0e65b-258a-4f4f-9e0b-fdeae36cf6bf")
-	)
-	(wire
-		(pts
 			(xy 99.06 125.73) (xy 99.06 133.35)
 		)
 		(stroke
@@ -1518,7 +1331,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 73.66) (xy 175.26 73.66)
+			(xy 172.72 73.66) (xy 179.07 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1535,16 +1348,6 @@
 			(type default)
 		)
 		(uuid "bb3fc4fd-22e9-42fe-b7fb-6d437a3e2d62")
-	)
-	(wire
-		(pts
-			(xy 163.83 68.58) (xy 172.72 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdb6843b-feb4-489b-803e-2407d878e5fb")
 	)
 	(wire
 		(pts
@@ -1565,16 +1368,6 @@
 			(type default)
 		)
 		(uuid "c7c96e81-1589-4a6c-a14d-b3b43314d06e")
-	)
-	(wire
-		(pts
-			(xy 175.26 66.04) (xy 179.07 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d281ba2c-f243-4549-802f-0fadb59d5925")
 	)
 	(wire
 		(pts
@@ -1618,23 +1411,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 68.58) (xy 163.83 68.58)
+			(xy 152.4 68.58) (xy 172.72 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f37aa997-e221-42a7-b19b-3332f63d0dab")
-	)
-	(wire
-		(pts
-			(xy 166.37 59.69) (xy 163.83 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3b1eaab-4f1b-4f0e-9819-8a49f455f008")
 	)
 	(wire
 		(pts
@@ -1648,7 +1431,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 71.12) (xy 163.83 71.12)
+			(xy 158.75 71.12) (xy 172.72 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1698,17 +1481,6 @@
 		)
 		(uuid "21a31c3a-cc9d-46ef-82bf-877f7f73c5d0")
 	)
-	(hierarchical_label "CAN_GND"
-		(shape input)
-		(at 166.37 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "23fe5667-2895-493d-bcd9-4e43e22d19f7")
-	)
 	(hierarchical_label "+3.3V_A"
 		(shape input)
 		(at 72.39 64.77 90)
@@ -1752,17 +1524,6 @@
 			(justify right)
 		)
 		(uuid "4dc6413d-e708-47e0-95f2-61a54257b80a")
-	)
-	(hierarchical_label "CAN_L_B"
-		(shape input)
-		(at 149.86 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53a10865-ab19-4799-b710-6bbdb7fcba67")
 	)
 	(hierarchical_label "A_CAN_RX"
 		(shape input)
@@ -1832,17 +1593,6 @@
 	)
 	(hierarchical_label "CAN_GND"
 		(shape input)
-		(at 166.37 59.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a985d10b-f86d-41c9-8c9c-50de596b8679")
-	)
-	(hierarchical_label "CAN_GND"
-		(shape input)
 		(at 127 76.2 270)
 		(effects
 			(font
@@ -1862,17 +1612,6 @@
 			(justify right)
 		)
 		(uuid "dd308f3b-0b1e-4ffa-845c-591ea07a75bb")
-	)
-	(hierarchical_label "CAN_H_B"
-		(shape input)
-		(at 149.86 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e7454218-b1d0-4271-9d2f-e824eb65f6ee")
 	)
 	(hierarchical_label "A_CAN_TX"
 		(shape input)
@@ -1895,87 +1634,6 @@
 			(justify right)
 		)
 		(uuid "f426298d-32a0-48a8-87b8-e1b06ed76510")
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 163.83 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "1f62dd9a-4a7e-46d8-a109-8608136103a9")
-		(property "Reference" "C81"
-			(at 167.64 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22pF"
-			(at 167.64 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 164.7952 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 163.83 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "776f09ab-7455-4604-8e24-99df5b2b4a93")
-		)
-		(pin "2"
-			(uuid "8db82645-6363-46a8-9ccb-21f71614c1c0")
-		)
-		(instances
-			(project "FrontPanelIndicator"
-				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
-					(reference "C81")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "InverterCom:RKE-1205S_H")
@@ -2452,84 +2110,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 149.86 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7fc2ccb4-3da1-44ae-95cd-c19dbaaab552")
-		(property "Reference" "TP29"
-			(at 144.78 97.282 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 145.034 99.314 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
-			(at 149.86 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 149.86 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e44bd90-e5a1-46bd-9c40-ae3ee7456e51")
-		)
-		(instances
-			(project "FrontPanelIndicator"
-				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
-					(reference "TP29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 124.46 57.15 90)
 		(unit 1)
@@ -2611,84 +2191,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 149.86 104.14 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b49cebc-eb47-4a65-a6ca-2b73e6f27700")
-		(property "Reference" "TP30"
-			(at 144.78 103.632 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 145.034 105.664 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Loop_D2.54mm_Drill1.5mm_Beaded"
-			(at 149.86 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 149.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b41fc9d-eef9-4376-a0fd-e52d5636f159")
-		)
-		(instances
-			(project "FrontPanelIndicator"
-				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
-					(reference "TP30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 97.79 63.5 180)
 		(unit 1)
@@ -2764,87 +2266,6 @@
 			(project "FrontPanelIndicator"
 				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
 					(reference "C79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 163.83 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c51a8e6b-ccf7-4f9a-8bdd-955cdadb7427")
-		(property "Reference" "C82"
-			(at 167.64 72.3899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22pF"
-			(at 167.64 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 164.7952 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 163.83 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "416e1165-f39d-4d38-907a-905abd034eda")
-		)
-		(pin "2"
-			(uuid "9fcfdd46-2d4c-4e69-8ef4-c45f935b248b")
-		)
-		(instances
-			(project "FrontPanelIndicator"
-				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
-					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -2992,88 +2413,6 @@
 			(project "FrontPanelIndicator"
 				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
 					(reference "FL1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 175.26 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "df35b7a7-0782-4acd-b5f0-238cbed0c5da")
-		(property "Reference" "C95"
-			(at 179.07 68.5799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22pF"
-			(at 179.07 71.1199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 176.2252 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 175.26 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78e49684-dc70-4b41-9960-2ef95ebd4c93")
-		)
-		(pin "2"
-			(uuid "bf163dc1-f4bf-45a3-bbe5-93b8c6fc0dac")
-		)
-		(instances
-			(project "FrontPanelIndicator"
-				(path "/8aeaa726-b92b-4bf3-a03a-35a699d81549/22e04101-b69e-466f-ba19-822c3051bb92"
-					(reference "C95")
 					(unit 1)
 				)
 			)
