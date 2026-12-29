@@ -1,0 +1,51 @@
+CPG135301D03 library asset notices
+
+Schematic symbol
+Created for Open Rack Supply. No third-party symbol artwork is included.
+
+Footprint
+Derived from SW_Kailh_Choc_V2 in kiswitch/keyswitch-kicad-library.
+Source commit: 9edbd5ea3f5f4e36cbdfaefdf3d8b5c28277a416
+Copyright (c) 2019-2022 keyswitch-kicad-library contributors
+
+The MIT License (MIT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software. with the exception that
+to the extent that the creation of electronic designs that use "Licensed Material"
+can be considered to be 'Adapted Material', the copyright holder waives
+this condition of the license with respect to these designs and any generated files
+which use data provided as part of the "Licensed Material".
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+3D models
+Blue Kailh Choc V2 STEP and VRML models by koktoh.
+Source: https://github.com/koktoh/keyswitch_model
+Source commit: 2b6bcfac0032f1547e27b18b9a897e065e544b37
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0).
+License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Changes: reflected across the YZ plane; VRML face winding reversed.
+Additional usage clarification from the author:
+https://koktoh.hatenablog.com/entry/2023/07/01/031414
+
+Manufacturer reference material
+The datasheet and product drawings are Kailh reference documents. They remain
+subject to Kailh's terms and are included for component identification and use.
+Product page: http://www.kailh.com/en/Products/Ks/CS/757.html
+Archived datasheet: https://github.com/keyboardio/keyswitch_documentation

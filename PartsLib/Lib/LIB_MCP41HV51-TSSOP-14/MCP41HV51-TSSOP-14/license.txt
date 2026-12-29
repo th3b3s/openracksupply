@@ -1,0 +1,19 @@
+MCP41HV51 TSSOP-14 library asset notices
+
+Schematic symbols
+Created for Open Rack Supply using the Microchip MCP41HVX1 datasheet pinout.
+
+Footprint and 3D model
+Derived from the SamacSys MCP2221A-I/ST TSSOP-14 library assets already
+included in this project. Geometry is reused for the equivalent package;
+footprint identifiers and the model link have been changed.
+
+SamacSys terms supplied with the source assets:
+1. There are no restrictions on the circuit board designs you make with our library components.
+2. You do not need to credit SamacSys in any way after using our Libraries.
+3. You will not distribute our models in any form useable as a PCB Library Component - except within your own company.
+
+Manufacturer reference material
+MCP41HVX1 datasheet and product information are Microchip Technology documents
+and remain subject to Microchip's terms.
+https://www.microchip.com/en-us/product/mcp41hv51

@@ -1,0 +1,17 @@
+Manufacturer=Microchip Technology
+Family=MCP41HVX1
+Device=MCP41HV51
+Resolution=8-bit (256 taps)
+Package=TSSOP-14 (ST), 4.4 mm body, 0.65 mm pitch
+PinCount=14
+3D=Y
+Downloaded=2026-12-28
+Datasheet=https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP41HVX1-Data-Sheet-20005207.pdf
+ProductPage=https://www.microchip.com/en-us/product/mcp41hv51
+Variant_5k=MCP41HV51-502E/ST
+Variant_10k=MCP41HV51-103E/ST
+Variant_50k=MCP41HV51-503E/ST
+Variant_100k=MCP41HV51-104E/ST
+FootprintDerivedFrom=PartsLib/Lib/LIB_MCP2221A-I_ST/MCP2221A-I_ST/KiCad/SOP65P640X120-14N.kicad_mod
+ModelDerivedFrom=PartsLib/3D/MCP2221A-I_ST.stp
+ModelDimensions=6.4 x 5.0 x 1.2 mm including leads

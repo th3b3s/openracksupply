@@ -1,0 +1,12 @@
+Manufacturer=JST
+Series=XH
+Package=Vertical through-hole header
+Pitch=2.50 mm
+ContactRating=3 A AC/DC with AWG 22
+VoltageRating=250 V AC/DC
+Datasheet=https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
+Variant_4Pin=B4B-XH-A
+Variant_6Pin=B6B-XH-A
+FootprintSource=KiCad Connector_JST.pretty from the installed KiCad 10 library extension
+ModelSource=KiCad Connector_JST.3dshapes from the installed KiCad 10 library extension
+Downloaded=2026-12-28

@@ -1,0 +1,26 @@
+JST XH library asset notices
+
+Schematic symbols
+Created for Open Rack Supply using the JST XH connector pin numbering.
+
+Footprints and STEP models
+Source: KiCad Connector_JST footprint and 3D-model libraries, installed with
+the KiCad 10 library extension. Model paths were changed to the project PartsLib.
+https://github.com/KiCad/kicad-footprints
+https://github.com/KiCad/kicad-packages3D
+
+The KiCad libraries are licensed under the Creative Commons CC-BY-SA 4.0 License:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Exception:
+To the extent that the creation of electronic designs that use 'Licensed Material'
+can be considered to be 'Adapted Material', then the copyright holder waives
+article 3 of the license with respect to these designs and any generated files
+which use data provided as part of the 'Licensed Material'.
+
+The KiCad libraries are provided in the hope that they will be useful, but are
+provided without warranty of any kind, express or implied.
+
+Manufacturer reference material
+The JST XH datasheet remains subject to JST's terms.
+https://www.jst-mfg.com/product/pdf/eng/eXH.pdf
