@@ -1,7 +1,7 @@
 CPG135301D03 library asset notices
 
-Schematic symbol
-Created for Open Rack Supply. No third-party symbol artwork is included.
+Schematic symbol and keycap model
+Created for Open Rack Supply. No third-party symbol or keycap artwork is included.
 
 Footprint
 Derived from SW_Kailh_Choc_V2 in kiswitch/keyswitch-kicad-library.
@@ -40,7 +40,7 @@ Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
 International (CC BY-NC-SA 4.0).
 License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
-Changes: reflected across the YZ plane; VRML face winding reversed.
+Changes: STEP reflected across the YZ plane; VRML reflected across the YZ and XZ planes for KiCad, with face winding reversed after each reflection.
 Additional usage clarification from the author:
 https://koktoh.hatenablog.com/entry/2023/07/01/031414
 

@@ -63,4 +63,9 @@
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
 	)
+	(model "${KIPRJMOD}/../../PartsLib/3D/MX_1U_Keycap.step"
+		(offset (xyz 0 0 5.3))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

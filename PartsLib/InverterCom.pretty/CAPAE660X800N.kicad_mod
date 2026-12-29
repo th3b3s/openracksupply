@@ -188,7 +188,7 @@
 		(uuid "ce48be5c-0f2c-4175-9af4-5bea005e2577")
 	)
 	(embedded_fonts no)
-	(model "PartsLib/3D/UCM1H101MCL1GS.stp"
+	(model "${KIPRJMOD}/../../PartsLib/3D/UCM1H101MCL1GS.stp"
 		(offset
 			(xyz 0 0 0)
 		)

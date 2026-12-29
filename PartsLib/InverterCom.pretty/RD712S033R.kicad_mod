@@ -265,7 +265,7 @@
 		(uuid "ac822d66-d112-4963-9b06-85cf0acd40a7")
 	)
 	(embedded_fonts no)
-	(model "PartsLib/3D/RD7-12S033R.stp"
+	(model "${KIPRJMOD}/../../PartsLib/3D/RD7-12S033R.stp"
 		(offset
 			(xyz 9 -1.5 0)
 		)

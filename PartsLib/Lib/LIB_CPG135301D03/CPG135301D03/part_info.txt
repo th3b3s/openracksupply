@@ -9,4 +9,5 @@ ProductURL=http://www.kailh.com/en/Products/Ks/CS/757.html
 DatasheetSource=https://github.com/keyboardio/keyswitch_documentation/blob/323ea47b7b90550327231fa311a2762b1308661a/datasheets/Kailh/CPG135301D03-2.pdf
 FootprintSource=https://github.com/kiswitch/keyswitch-kicad-library/blob/9edbd5ea3f5f4e36cbdfaefdf3d8b5c28277a416/library/footprints/Switch_Keyboard_Kailh.pretty/SW_Kailh_Choc_V2.kicad_mod
 ModelSource=https://github.com/koktoh/keyswitch_model/tree/2b6bcfac0032f1547e27b18b9a897e065e544b37/choc/v2/KiCad
-ModelModification=Reflected across the YZ plane to align the contacts and alignment post with Kailh's PCB pattern; VRML triangle winding reversed to preserve surface orientation.
+ModelModification=STEP reflected across the YZ plane. VRML reflected across the YZ and XZ planes for KiCad's renderer; triangle winding reversed after each reflection to preserve surface orientation. VRML pin-to-pad alignment verified in a KiCad 3D render.
+KeycapModel=MX_1U_Keycap.step; original 18.3 x 18.3 mm tapered hollow 1U keycap, 9.5 mm above its base; linked with 5.3 mm Z offset.

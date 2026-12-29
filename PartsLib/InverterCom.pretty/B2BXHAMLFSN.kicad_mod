@@ -367,7 +367,7 @@
 		(uuid "172fc72f-1893-495e-b27f-b5466bda4c76")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/PartsLib/3D/B2B-XH-AM_LF__SN_.stp"
+	(model "${KIPRJMOD}/../../PartsLib/3D/B2B-XH-AM_LF__SN_.stp"
 		(offset
 			(xyz -1.25 0.5 3.5)
 		)

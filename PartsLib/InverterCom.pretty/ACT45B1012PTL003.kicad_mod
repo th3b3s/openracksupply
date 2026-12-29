@@ -204,4 +204,15 @@
 		(uuid "fe3151a1-4c92-480a-a87b-eebf96c3bfe4")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../PartsLib/3D/ACT45B-101-2P-TL003.stp"
+		(offset
+			(xyz -0.001181102335805 -0.0070866144548251 -0.11811023622047)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -294,7 +294,7 @@
 		(uuid "5eef6e51-8c4a-405a-b2bd-c27ea59e6caf")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/PartsLib/3D/UJ2-B-HR-G-V.stp"
+	(model "${KIPRJMOD}/../../PartsLib/3D/UJ2-B-HR-G-V.stp"
 		(offset
 			(xyz -1.249999981 -1.830000015 -0.07999999701)
 		)
